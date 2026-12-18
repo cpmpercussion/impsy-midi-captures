@@ -1,0 +1,20 @@
+device = "Keith McMillen QuNexus"
+ports = ["QuNexus Control Surface", "QuNexus Expander", "QuNexus CV"]  # all captured; only Control Surface sent anything
+recorded = 2026-12-18T16:33:26
+duration_seconds = 24.2
+messages = 1463
+notes = 18
+preset = "unknown"  # not noted at capture time
+arpeggiator = false
+played = "A few long held notes and chords (up to 6 keys) with pressure and tilt."
+
+[observed]
+layout = "Everything on channel 9. Each key has its own pair of CCs."
+message_types = ["note_on", "note_off", "control_change"]
+note_range = [49, 71]
+note_off = "explicit note_off, velocity 0"
+notes = """
+Every note_on has velocity 127. Continuous data is per key, as two CCs numbered from the
+note: CC 2*(note-18) and CC 2*(note-18)+1 (note 67 sends CC 98 and 99). 26 distinct CCs
+appear, CC 62-107. No aftertouch or pitch bend. 98% of messages are CCs.
+"""

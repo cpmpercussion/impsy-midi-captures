@@ -15,6 +15,9 @@ against what instruments actually do.
 | Capture | Device | Length | Messages | Layout |
 |---|---|---|---|---|
 | `captures/qunexus/2026-12-18T16-13-28` | Keith McMillen QuNexus | 37 s | 2049 | One note per channel (2-14), aftertouch and pitch bend per note |
+| `captures/qunexus/2026-12-18T16-32-02` | Keith McMillen QuNexus | 46 s | 2900 | Single channel, with channel aftertouch, CC 1 and pitch bend |
+| `captures/qunexus/2026-12-18T16-32-52` | Keith McMillen QuNexus | 39 s | 2158 | One note per channel (2-14), aftertouch and CC 74 per note |
+| `captures/qunexus/2026-12-18T16-33-26` | Keith McMillen QuNexus | 24 s | 1463 | Single channel (9), fixed velocity, a pair of CCs per key |
 | `captures/keystep-37/2026-12-18T16-15-50` | Arturia KeyStep 37 | 48 s | 922 | Single channel; hand-played, then arpeggiator from 21.3 s |
 
 ## Format

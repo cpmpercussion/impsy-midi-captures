@@ -1,0 +1,21 @@
+device = "Keith McMillen QuNexus"
+ports = ["QuNexus Control Surface", "QuNexus Expander", "QuNexus CV"]  # all captured; only Control Surface sent anything
+recorded = 2026-12-18T16:32:52
+duration_seconds = 39.4
+messages = 2158
+notes = 155
+preset = "unknown"  # not noted at capture time
+arpeggiator = false
+played = "Free noodling, mostly short taps, up to 3 notes held."
+
+[observed]
+layout = "One note per channel on channels 2-14, with channel aftertouch and CC 74 per note."
+message_types = ["note_on", "note_off", "aftertouch", "control_change"]
+note_range = [41, 84]
+note_off = "explicit note_off, velocity 0"
+notes = """
+Like the 16-13-28 capture but with CC 74 in place of per-note pitch bend, and no pitch bend at all.
+Each note is: aftertouch, note_on, then aftertouch and CC 74 streams about every 10 ms.
+Channel allocation is not a fixed rotation: the take starts by cycling 13, 14, 12 before
+moving through 2-14.
+"""

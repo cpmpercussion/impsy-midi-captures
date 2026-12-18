@@ -1,0 +1,20 @@
+device = "Keith McMillen QuNexus"
+ports = ["QuNexus Control Surface", "QuNexus Expander", "QuNexus CV"]  # all captured; only Control Surface sent anything
+recorded = 2026-12-18T16:32:02
+duration_seconds = 46.4
+messages = 2900
+notes = 273
+preset = "unknown"  # not noted at capture time
+arpeggiator = false
+played = "Free noodling with chords, up to 5 notes held, including one note held for 11 s."
+
+[observed]
+layout = "Everything on channel 1."
+message_types = ["note_on", "note_off", "aftertouch", "control_change", "pitchwheel"]
+note_range = [36, 84]
+note_off = "explicit note_off, velocity 0"
+notes = """
+A conventional single-channel keyboard layout: one channel aftertouch stream, one CC 1
+stream and one pitch bend stream shared by all held notes. Which gesture drives CC 1
+and pitch bend (key tilt or the bend pad) was not noted.
+"""
