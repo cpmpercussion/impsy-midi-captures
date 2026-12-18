@@ -1,0 +1,923 @@
+time,port,type,channel,note,velocity,control,value,pitch,hex
+1.437019,Arturia KeyStep 37,note_on,1,72,104,,,,90 48 68
+1.486766,Arturia KeyStep 37,note_on,1,63,125,,,,90 3F 7D
+1.496787,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+1.536713,Arturia KeyStep 37,note_off,1,63,64,,,,80 3F 40
+1.586791,Arturia KeyStep 37,note_on,1,62,114,,,,90 3E 72
+1.651825,Arturia KeyStep 37,note_off,1,62,64,,,,80 3E 40
+1.666632,Arturia KeyStep 37,note_on,1,59,121,,,,90 3B 79
+1.726692,Arturia KeyStep 37,note_off,1,59,64,,,,80 3B 40
+2.586857,Arturia KeyStep 37,note_on,1,58,125,,,,90 3A 7D
+2.646791,Arturia KeyStep 37,note_off,1,58,64,,,,80 3A 40
+2.666803,Arturia KeyStep 37,note_on,1,51,125,,,,90 33 7D
+2.701626,Arturia KeyStep 37,note_off,1,51,64,,,,80 33 40
+2.741693,Arturia KeyStep 37,note_on,1,50,120,,,,90 32 78
+2.811734,Arturia KeyStep 37,note_off,1,50,64,,,,80 32 40
+2.826630,Arturia KeyStep 37,note_on,1,48,113,,,,90 30 71
+2.881834,Arturia KeyStep 37,note_off,1,48,64,,,,80 30 40
+3.296752,Arturia KeyStep 37,note_on,1,51,123,,,,90 33 7B
+3.361650,Arturia KeyStep 37,note_off,1,51,64,,,,80 33 40
+3.371593,Arturia KeyStep 37,note_on,1,44,122,,,,90 2C 7A
+3.376691,Arturia KeyStep 37,note_on,1,45,116,,,,90 2D 74
+3.396755,Arturia KeyStep 37,note_off,1,44,64,,,,80 2C 40
+3.401599,Arturia KeyStep 37,note_off,1,45,64,,,,80 2D 40
+3.456785,Arturia KeyStep 37,note_on,1,43,111,,,,90 2B 6F
+3.456955,Arturia KeyStep 37,note_on,1,45,108,,,,90 2D 6C
+3.471587,Arturia KeyStep 37,note_off,1,45,64,,,,80 2D 40
+3.521859,Arturia KeyStep 37,note_off,1,43,64,,,,80 2B 40
+3.531736,Arturia KeyStep 37,note_on,1,41,114,,,,90 29 72
+3.591803,Arturia KeyStep 37,note_off,1,41,64,,,,80 29 40
+4.826870,Arturia KeyStep 37,note_on,1,36,108,,,,90 24 6C
+7.561381,Arturia KeyStep 37,note_on,1,50,51,,,,90 32 33
+7.661516,Arturia KeyStep 37,note_off,1,50,64,,,,80 32 40
+7.891296,Arturia KeyStep 37,note_on,1,62,74,,,,90 3E 4A
+7.896212,Arturia KeyStep 37,note_on,1,60,65,,,,90 3C 41
+7.946440,Arturia KeyStep 37,note_off,1,60,64,,,,80 3C 40
+7.946602,Arturia KeyStep 37,note_off,1,62,64,,,,80 3E 40
+8.141410,Arturia KeyStep 37,note_on,1,60,84,,,,90 3C 54
+8.206496,Arturia KeyStep 37,note_off,1,60,64,,,,80 3C 40
+8.351419,Arturia KeyStep 37,note_on,1,56,123,,,,90 38 7B
+8.416477,Arturia KeyStep 37,note_off,1,56,64,,,,80 38 40
+8.556481,Arturia KeyStep 37,note_on,1,53,101,,,,90 35 65
+8.631335,Arturia KeyStep 37,note_off,1,53,64,,,,80 35 40
+8.731378,Arturia KeyStep 37,note_on,1,51,121,,,,90 33 79
+8.791503,Arturia KeyStep 37,note_off,1,51,64,,,,80 33 40
+8.916444,Arturia KeyStep 37,note_on,1,48,110,,,,90 30 6E
+8.986264,Arturia KeyStep 37,note_off,1,48,64,,,,80 30 40
+9.146337,Arturia KeyStep 37,note_on,1,66,122,,,,90 42 7A
+9.221276,Arturia KeyStep 37,note_off,1,66,64,,,,80 42 40
+9.401275,Arturia KeyStep 37,note_on,1,63,120,,,,90 3F 78
+9.421157,Arturia KeyStep 37,note_off,1,63,64,,,,80 3F 40
+9.651431,Arturia KeyStep 37,note_on,1,59,113,,,,90 3B 71
+9.726259,Arturia KeyStep 37,note_off,1,59,64,,,,80 3B 40
+9.886230,Arturia KeyStep 37,note_on,1,71,110,,,,90 47 6E
+9.891188,Arturia KeyStep 37,note_on,1,69,103,,,,90 45 67
+9.931157,Arturia KeyStep 37,note_off,1,69,64,,,,80 45 40
+9.946129,Arturia KeyStep 37,note_off,1,71,64,,,,80 47 40
+10.106209,Arturia KeyStep 37,note_on,1,70,119,,,,90 46 77
+10.111147,Arturia KeyStep 37,note_on,1,68,126,,,,90 44 7E
+10.121086,Arturia KeyStep 37,note_off,1,68,64,,,,80 44 40
+10.136252,Arturia KeyStep 37,note_on,1,68,117,,,,90 44 75
+10.146168,Arturia KeyStep 37,note_off,1,70,64,,,,80 46 40
+10.151122,Arturia KeyStep 37,note_off,1,68,64,,,,80 44 40
+10.336201,Arturia KeyStep 37,note_on,1,64,111,,,,90 40 6F
+10.346232,Arturia KeyStep 37,note_off,1,64,64,,,,80 40 40
+10.561188,Arturia KeyStep 37,note_on,1,60,102,,,,90 3C 66
+10.626181,Arturia KeyStep 37,note_off,1,60,64,,,,80 3C 40
+10.756373,Arturia KeyStep 37,note_on,1,58,123,,,,90 3A 7B
+10.846347,Arturia KeyStep 37,note_off,1,58,64,,,,80 3A 40
+10.976403,Arturia KeyStep 37,note_on,1,56,121,,,,90 38 79
+11.051251,Arturia KeyStep 37,note_off,1,56,64,,,,80 38 40
+11.206335,Arturia KeyStep 37,note_on,1,53,99,,,,90 35 63
+11.291142,Arturia KeyStep 37,note_off,1,53,64,,,,80 35 40
+11.446200,Arturia KeyStep 37,note_on,1,51,122,,,,90 33 7A
+11.526102,Arturia KeyStep 37,note_off,1,51,64,,,,80 33 40
+11.726244,Arturia KeyStep 37,note_on,1,48,93,,,,90 30 5D
+11.816247,Arturia KeyStep 37,note_off,1,48,64,,,,80 30 40
+12.016282,Arturia KeyStep 37,note_on,1,46,118,,,,90 2E 76
+12.086141,Arturia KeyStep 37,note_off,1,46,64,,,,80 2E 40
+12.091162,Arturia KeyStep 37,note_off,1,36,64,,,,80 24 40
+12.346302,Arturia KeyStep 37,note_on,1,39,116,,,,90 27 74
+12.646249,Arturia KeyStep 37,note_on,1,43,109,,,,90 2B 6D
+12.726259,Arturia KeyStep 37,note_off,1,43,64,,,,80 2B 40
+12.866231,Arturia KeyStep 37,note_on,1,46,125,,,,90 2E 7D
+12.946078,Arturia KeyStep 37,note_off,1,46,64,,,,80 2E 40
+13.076153,Arturia KeyStep 37,note_on,1,51,121,,,,90 33 79
+13.130997,Arturia KeyStep 37,note_off,1,51,64,,,,80 33 40
+13.276018,Arturia KeyStep 37,note_on,1,55,116,,,,90 37 74
+13.276156,Arturia KeyStep 37,note_on,1,56,123,,,,90 38 7B
+13.301019,Arturia KeyStep 37,note_off,1,56,64,,,,80 38 40
+13.315974,Arturia KeyStep 37,note_off,1,55,64,,,,80 37 40
+13.456129,Arturia KeyStep 37,note_on,1,59,111,,,,90 3B 6F
+13.536045,Arturia KeyStep 37,note_off,1,59,64,,,,80 3B 40
+13.646236,Arturia KeyStep 37,note_on,1,60,105,,,,90 3C 69
+13.730918,Arturia KeyStep 37,note_off,1,60,64,,,,80 3C 40
+13.851084,Arturia KeyStep 37,note_on,1,58,126,,,,90 3A 7E
+13.921005,Arturia KeyStep 37,note_off,1,58,64,,,,80 3A 40
+14.045902,Arturia KeyStep 37,note_on,1,52,112,,,,90 34 70
+14.141244,Arturia KeyStep 37,note_off,1,52,64,,,,80 34 40
+14.256046,Arturia KeyStep 37,note_on,1,64,103,,,,90 40 67
+14.340941,Arturia KeyStep 37,note_off,1,64,64,,,,80 40 40
+14.476037,Arturia KeyStep 37,note_on,1,62,39,,,,90 3E 27
+14.510989,Arturia KeyStep 37,note_off,1,62,64,,,,80 3E 40
+14.621040,Arturia KeyStep 37,note_on,1,61,125,,,,90 3D 7D
+14.680902,Arturia KeyStep 37,note_off,1,61,64,,,,80 3D 40
+14.810954,Arturia KeyStep 37,note_on,1,61,121,,,,90 3D 79
+14.895977,Arturia KeyStep 37,note_off,1,61,64,,,,80 3D 40
+14.975873,Arturia KeyStep 37,note_on,1,59,113,,,,90 3B 71
+15.070967,Arturia KeyStep 37,note_off,1,59,64,,,,80 3B 40
+15.155966,Arturia KeyStep 37,note_on,1,71,106,,,,90 47 6A
+15.235897,Arturia KeyStep 37,note_off,1,71,64,,,,80 47 40
+15.335851,Arturia KeyStep 37,note_on,1,70,115,,,,90 46 73
+15.345879,Arturia KeyStep 37,note_off,1,70,64,,,,80 46 40
+15.345943,Arturia KeyStep 37,note_on,1,69,104,,,,90 45 68
+15.420986,Arturia KeyStep 37,note_off,1,69,64,,,,80 45 40
+15.515856,Arturia KeyStep 37,note_on,1,68,121,,,,90 44 79
+15.585821,Arturia KeyStep 37,note_off,1,68,64,,,,80 44 40
+15.670763,Arturia KeyStep 37,note_on,1,66,122,,,,90 42 7A
+15.741017,Arturia KeyStep 37,note_off,1,66,64,,,,80 42 40
+15.830881,Arturia KeyStep 37,note_on,1,62,113,,,,90 3E 71
+15.925707,Arturia KeyStep 37,note_off,1,62,64,,,,80 3E 40
+16.000872,Arturia KeyStep 37,note_on,1,72,105,,,,90 48 69
+16.060747,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+16.155744,Arturia KeyStep 37,note_on,1,70,117,,,,90 46 75
+16.180833,Arturia KeyStep 37,note_on,1,68,120,,,,90 44 78
+16.195759,Arturia KeyStep 37,note_off,1,68,64,,,,80 44 40
+16.235920,Arturia KeyStep 37,note_off,1,70,64,,,,80 46 40
+16.340944,Arturia KeyStep 37,note_on,1,68,114,,,,90 44 72
+16.350832,Arturia KeyStep 37,note_on,1,66,125,,,,90 42 7D
+16.355765,Arturia KeyStep 37,note_off,1,68,64,,,,80 44 40
+16.425978,Arturia KeyStep 37,note_off,1,66,64,,,,80 42 40
+16.530932,Arturia KeyStep 37,note_on,1,62,113,,,,90 3E 71
+16.615765,Arturia KeyStep 37,note_off,1,62,64,,,,80 3E 40
+16.745878,Arturia KeyStep 37,note_off,1,39,64,,,,80 27 40
+16.760947,Arturia KeyStep 37,note_on,1,40,107,,,,90 28 6B
+17.020969,Arturia KeyStep 37,note_on,1,72,118,,,,90 48 76
+17.110971,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+17.226012,Arturia KeyStep 37,note_on,1,71,108,,,,90 47 6C
+17.300949,Arturia KeyStep 37,note_off,1,71,64,,,,80 47 40
+17.391010,Arturia KeyStep 37,note_on,1,70,124,,,,90 46 7C
+17.465999,Arturia KeyStep 37,note_off,1,70,64,,,,80 46 40
+17.700643,Arturia KeyStep 37,note_on,1,62,114,,,,90 3E 72
+17.770876,Arturia KeyStep 37,note_off,1,62,64,,,,80 3E 40
+17.855774,Arturia KeyStep 37,note_on,1,60,121,,,,90 3C 79
+17.940657,Arturia KeyStep 37,note_off,1,60,64,,,,80 3C 40
+18.020795,Arturia KeyStep 37,note_on,1,58,123,,,,90 3A 7B
+18.115726,Arturia KeyStep 37,note_off,1,58,64,,,,80 3A 40
+18.180871,Arturia KeyStep 37,note_on,1,53,110,,,,90 35 6E
+18.260847,Arturia KeyStep 37,note_off,1,53,64,,,,80 35 40
+18.340803,Arturia KeyStep 37,note_on,1,51,123,,,,90 33 7B
+18.345780,Arturia KeyStep 37,note_on,1,52,120,,,,90 34 78
+18.345983,Arturia KeyStep 37,note_on,1,54,118,,,,90 36 76
+18.400936,Arturia KeyStep 37,note_off,1,51,64,,,,80 33 40
+18.405665,Arturia KeyStep 37,note_off,1,54,64,,,,80 36 40
+18.425636,Arturia KeyStep 37,note_off,1,52,64,,,,80 34 40
+18.495888,Arturia KeyStep 37,note_on,1,50,117,,,,90 32 75
+18.585740,Arturia KeyStep 37,note_off,1,50,64,,,,80 32 40
+18.670900,Arturia KeyStep 37,note_on,1,48,99,,,,90 30 63
+18.745798,Arturia KeyStep 37,note_off,1,48,64,,,,80 30 40
+18.815804,Arturia KeyStep 37,note_on,1,46,122,,,,90 2E 7A
+18.900754,Arturia KeyStep 37,note_off,1,46,64,,,,80 2E 40
+18.990827,Arturia KeyStep 37,note_on,1,44,124,,,,90 2C 7C
+19.075769,Arturia KeyStep 37,note_off,1,44,64,,,,80 2C 40
+19.175767,Arturia KeyStep 37,note_on,1,43,102,,,,90 2B 66
+19.175962,Arturia KeyStep 37,note_on,1,41,104,,,,90 29 68
+19.240683,Arturia KeyStep 37,note_off,1,41,64,,,,80 29 40
+19.245618,Arturia KeyStep 37,note_off,1,43,64,,,,80 2B 40
+19.375850,Arturia KeyStep 37,note_on,1,41,110,,,,90 29 6E
+19.380719,Arturia KeyStep 37,aftertouch,1,,,,2,,D0 02
+19.380883,Arturia KeyStep 37,aftertouch,1,,,,3,,D0 03
+19.380974,Arturia KeyStep 37,aftertouch,1,,,,5,,D0 05
+19.385563,Arturia KeyStep 37,aftertouch,1,,,,8,,D0 08
+19.385722,Arturia KeyStep 37,aftertouch,1,,,,11,,D0 0B
+19.390686,Arturia KeyStep 37,aftertouch,1,,,,14,,D0 0E
+19.390768,Arturia KeyStep 37,aftertouch,1,,,,17,,D0 11
+19.390811,Arturia KeyStep 37,aftertouch,1,,,,20,,D0 14
+19.395488,Arturia KeyStep 37,aftertouch,1,,,,23,,D0 17
+19.395575,Arturia KeyStep 37,aftertouch,1,,,,26,,D0 1A
+19.400663,Arturia KeyStep 37,aftertouch,1,,,,29,,D0 1D
+19.400716,Arturia KeyStep 37,aftertouch,1,,,,32,,D0 20
+19.400739,Arturia KeyStep 37,aftertouch,1,,,,35,,D0 23
+19.405424,Arturia KeyStep 37,aftertouch,1,,,,38,,D0 26
+19.405448,Arturia KeyStep 37,aftertouch,1,,,,41,,D0 29
+19.410547,Arturia KeyStep 37,aftertouch,1,,,,44,,D0 2C
+19.410567,Arturia KeyStep 37,aftertouch,1,,,,47,,D0 2F
+19.410584,Arturia KeyStep 37,aftertouch,1,,,,50,,D0 32
+19.415496,Arturia KeyStep 37,aftertouch,1,,,,53,,D0 35
+19.415516,Arturia KeyStep 37,aftertouch,1,,,,56,,D0 38
+19.420570,Arturia KeyStep 37,aftertouch,1,,,,59,,D0 3B
+19.420589,Arturia KeyStep 37,aftertouch,1,,,,62,,D0 3E
+19.420607,Arturia KeyStep 37,aftertouch,1,,,,65,,D0 41
+19.425586,Arturia KeyStep 37,aftertouch,1,,,,68,,D0 44
+19.425682,Arturia KeyStep 37,aftertouch,1,,,,71,,D0 47
+19.430578,Arturia KeyStep 37,aftertouch,1,,,,74,,D0 4A
+19.430616,Arturia KeyStep 37,aftertouch,1,,,,77,,D0 4D
+19.430643,Arturia KeyStep 37,aftertouch,1,,,,80,,D0 50
+19.435439,Arturia KeyStep 37,aftertouch,1,,,,83,,D0 53
+19.435481,Arturia KeyStep 37,aftertouch,1,,,,86,,D0 56
+19.440530,Arturia KeyStep 37,aftertouch,1,,,,88,,D0 58
+19.440549,Arturia KeyStep 37,aftertouch,1,,,,85,,D0 55
+19.440563,Arturia KeyStep 37,aftertouch,1,,,,82,,D0 52
+19.445466,Arturia KeyStep 37,aftertouch,1,,,,79,,D0 4F
+19.445494,Arturia KeyStep 37,aftertouch,1,,,,76,,D0 4C
+19.450641,Arturia KeyStep 37,aftertouch,1,,,,73,,D0 49
+19.450661,Arturia KeyStep 37,aftertouch,1,,,,70,,D0 46
+19.450676,Arturia KeyStep 37,aftertouch,1,,,,67,,D0 43
+19.455522,Arturia KeyStep 37,aftertouch,1,,,,64,,D0 40
+19.455545,Arturia KeyStep 37,aftertouch,1,,,,61,,D0 3D
+19.460458,Arturia KeyStep 37,aftertouch,1,,,,58,,D0 3A
+19.460476,Arturia KeyStep 37,aftertouch,1,,,,55,,D0 37
+19.460491,Arturia KeyStep 37,aftertouch,1,,,,52,,D0 34
+19.465554,Arturia KeyStep 37,aftertouch,1,,,,49,,D0 31
+19.465577,Arturia KeyStep 37,aftertouch,1,,,,46,,D0 2E
+19.470506,Arturia KeyStep 37,aftertouch,1,,,,43,,D0 2B
+19.470531,Arturia KeyStep 37,aftertouch,1,,,,40,,D0 28
+19.470548,Arturia KeyStep 37,aftertouch,1,,,,37,,D0 25
+19.475497,Arturia KeyStep 37,aftertouch,1,,,,34,,D0 22
+19.475521,Arturia KeyStep 37,aftertouch,1,,,,31,,D0 1F
+19.480443,Arturia KeyStep 37,aftertouch,1,,,,28,,D0 1C
+19.480459,Arturia KeyStep 37,aftertouch,1,,,,25,,D0 19
+19.480473,Arturia KeyStep 37,aftertouch,1,,,,22,,D0 16
+19.485506,Arturia KeyStep 37,aftertouch,1,,,,19,,D0 13
+19.485529,Arturia KeyStep 37,aftertouch,1,,,,16,,D0 10
+19.490439,Arturia KeyStep 37,aftertouch,1,,,,13,,D0 0D
+19.490462,Arturia KeyStep 37,aftertouch,1,,,,10,,D0 0A
+19.490476,Arturia KeyStep 37,aftertouch,1,,,,7,,D0 07
+19.495681,Arturia KeyStep 37,aftertouch,1,,,,4,,D0 04
+19.495717,Arturia KeyStep 37,aftertouch,1,,,,1,,D0 01
+19.495750,Arturia KeyStep 37,note_off,1,41,64,,,,80 29 40
+19.500493,Arturia KeyStep 37,aftertouch,1,,,,0,,D0 00
+21.340782,Arturia KeyStep 37,control_change,1,,,54,127,,B0 36 7F
+21.340994,Arturia KeyStep 37,start,,,,,,,FA
+21.395508,Arturia KeyStep 37,control_change,1,,,54,0,,B0 36 00
+22.140573,Arturia KeyStep 37,note_on,1,52,110,,,,90 34 6E
+22.205418,Arturia KeyStep 37,note_off,1,52,64,,,,80 34 40
+22.270601,Arturia KeyStep 37,note_on,1,52,110,,,,90 34 6E
+22.335456,Arturia KeyStep 37,note_off,1,52,64,,,,80 34 40
+22.405444,Arturia KeyStep 37,note_on,1,52,110,,,,90 34 6E
+22.470417,Arturia KeyStep 37,note_off,1,52,64,,,,80 34 40
+22.535486,Arturia KeyStep 37,note_on,1,64,94,,,,90 40 5E
+22.600535,Arturia KeyStep 37,note_off,1,64,64,,,,80 40 40
+22.670498,Arturia KeyStep 37,note_on,1,52,110,,,,90 34 6E
+22.735291,Arturia KeyStep 37,note_off,1,52,64,,,,80 34 40
+22.805583,Arturia KeyStep 37,note_on,1,64,94,,,,90 40 5E
+22.870472,Arturia KeyStep 37,note_off,1,64,64,,,,80 40 40
+22.935503,Arturia KeyStep 37,note_on,1,52,110,,,,90 34 6E
+23.000418,Arturia KeyStep 37,note_off,1,52,64,,,,80 34 40
+23.070589,Arturia KeyStep 37,note_on,1,64,94,,,,90 40 5E
+23.135582,Arturia KeyStep 37,note_off,1,64,64,,,,80 40 40
+23.200331,Arturia KeyStep 37,note_on,1,52,110,,,,90 34 6E
+23.265376,Arturia KeyStep 37,note_off,1,52,64,,,,80 34 40
+23.335568,Arturia KeyStep 37,note_on,1,64,94,,,,90 40 5E
+23.400332,Arturia KeyStep 37,note_off,1,64,64,,,,80 40 40
+23.465437,Arturia KeyStep 37,note_on,1,64,94,,,,90 40 5E
+23.530453,Arturia KeyStep 37,note_off,1,64,64,,,,80 40 40
+23.600464,Arturia KeyStep 37,note_on,1,52,110,,,,90 34 6E
+23.665363,Arturia KeyStep 37,note_off,1,52,64,,,,80 34 40
+23.730397,Arturia KeyStep 37,note_on,1,57,101,,,,90 39 65
+23.795439,Arturia KeyStep 37,note_off,1,57,64,,,,80 39 40
+23.865584,Arturia KeyStep 37,note_on,1,64,94,,,,90 40 5E
+23.930330,Arturia KeyStep 37,note_off,1,64,64,,,,80 40 40
+23.995602,Arturia KeyStep 37,note_on,1,52,110,,,,90 34 6E
+24.065299,Arturia KeyStep 37,note_off,1,52,64,,,,80 34 40
+24.130272,Arturia KeyStep 37,note_on,1,57,101,,,,90 39 65
+24.195310,Arturia KeyStep 37,note_off,1,57,64,,,,80 39 40
+24.265475,Arturia KeyStep 37,note_on,1,64,94,,,,90 40 5E
+24.330298,Arturia KeyStep 37,note_off,1,64,64,,,,80 40 40
+24.395402,Arturia KeyStep 37,note_on,1,52,110,,,,90 34 6E
+24.460391,Arturia KeyStep 37,note_off,1,52,64,,,,80 34 40
+24.530302,Arturia KeyStep 37,note_on,1,57,101,,,,90 39 65
+24.595298,Arturia KeyStep 37,note_off,1,57,64,,,,80 39 40
+24.660453,Arturia KeyStep 37,note_on,1,64,94,,,,90 40 5E
+24.725291,Arturia KeyStep 37,note_off,1,64,64,,,,80 40 40
+24.795276,Arturia KeyStep 37,note_on,1,52,110,,,,90 34 6E
+24.860284,Arturia KeyStep 37,note_off,1,52,64,,,,80 34 40
+24.925367,Arturia KeyStep 37,note_on,1,57,101,,,,90 39 65
+24.990315,Arturia KeyStep 37,note_off,1,57,64,,,,80 39 40
+25.060321,Arturia KeyStep 37,note_on,1,64,94,,,,90 40 5E
+25.125303,Arturia KeyStep 37,note_off,1,64,64,,,,80 40 40
+25.190115,Arturia KeyStep 37,note_on,1,52,110,,,,90 34 6E
+25.255175,Arturia KeyStep 37,note_off,1,52,64,,,,80 34 40
+25.325374,Arturia KeyStep 37,note_on,1,57,101,,,,90 39 65
+25.390428,Arturia KeyStep 37,note_off,1,57,64,,,,80 39 40
+25.460320,Arturia KeyStep 37,note_on,1,64,94,,,,90 40 5E
+25.470274,Arturia KeyStep 37,note_off,1,40,64,,,,80 28 40
+25.525292,Arturia KeyStep 37,note_off,1,64,64,,,,80 40 40
+25.590312,Arturia KeyStep 37,note_on,1,52,110,,,,90 34 6E
+25.655178,Arturia KeyStep 37,note_off,1,52,64,,,,80 34 40
+25.725327,Arturia KeyStep 37,note_on,1,57,101,,,,90 39 65
+25.790299,Arturia KeyStep 37,note_off,1,57,64,,,,80 39 40
+25.855255,Arturia KeyStep 37,note_on,1,64,94,,,,90 40 5E
+25.920289,Arturia KeyStep 37,note_off,1,64,64,,,,80 40 40
+25.990207,Arturia KeyStep 37,note_on,1,52,110,,,,90 34 6E
+26.055297,Arturia KeyStep 37,note_off,1,52,64,,,,80 34 40
+26.120320,Arturia KeyStep 37,note_on,1,57,101,,,,90 39 65
+26.185020,Arturia KeyStep 37,note_off,1,57,64,,,,80 39 40
+26.255263,Arturia KeyStep 37,note_on,1,64,94,,,,90 40 5E
+26.320176,Arturia KeyStep 37,note_off,1,64,64,,,,80 40 40
+26.385322,Arturia KeyStep 37,note_on,1,52,110,,,,90 34 6E
+26.450113,Arturia KeyStep 37,note_off,1,52,64,,,,80 34 40
+26.520420,Arturia KeyStep 37,note_on,1,57,101,,,,90 39 65
+26.585285,Arturia KeyStep 37,note_off,1,57,64,,,,80 39 40
+26.650347,Arturia KeyStep 37,note_on,1,64,94,,,,90 40 5E
+26.715108,Arturia KeyStep 37,note_off,1,64,64,,,,80 40 40
+26.785234,Arturia KeyStep 37,note_on,1,52,110,,,,90 34 6E
+26.850191,Arturia KeyStep 37,note_off,1,52,64,,,,80 34 40
+26.920239,Arturia KeyStep 37,note_on,1,57,101,,,,90 39 65
+26.985144,Arturia KeyStep 37,note_off,1,57,64,,,,80 39 40
+27.050102,Arturia KeyStep 37,note_on,1,64,94,,,,90 40 5E
+27.115165,Arturia KeyStep 37,note_off,1,64,64,,,,80 40 40
+27.185242,Arturia KeyStep 37,note_on,1,52,110,,,,90 34 6E
+27.250189,Arturia KeyStep 37,note_off,1,52,64,,,,80 34 40
+27.315144,Arturia KeyStep 37,note_on,1,57,101,,,,90 39 65
+27.380170,Arturia KeyStep 37,note_off,1,57,64,,,,80 39 40
+27.450114,Arturia KeyStep 37,note_on,1,64,94,,,,90 40 5E
+27.515083,Arturia KeyStep 37,note_off,1,64,64,,,,80 40 40
+27.580204,Arturia KeyStep 37,note_on,1,52,110,,,,90 34 6E
+27.645179,Arturia KeyStep 37,note_off,1,52,64,,,,80 34 40
+27.715130,Arturia KeyStep 37,note_on,1,57,101,,,,90 39 65
+27.780124,Arturia KeyStep 37,note_off,1,57,64,,,,80 39 40
+27.845224,Arturia KeyStep 37,note_on,1,64,94,,,,90 40 5E
+27.910198,Arturia KeyStep 37,note_off,1,64,64,,,,80 40 40
+27.980187,Arturia KeyStep 37,note_on,1,52,110,,,,90 34 6E
+28.045134,Arturia KeyStep 37,note_off,1,52,64,,,,80 34 40
+28.110219,Arturia KeyStep 37,note_on,1,57,101,,,,90 39 65
+28.175208,Arturia KeyStep 37,note_off,1,57,64,,,,80 39 40
+28.245211,Arturia KeyStep 37,note_on,1,64,94,,,,90 40 5E
+28.310173,Arturia KeyStep 37,note_off,1,64,64,,,,80 40 40
+28.380035,Arturia KeyStep 37,note_on,1,52,110,,,,90 34 6E
+28.445147,Arturia KeyStep 37,note_off,1,52,64,,,,80 34 40
+28.510054,Arturia KeyStep 37,note_on,1,57,101,,,,90 39 65
+28.575132,Arturia KeyStep 37,note_off,1,57,64,,,,80 39 40
+28.645145,Arturia KeyStep 37,note_on,1,64,94,,,,90 40 5E
+28.709886,Arturia KeyStep 37,note_off,1,64,64,,,,80 40 40
+28.775180,Arturia KeyStep 37,note_on,1,72,26,,,,90 48 1A
+28.840017,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+28.910116,Arturia KeyStep 37,note_on,1,72,26,,,,90 48 1A
+28.974975,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+29.040167,Arturia KeyStep 37,note_on,1,72,26,,,,90 48 1A
+29.105032,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+29.175038,Arturia KeyStep 37,note_on,1,72,26,,,,90 48 1A
+29.240114,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+29.305278,Arturia KeyStep 37,note_on,1,72,26,,,,90 48 1A
+29.369986,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+29.440085,Arturia KeyStep 37,note_on,1,72,26,,,,90 48 1A
+29.505045,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+29.575018,Arturia KeyStep 37,note_on,1,72,26,,,,90 48 1A
+29.640080,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+29.704830,Arturia KeyStep 37,note_on,1,72,26,,,,90 48 1A
+29.769977,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+29.840073,Arturia KeyStep 37,note_on,1,72,26,,,,90 48 1A
+29.905111,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+29.970180,Arturia KeyStep 37,note_on,1,67,65,,,,90 43 41
+30.034998,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+30.105022,Arturia KeyStep 37,note_on,1,72,26,,,,90 48 1A
+30.170034,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+30.234937,Arturia KeyStep 37,note_on,1,72,26,,,,90 48 1A
+30.299943,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+30.370137,Arturia KeyStep 37,note_on,1,72,26,,,,90 48 1A
+30.434885,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+30.499918,Arturia KeyStep 37,note_on,1,63,59,,,,90 3F 3B
+30.564811,Arturia KeyStep 37,note_off,1,63,64,,,,80 3F 40
+30.634882,Arturia KeyStep 37,note_on,1,65,59,,,,90 41 3B
+30.699779,Arturia KeyStep 37,note_off,1,65,64,,,,80 41 40
+30.765073,Arturia KeyStep 37,note_on,1,67,65,,,,90 43 41
+30.830066,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+30.899854,Arturia KeyStep 37,note_on,1,72,26,,,,90 48 1A
+30.964907,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+31.035008,Arturia KeyStep 37,note_on,1,63,59,,,,90 3F 3B
+31.100077,Arturia KeyStep 37,note_off,1,63,64,,,,80 3F 40
+31.164923,Arturia KeyStep 37,note_on,1,65,59,,,,90 41 3B
+31.230003,Arturia KeyStep 37,note_off,1,65,64,,,,80 41 40
+31.300033,Arturia KeyStep 37,note_on,1,67,65,,,,90 43 41
+31.364909,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+31.429945,Arturia KeyStep 37,note_on,1,72,26,,,,90 48 1A
+31.494867,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+31.564967,Arturia KeyStep 37,note_on,1,63,59,,,,90 3F 3B
+31.629828,Arturia KeyStep 37,note_off,1,63,64,,,,80 3F 40
+31.694924,Arturia KeyStep 37,note_on,1,65,59,,,,90 41 3B
+31.759967,Arturia KeyStep 37,note_off,1,65,64,,,,80 41 40
+31.829957,Arturia KeyStep 37,note_on,1,67,65,,,,90 43 41
+31.894967,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+31.959846,Arturia KeyStep 37,note_on,1,72,26,,,,90 48 1A
+32.024876,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+32.094920,Arturia KeyStep 37,note_on,1,63,59,,,,90 3F 3B
+32.159781,Arturia KeyStep 37,note_off,1,63,64,,,,80 3F 40
+32.224809,Arturia KeyStep 37,note_on,1,65,59,,,,90 41 3B
+32.294866,Arturia KeyStep 37,note_off,1,65,64,,,,80 41 40
+32.359926,Arturia KeyStep 37,note_on,1,67,65,,,,90 43 41
+32.424922,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+32.494879,Arturia KeyStep 37,note_on,1,72,26,,,,90 48 1A
+32.559806,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+32.624920,Arturia KeyStep 37,note_on,1,63,59,,,,90 3F 3B
+32.689893,Arturia KeyStep 37,note_off,1,63,64,,,,80 3F 40
+32.759975,Arturia KeyStep 37,note_on,1,65,59,,,,90 41 3B
+32.824742,Arturia KeyStep 37,note_off,1,65,64,,,,80 41 40
+32.889825,Arturia KeyStep 37,note_on,1,67,65,,,,90 43 41
+32.954787,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+33.024771,Arturia KeyStep 37,note_on,1,72,26,,,,90 48 1A
+33.089703,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+33.154841,Arturia KeyStep 37,note_on,1,63,59,,,,90 3F 3B
+33.219846,Arturia KeyStep 37,note_off,1,63,64,,,,80 3F 40
+33.289848,Arturia KeyStep 37,note_on,1,65,59,,,,90 41 3B
+33.354879,Arturia KeyStep 37,note_off,1,65,64,,,,80 41 40
+33.419722,Arturia KeyStep 37,note_on,1,67,65,,,,90 43 41
+33.484794,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+33.554750,Arturia KeyStep 37,note_on,1,72,26,,,,90 48 1A
+33.619718,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+33.685016,Arturia KeyStep 37,note_on,1,63,59,,,,90 3F 3B
+33.754753,Arturia KeyStep 37,note_off,1,63,64,,,,80 3F 40
+33.819760,Arturia KeyStep 37,note_on,1,65,59,,,,90 41 3B
+33.884767,Arturia KeyStep 37,note_off,1,65,64,,,,80 41 40
+33.954908,Arturia KeyStep 37,note_on,1,67,65,,,,90 43 41
+34.019676,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+34.084940,Arturia KeyStep 37,note_on,1,72,26,,,,90 48 1A
+34.149821,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+34.219786,Arturia KeyStep 37,note_on,1,63,59,,,,90 3F 3B
+34.284662,Arturia KeyStep 37,note_off,1,63,64,,,,80 3F 40
+34.349702,Arturia KeyStep 37,note_on,1,65,59,,,,90 41 3B
+34.414672,Arturia KeyStep 37,note_off,1,65,64,,,,80 41 40
+34.484857,Arturia KeyStep 37,note_on,1,67,65,,,,90 43 41
+34.549566,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+34.614774,Arturia KeyStep 37,note_on,1,72,26,,,,90 48 1A
+34.679757,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+34.749672,Arturia KeyStep 37,note_on,1,63,59,,,,90 3F 3B
+34.814604,Arturia KeyStep 37,note_off,1,63,64,,,,80 3F 40
+34.879756,Arturia KeyStep 37,note_on,1,65,75,,,,90 41 4B
+34.944633,Arturia KeyStep 37,note_off,1,65,64,,,,80 41 40
+35.014754,Arturia KeyStep 37,note_on,1,67,97,,,,90 43 61
+35.079572,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+35.144887,Arturia KeyStep 37,note_on,1,70,94,,,,90 46 5E
+35.214557,Arturia KeyStep 37,note_off,1,70,64,,,,80 46 40
+35.279679,Arturia KeyStep 37,note_on,1,72,77,,,,90 48 4D
+35.344577,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+35.414775,Arturia KeyStep 37,note_on,1,65,75,,,,90 41 4B
+35.479680,Arturia KeyStep 37,note_off,1,65,64,,,,80 41 40
+35.544797,Arturia KeyStep 37,note_on,1,67,97,,,,90 43 61
+35.609636,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+35.679609,Arturia KeyStep 37,note_on,1,70,94,,,,90 46 5E
+35.744603,Arturia KeyStep 37,note_off,1,70,64,,,,80 46 40
+35.809624,Arturia KeyStep 37,note_on,1,72,77,,,,90 48 4D
+35.874551,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+35.944616,Arturia KeyStep 37,note_on,1,65,75,,,,90 41 4B
+36.009541,Arturia KeyStep 37,note_off,1,65,64,,,,80 41 40
+36.074501,Arturia KeyStep 37,note_on,1,67,97,,,,90 43 61
+36.139592,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+36.209533,Arturia KeyStep 37,note_on,1,70,94,,,,90 46 5E
+36.274593,Arturia KeyStep 37,note_off,1,70,64,,,,80 46 40
+36.339599,Arturia KeyStep 37,note_on,1,72,77,,,,90 48 4D
+36.404757,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+36.474658,Arturia KeyStep 37,note_on,1,65,75,,,,90 41 4B
+36.539584,Arturia KeyStep 37,note_off,1,65,64,,,,80 41 40
+36.609459,Arturia KeyStep 37,note_on,1,67,97,,,,90 43 61
+36.674434,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+36.739654,Arturia KeyStep 37,note_on,1,70,94,,,,90 46 5E
+36.804483,Arturia KeyStep 37,note_off,1,70,64,,,,80 46 40
+36.874431,Arturia KeyStep 37,note_on,1,72,77,,,,90 48 4D
+36.939516,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+37.004606,Arturia KeyStep 37,note_on,1,65,75,,,,90 41 4B
+37.069536,Arturia KeyStep 37,note_off,1,65,64,,,,80 41 40
+37.139683,Arturia KeyStep 37,note_on,1,67,97,,,,90 43 61
+37.204417,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+37.254402,Arturia KeyStep 37,aftertouch,1,,,,1,,D0 01
+37.254523,Arturia KeyStep 37,aftertouch,1,,,,4,,D0 04
+37.259510,Arturia KeyStep 37,aftertouch,1,,,,7,,D0 07
+37.259614,Arturia KeyStep 37,aftertouch,1,,,,10,,D0 0A
+37.259670,Arturia KeyStep 37,aftertouch,1,,,,13,,D0 0D
+37.264470,Arturia KeyStep 37,aftertouch,1,,,,16,,D0 10
+37.264559,Arturia KeyStep 37,aftertouch,1,,,,19,,D0 13
+37.269523,Arturia KeyStep 37,aftertouch,1,,,,22,,D0 16
+37.269562,Arturia KeyStep 37,aftertouch,1,,,,23,,D0 17
+37.269594,Arturia KeyStep 37,note_on,1,67,97,,,,90 43 61
+37.269613,Arturia KeyStep 37,aftertouch,1,,,,20,,D0 14
+37.274490,Arturia KeyStep 37,aftertouch,1,,,,17,,D0 11
+37.274518,Arturia KeyStep 37,aftertouch,1,,,,14,,D0 0E
+37.279488,Arturia KeyStep 37,aftertouch,1,,,,11,,D0 0B
+37.279513,Arturia KeyStep 37,aftertouch,1,,,,8,,D0 08
+37.279529,Arturia KeyStep 37,aftertouch,1,,,,5,,D0 05
+37.284350,Arturia KeyStep 37,aftertouch,1,,,,2,,D0 02
+37.284371,Arturia KeyStep 37,aftertouch,1,,,,0,,D0 00
+37.334587,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+37.404525,Arturia KeyStep 37,note_on,1,70,94,,,,90 46 5E
+37.469448,Arturia KeyStep 37,note_off,1,70,64,,,,80 46 40
+37.534452,Arturia KeyStep 37,note_on,1,72,77,,,,90 48 4D
+37.599456,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+37.669436,Arturia KeyStep 37,note_on,1,55,95,,,,90 37 5F
+37.734536,Arturia KeyStep 37,note_off,1,55,64,,,,80 37 40
+37.799376,Arturia KeyStep 37,note_on,1,65,75,,,,90 41 4B
+37.869583,Arturia KeyStep 37,note_off,1,65,64,,,,80 41 40
+37.934514,Arturia KeyStep 37,note_on,1,67,97,,,,90 43 61
+37.999426,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+38.069465,Arturia KeyStep 37,note_on,1,70,94,,,,90 46 5E
+38.134406,Arturia KeyStep 37,note_off,1,70,64,,,,80 46 40
+38.199588,Arturia KeyStep 37,note_on,1,72,77,,,,90 48 4D
+38.264418,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+38.334484,Arturia KeyStep 37,note_on,1,55,95,,,,90 37 5F
+38.399452,Arturia KeyStep 37,note_off,1,55,64,,,,80 37 40
+38.464371,Arturia KeyStep 37,note_on,1,65,75,,,,90 41 4B
+38.529292,Arturia KeyStep 37,note_off,1,65,64,,,,80 41 40
+38.599497,Arturia KeyStep 37,note_on,1,67,97,,,,90 43 61
+38.639383,Arturia KeyStep 37,aftertouch,1,,,,1,,D0 01
+38.644419,Arturia KeyStep 37,aftertouch,1,,,,2,,D0 02
+38.649356,Arturia KeyStep 37,aftertouch,1,,,,3,,D0 03
+38.649451,Arturia KeyStep 37,aftertouch,1,,,,4,,D0 04
+38.649496,Arturia KeyStep 37,aftertouch,1,,,,5,,D0 05
+38.654183,Arturia KeyStep 37,aftertouch,1,,,,7,,D0 07
+38.654233,Arturia KeyStep 37,aftertouch,1,,,,8,,D0 08
+38.659316,Arturia KeyStep 37,aftertouch,1,,,,9,,D0 09
+38.659339,Arturia KeyStep 37,aftertouch,1,,,,10,,D0 0A
+38.659358,Arturia KeyStep 37,aftertouch,1,,,,11,,D0 0B
+38.664471,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+38.664638,Arturia KeyStep 37,aftertouch,1,,,,12,,D0 0C
+38.669219,Arturia KeyStep 37,aftertouch,1,,,,13,,D0 0D
+38.669239,Arturia KeyStep 37,aftertouch,1,,,,14,,D0 0E
+38.674312,Arturia KeyStep 37,aftertouch,1,,,,15,,D0 0F
+38.679301,Arturia KeyStep 37,aftertouch,1,,,,17,,D0 11
+38.679320,Arturia KeyStep 37,aftertouch,1,,,,18,,D0 12
+38.679336,Arturia KeyStep 37,aftertouch,1,,,,21,,D0 15
+38.684242,Arturia KeyStep 37,aftertouch,1,,,,22,,D0 16
+38.689332,Arturia KeyStep 37,aftertouch,1,,,,23,,D0 17
+38.689351,Arturia KeyStep 37,aftertouch,1,,,,25,,D0 19
+38.694272,Arturia KeyStep 37,aftertouch,1,,,,26,,D0 1A
+38.699352,Arturia KeyStep 37,aftertouch,1,,,,28,,D0 1C
+38.709421,Arturia KeyStep 37,aftertouch,1,,,,29,,D0 1D
+38.724320,Arturia KeyStep 37,aftertouch,1,,,,31,,D0 1F
+38.729326,Arturia KeyStep 37,note_on,1,70,94,,,,90 46 5E
+38.734194,Arturia KeyStep 37,aftertouch,1,,,,33,,D0 21
+38.764318,Arturia KeyStep 37,aftertouch,1,,,,31,,D0 1F
+38.794408,Arturia KeyStep 37,note_off,1,70,64,,,,80 46 40
+38.864635,Arturia KeyStep 37,note_on,1,72,77,,,,90 48 4D
+38.889397,Arturia KeyStep 37,aftertouch,1,,,,29,,D0 1D
+38.929296,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+38.929355,Arturia KeyStep 37,aftertouch,1,,,,28,,D0 1C
+38.944423,Arturia KeyStep 37,aftertouch,1,,,,26,,D0 1A
+38.954347,Arturia KeyStep 37,aftertouch,1,,,,25,,D0 19
+38.994349,Arturia KeyStep 37,note_on,1,55,95,,,,90 37 5F
+39.009327,Arturia KeyStep 37,aftertouch,1,,,,23,,D0 17
+39.019248,Arturia KeyStep 37,aftertouch,1,,,,22,,D0 16
+39.019300,Arturia KeyStep 37,aftertouch,1,,,,21,,D0 15
+39.019321,Arturia KeyStep 37,aftertouch,1,,,,20,,D0 14
+39.024352,Arturia KeyStep 37,aftertouch,1,,,,18,,D0 12
+39.024376,Arturia KeyStep 37,aftertouch,1,,,,17,,D0 11
+39.029299,Arturia KeyStep 37,aftertouch,1,,,,16,,D0 10
+39.029339,Arturia KeyStep 37,aftertouch,1,,,,15,,D0 0F
+39.034281,Arturia KeyStep 37,aftertouch,1,,,,14,,D0 0E
+39.034306,Arturia KeyStep 37,aftertouch,1,,,,13,,D0 0D
+39.059337,Arturia KeyStep 37,aftertouch,1,,,,14,,D0 0E
+39.059409,Arturia KeyStep 37,aftertouch,1,,,,15,,D0 0F
+39.059437,Arturia KeyStep 37,note_off,1,55,64,,,,80 37 40
+39.064286,Arturia KeyStep 37,aftertouch,1,,,,16,,D0 10
+39.064314,Arturia KeyStep 37,aftertouch,1,,,,18,,D0 12
+39.069198,Arturia KeyStep 37,aftertouch,1,,,,20,,D0 14
+39.069238,Arturia KeyStep 37,aftertouch,1,,,,22,,D0 16
+39.069269,Arturia KeyStep 37,aftertouch,1,,,,23,,D0 17
+39.074140,Arturia KeyStep 37,aftertouch,1,,,,25,,D0 19
+39.079355,Arturia KeyStep 37,aftertouch,1,,,,26,,D0 1A
+39.079377,Arturia KeyStep 37,aftertouch,1,,,,28,,D0 1C
+39.084252,Arturia KeyStep 37,aftertouch,1,,,,29,,D0 1D
+39.129511,Arturia KeyStep 37,note_on,1,65,75,,,,90 41 4B
+39.159358,Arturia KeyStep 37,aftertouch,1,,,,28,,D0 1C
+39.169218,Arturia KeyStep 37,aftertouch,1,,,,26,,D0 1A
+39.179276,Arturia KeyStep 37,aftertouch,1,,,,25,,D0 19
+39.179306,Arturia KeyStep 37,aftertouch,1,,,,23,,D0 17
+39.179323,Arturia KeyStep 37,aftertouch,1,,,,22,,D0 16
+39.184157,Arturia KeyStep 37,aftertouch,1,,,,21,,D0 15
+39.189158,Arturia KeyStep 37,aftertouch,1,,,,20,,D0 14
+39.194189,Arturia KeyStep 37,note_off,1,65,64,,,,80 41 40
+39.194214,Arturia KeyStep 37,aftertouch,1,,,,18,,D0 12
+39.209249,Arturia KeyStep 37,aftertouch,1,,,,17,,D0 11
+39.229177,Arturia KeyStep 37,aftertouch,1,,,,18,,D0 12
+39.234165,Arturia KeyStep 37,aftertouch,1,,,,20,,D0 14
+39.259351,Arturia KeyStep 37,note_on,1,67,97,,,,90 43 61
+39.264262,Arturia KeyStep 37,aftertouch,1,,,,18,,D0 12
+39.269268,Arturia KeyStep 37,aftertouch,1,,,,17,,D0 11
+39.274226,Arturia KeyStep 37,aftertouch,1,,,,16,,D0 10
+39.279189,Arturia KeyStep 37,aftertouch,1,,,,15,,D0 0F
+39.284283,Arturia KeyStep 37,aftertouch,1,,,,14,,D0 0E
+39.289220,Arturia KeyStep 37,aftertouch,1,,,,13,,D0 0D
+39.299277,Arturia KeyStep 37,aftertouch,1,,,,14,,D0 0E
+39.304239,Arturia KeyStep 37,aftertouch,1,,,,15,,D0 0F
+39.304278,Arturia KeyStep 37,aftertouch,1,,,,16,,D0 10
+39.319359,Arturia KeyStep 37,aftertouch,1,,,,17,,D0 11
+39.319383,Arturia KeyStep 37,aftertouch,1,,,,20,,D0 14
+39.324263,Arturia KeyStep 37,aftertouch,1,,,,21,,D0 15
+39.329275,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+39.329308,Arturia KeyStep 37,aftertouch,1,,,,22,,D0 16
+39.334178,Arturia KeyStep 37,aftertouch,1,,,,23,,D0 17
+39.339358,Arturia KeyStep 37,aftertouch,1,,,,25,,D0 19
+39.344247,Arturia KeyStep 37,aftertouch,1,,,,26,,D0 1A
+39.349273,Arturia KeyStep 37,aftertouch,1,,,,28,,D0 1C
+39.349319,Arturia KeyStep 37,aftertouch,1,,,,29,,D0 1D
+39.359265,Arturia KeyStep 37,aftertouch,1,,,,31,,D0 1F
+39.364173,Arturia KeyStep 37,aftertouch,1,,,,32,,D0 20
+39.369360,Arturia KeyStep 37,aftertouch,1,,,,34,,D0 22
+39.379157,Arturia KeyStep 37,aftertouch,1,,,,36,,D0 24
+39.394301,Arturia KeyStep 37,note_on,1,70,94,,,,90 46 5E
+39.409265,Arturia KeyStep 37,aftertouch,1,,,,38,,D0 26
+39.449179,Arturia KeyStep 37,aftertouch,1,,,,40,,D0 28
+39.459212,Arturia KeyStep 37,note_off,1,70,64,,,,80 46 40
+39.489156,Arturia KeyStep 37,aftertouch,1,,,,42,,D0 2A
+39.499178,Arturia KeyStep 37,aftertouch,1,,,,44,,D0 2C
+39.529343,Arturia KeyStep 37,note_on,1,72,77,,,,90 48 4D
+39.589374,Arturia KeyStep 37,aftertouch,1,,,,42,,D0 2A
+39.594397,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+39.654508,Arturia KeyStep 37,aftertouch,1,,,,40,,D0 28
+39.659395,Arturia KeyStep 37,note_on,1,55,95,,,,90 37 5F
+39.724478,Arturia KeyStep 37,note_off,1,55,64,,,,80 37 40
+39.729208,Arturia KeyStep 37,aftertouch,1,,,,38,,D0 26
+39.744320,Arturia KeyStep 37,aftertouch,1,,,,36,,D0 24
+39.769251,Arturia KeyStep 37,aftertouch,1,,,,34,,D0 22
+39.774289,Arturia KeyStep 37,aftertouch,1,,,,32,,D0 20
+39.779346,Arturia KeyStep 37,aftertouch,1,,,,31,,D0 1F
+39.784230,Arturia KeyStep 37,aftertouch,1,,,,29,,D0 1D
+39.784273,Arturia KeyStep 37,aftertouch,1,,,,27,,D0 1B
+39.789143,Arturia KeyStep 37,aftertouch,1,,,,24,,D0 18
+39.789165,Arturia KeyStep 37,aftertouch,1,,,,21,,D0 15
+39.789180,Arturia KeyStep 37,aftertouch,1,,,,18,,D0 12
+39.794206,Arturia KeyStep 37,note_on,1,65,75,,,,90 41 4B
+39.794227,Arturia KeyStep 37,aftertouch,1,,,,15,,D0 0F
+39.794245,Arturia KeyStep 37,aftertouch,1,,,,12,,D0 0C
+39.799211,Arturia KeyStep 37,aftertouch,1,,,,9,,D0 09
+39.799237,Arturia KeyStep 37,aftertouch,1,,,,6,,D0 06
+39.799253,Arturia KeyStep 37,aftertouch,1,,,,3,,D0 03
+39.804274,Arturia KeyStep 37,aftertouch,1,,,,0,,D0 00
+39.859353,Arturia KeyStep 37,note_off,1,65,64,,,,80 41 40
+39.924502,Arturia KeyStep 37,note_on,1,67,97,,,,90 43 61
+39.989320,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+40.059331,Arturia KeyStep 37,note_on,1,70,94,,,,90 46 5E
+40.124324,Arturia KeyStep 37,note_off,1,70,64,,,,80 46 40
+40.189456,Arturia KeyStep 37,note_on,1,72,77,,,,90 48 4D
+40.254276,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+40.299401,Arturia KeyStep 37,aftertouch,1,,,,1,,D0 01
+40.304263,Arturia KeyStep 37,aftertouch,1,,,,4,,D0 04
+40.304304,Arturia KeyStep 37,aftertouch,1,,,,7,,D0 07
+40.309197,Arturia KeyStep 37,aftertouch,1,,,,10,,D0 0A
+40.309230,Arturia KeyStep 37,aftertouch,1,,,,13,,D0 0D
+40.309255,Arturia KeyStep 37,aftertouch,1,,,,16,,D0 10
+40.314227,Arturia KeyStep 37,aftertouch,1,,,,19,,D0 13
+40.314250,Arturia KeyStep 37,aftertouch,1,,,,22,,D0 16
+40.319168,Arturia KeyStep 37,aftertouch,1,,,,25,,D0 19
+40.319194,Arturia KeyStep 37,aftertouch,1,,,,28,,D0 1C
+40.319212,Arturia KeyStep 37,aftertouch,1,,,,31,,D0 1F
+40.324231,Arturia KeyStep 37,aftertouch,1,,,,34,,D0 22
+40.324265,Arturia KeyStep 37,note_on,1,72,77,,,,90 48 4D
+40.324285,Arturia KeyStep 37,aftertouch,1,,,,37,,D0 25
+40.329248,Arturia KeyStep 37,aftertouch,1,,,,40,,D0 28
+40.329268,Arturia KeyStep 37,aftertouch,1,,,,43,,D0 2B
+40.329282,Arturia KeyStep 37,aftertouch,1,,,,46,,D0 2E
+40.334129,Arturia KeyStep 37,aftertouch,1,,,,49,,D0 31
+40.334148,Arturia KeyStep 37,aftertouch,1,,,,52,,D0 34
+40.339147,Arturia KeyStep 37,aftertouch,1,,,,55,,D0 37
+40.339171,Arturia KeyStep 37,aftertouch,1,,,,58,,D0 3A
+40.339186,Arturia KeyStep 37,aftertouch,1,,,,61,,D0 3D
+40.344102,Arturia KeyStep 37,aftertouch,1,,,,64,,D0 40
+40.344125,Arturia KeyStep 37,aftertouch,1,,,,67,,D0 43
+40.349189,Arturia KeyStep 37,aftertouch,1,,,,64,,D0 40
+40.349207,Arturia KeyStep 37,aftertouch,1,,,,61,,D0 3D
+40.349223,Arturia KeyStep 37,aftertouch,1,,,,58,,D0 3A
+40.354115,Arturia KeyStep 37,aftertouch,1,,,,55,,D0 37
+40.354140,Arturia KeyStep 37,aftertouch,1,,,,52,,D0 34
+40.359089,Arturia KeyStep 37,aftertouch,1,,,,49,,D0 31
+40.359121,Arturia KeyStep 37,aftertouch,1,,,,46,,D0 2E
+40.359147,Arturia KeyStep 37,aftertouch,1,,,,43,,D0 2B
+40.364245,Arturia KeyStep 37,aftertouch,1,,,,40,,D0 28
+40.364261,Arturia KeyStep 37,aftertouch,1,,,,37,,D0 25
+40.369196,Arturia KeyStep 37,aftertouch,1,,,,34,,D0 22
+40.369224,Arturia KeyStep 37,aftertouch,1,,,,31,,D0 1F
+40.369241,Arturia KeyStep 37,aftertouch,1,,,,28,,D0 1C
+40.374211,Arturia KeyStep 37,aftertouch,1,,,,25,,D0 19
+40.374228,Arturia KeyStep 37,aftertouch,1,,,,22,,D0 16
+40.379198,Arturia KeyStep 37,aftertouch,1,,,,19,,D0 13
+40.379221,Arturia KeyStep 37,aftertouch,1,,,,22,,D0 16
+40.379235,Arturia KeyStep 37,aftertouch,1,,,,25,,D0 19
+40.384276,Arturia KeyStep 37,aftertouch,1,,,,28,,D0 1C
+40.384309,Arturia KeyStep 37,aftertouch,1,,,,31,,D0 1F
+40.389143,Arturia KeyStep 37,aftertouch,1,,,,34,,D0 22
+40.389165,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+40.389181,Arturia KeyStep 37,aftertouch,1,,,,37,,D0 25
+40.389207,Arturia KeyStep 37,aftertouch,1,,,,40,,D0 28
+40.394113,Arturia KeyStep 37,aftertouch,1,,,,43,,D0 2B
+40.394138,Arturia KeyStep 37,aftertouch,1,,,,46,,D0 2E
+40.399317,Arturia KeyStep 37,aftertouch,1,,,,49,,D0 31
+40.399338,Arturia KeyStep 37,aftertouch,1,,,,52,,D0 34
+40.399355,Arturia KeyStep 37,aftertouch,1,,,,55,,D0 37
+40.404108,Arturia KeyStep 37,aftertouch,1,,,,58,,D0 3A
+40.404129,Arturia KeyStep 37,aftertouch,1,,,,61,,D0 3D
+40.409237,Arturia KeyStep 37,aftertouch,1,,,,64,,D0 40
+40.409263,Arturia KeyStep 37,aftertouch,1,,,,67,,D0 43
+40.409280,Arturia KeyStep 37,aftertouch,1,,,,70,,D0 46
+40.414132,Arturia KeyStep 37,aftertouch,1,,,,73,,D0 49
+40.414157,Arturia KeyStep 37,aftertouch,1,,,,76,,D0 4C
+40.419108,Arturia KeyStep 37,aftertouch,1,,,,79,,D0 4F
+40.419125,Arturia KeyStep 37,aftertouch,1,,,,82,,D0 52
+40.419137,Arturia KeyStep 37,aftertouch,1,,,,85,,D0 55
+40.424173,Arturia KeyStep 37,aftertouch,1,,,,82,,D0 52
+40.424194,Arturia KeyStep 37,aftertouch,1,,,,79,,D0 4F
+40.429263,Arturia KeyStep 37,aftertouch,1,,,,76,,D0 4C
+40.429283,Arturia KeyStep 37,aftertouch,1,,,,73,,D0 49
+40.429298,Arturia KeyStep 37,aftertouch,1,,,,70,,D0 46
+40.434263,Arturia KeyStep 37,aftertouch,1,,,,67,,D0 43
+40.434302,Arturia KeyStep 37,aftertouch,1,,,,64,,D0 40
+40.439118,Arturia KeyStep 37,aftertouch,1,,,,61,,D0 3D
+40.439136,Arturia KeyStep 37,aftertouch,1,,,,58,,D0 3A
+40.439159,Arturia KeyStep 37,aftertouch,1,,,,55,,D0 37
+40.444076,Arturia KeyStep 37,aftertouch,1,,,,52,,D0 34
+40.444098,Arturia KeyStep 37,aftertouch,1,,,,49,,D0 31
+40.449134,Arturia KeyStep 37,aftertouch,1,,,,46,,D0 2E
+40.449157,Arturia KeyStep 37,aftertouch,1,,,,43,,D0 2B
+40.449169,Arturia KeyStep 37,aftertouch,1,,,,40,,D0 28
+40.454162,Arturia KeyStep 37,aftertouch,1,,,,37,,D0 25
+40.454179,Arturia KeyStep 37,aftertouch,1,,,,34,,D0 22
+40.454208,Arturia KeyStep 37,note_on,1,53,75,,,,90 35 4B
+40.459177,Arturia KeyStep 37,aftertouch,1,,,,31,,D0 1F
+40.459197,Arturia KeyStep 37,aftertouch,1,,,,28,,D0 1C
+40.459209,Arturia KeyStep 37,aftertouch,1,,,,25,,D0 19
+40.464298,Arturia KeyStep 37,aftertouch,1,,,,22,,D0 16
+40.464320,Arturia KeyStep 37,aftertouch,1,,,,19,,D0 13
+40.469215,Arturia KeyStep 37,aftertouch,1,,,,16,,D0 10
+40.469234,Arturia KeyStep 37,aftertouch,1,,,,13,,D0 0D
+40.469248,Arturia KeyStep 37,aftertouch,1,,,,10,,D0 0A
+40.474196,Arturia KeyStep 37,aftertouch,1,,,,7,,D0 07
+40.474214,Arturia KeyStep 37,aftertouch,1,,,,4,,D0 04
+40.479152,Arturia KeyStep 37,aftertouch,1,,,,1,,D0 01
+40.479190,Arturia KeyStep 37,aftertouch,1,,,,0,,D0 00
+40.519222,Arturia KeyStep 37,note_off,1,53,64,,,,80 35 40
+40.589575,Arturia KeyStep 37,note_on,1,55,95,,,,90 37 5F
+40.654303,Arturia KeyStep 37,note_off,1,55,64,,,,80 37 40
+40.724320,Arturia KeyStep 37,note_on,1,65,75,,,,90 41 4B
+40.789331,Arturia KeyStep 37,note_off,1,65,64,,,,80 41 40
+40.854289,Arturia KeyStep 37,note_on,1,67,97,,,,90 43 61
+40.919215,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+40.989389,Arturia KeyStep 37,note_on,1,70,94,,,,90 46 5E
+41.054303,Arturia KeyStep 37,note_off,1,70,64,,,,80 46 40
+41.119380,Arturia KeyStep 37,note_on,1,72,77,,,,90 48 4D
+41.184197,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+41.254209,Arturia KeyStep 37,note_on,1,53,75,,,,90 35 4B
+41.319218,Arturia KeyStep 37,note_off,1,53,64,,,,80 35 40
+41.384248,Arturia KeyStep 37,note_on,1,55,95,,,,90 37 5F
+41.449176,Arturia KeyStep 37,note_off,1,55,64,,,,80 37 40
+41.519187,Arturia KeyStep 37,note_on,1,65,75,,,,90 41 4B
+41.584205,Arturia KeyStep 37,note_off,1,65,64,,,,80 41 40
+41.649302,Arturia KeyStep 37,note_on,1,67,97,,,,90 43 61
+41.714092,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+41.784173,Arturia KeyStep 37,note_on,1,70,94,,,,90 46 5E
+41.849134,Arturia KeyStep 37,note_off,1,70,64,,,,80 46 40
+41.914290,Arturia KeyStep 37,note_on,1,72,77,,,,90 48 4D
+41.984141,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+42.049342,Arturia KeyStep 37,note_on,1,53,75,,,,90 35 4B
+42.114264,Arturia KeyStep 37,note_off,1,53,64,,,,80 35 40
+42.184197,Arturia KeyStep 37,note_on,1,55,95,,,,90 37 5F
+42.249229,Arturia KeyStep 37,note_off,1,55,64,,,,80 37 40
+42.314205,Arturia KeyStep 37,note_on,1,65,75,,,,90 41 4B
+42.379037,Arturia KeyStep 37,note_off,1,65,64,,,,80 41 40
+42.449047,Arturia KeyStep 37,note_on,1,67,97,,,,90 43 61
+42.514152,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+42.579072,Arturia KeyStep 37,note_on,1,70,94,,,,90 46 5E
+42.644266,Arturia KeyStep 37,note_off,1,70,64,,,,80 46 40
+42.714097,Arturia KeyStep 37,note_on,1,72,77,,,,90 48 4D
+42.779133,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+42.844277,Arturia KeyStep 37,note_on,1,53,75,,,,90 35 4B
+42.909168,Arturia KeyStep 37,note_off,1,53,64,,,,80 35 40
+42.979177,Arturia KeyStep 37,note_on,1,55,95,,,,90 37 5F
+43.044227,Arturia KeyStep 37,note_off,1,55,64,,,,80 37 40
+43.109139,Arturia KeyStep 37,note_on,1,67,97,,,,90 43 61
+43.174130,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+43.244084,Arturia KeyStep 37,note_on,1,70,94,,,,90 46 5E
+43.309175,Arturia KeyStep 37,note_off,1,70,64,,,,80 46 40
+43.379155,Arturia KeyStep 37,note_on,1,72,77,,,,90 48 4D
+43.444196,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+43.509157,Arturia KeyStep 37,note_on,1,72,77,,,,90 48 4D
+43.574062,Arturia KeyStep 37,note_off,1,72,64,,,,80 48 40
+43.644089,Arturia KeyStep 37,note_on,1,55,95,,,,90 37 5F
+43.689038,Arturia KeyStep 37,aftertouch,1,,,,3,,D0 03
+43.689156,Arturia KeyStep 37,aftertouch,1,,,,6,,D0 06
+43.689203,Arturia KeyStep 37,aftertouch,1,,,,9,,D0 09
+43.693934,Arturia KeyStep 37,aftertouch,1,,,,12,,D0 0C
+43.694026,Arturia KeyStep 37,aftertouch,1,,,,15,,D0 0F
+43.698958,Arturia KeyStep 37,aftertouch,1,,,,18,,D0 12
+43.699047,Arturia KeyStep 37,aftertouch,1,,,,21,,D0 15
+43.699084,Arturia KeyStep 37,aftertouch,1,,,,24,,D0 18
+43.704100,Arturia KeyStep 37,aftertouch,1,,,,27,,D0 1B
+43.704138,Arturia KeyStep 37,aftertouch,1,,,,30,,D0 1E
+43.708934,Arturia KeyStep 37,aftertouch,1,,,,33,,D0 21
+43.708964,Arturia KeyStep 37,note_off,1,55,64,,,,80 37 40
+43.708993,Arturia KeyStep 37,aftertouch,1,,,,36,,D0 24
+43.709011,Arturia KeyStep 37,aftertouch,1,,,,39,,D0 27
+43.714008,Arturia KeyStep 37,aftertouch,1,,,,42,,D0 2A
+43.714032,Arturia KeyStep 37,aftertouch,1,,,,45,,D0 2D
+43.718959,Arturia KeyStep 37,aftertouch,1,,,,48,,D0 30
+43.718988,Arturia KeyStep 37,aftertouch,1,,,,51,,D0 33
+43.719010,Arturia KeyStep 37,aftertouch,1,,,,54,,D0 36
+43.723930,Arturia KeyStep 37,aftertouch,1,,,,57,,D0 39
+43.723950,Arturia KeyStep 37,aftertouch,1,,,,60,,D0 3C
+43.728927,Arturia KeyStep 37,aftertouch,1,,,,63,,D0 3F
+43.728946,Arturia KeyStep 37,aftertouch,1,,,,66,,D0 42
+43.728971,Arturia KeyStep 37,aftertouch,1,,,,69,,D0 45
+43.733871,Arturia KeyStep 37,aftertouch,1,,,,72,,D0 48
+43.733908,Arturia KeyStep 37,aftertouch,1,,,,75,,D0 4B
+43.739017,Arturia KeyStep 37,aftertouch,1,,,,78,,D0 4E
+43.739039,Arturia KeyStep 37,aftertouch,1,,,,81,,D0 51
+43.739054,Arturia KeyStep 37,aftertouch,1,,,,84,,D0 54
+43.744024,Arturia KeyStep 37,aftertouch,1,,,,87,,D0 57
+43.744053,Arturia KeyStep 37,aftertouch,1,,,,90,,D0 5A
+43.749051,Arturia KeyStep 37,aftertouch,1,,,,93,,D0 5D
+43.749071,Arturia KeyStep 37,aftertouch,1,,,,96,,D0 60
+43.749084,Arturia KeyStep 37,aftertouch,1,,,,99,,D0 63
+43.753940,Arturia KeyStep 37,aftertouch,1,,,,96,,D0 60
+43.758912,Arturia KeyStep 37,aftertouch,1,,,,94,,D0 5E
+43.764032,Arturia KeyStep 37,aftertouch,1,,,,91,,D0 5B
+43.768992,Arturia KeyStep 37,aftertouch,1,,,,90,,D0 5A
+43.773979,Arturia KeyStep 37,aftertouch,1,,,,87,,D0 57
+43.774039,Arturia KeyStep 37,note_on,1,50,84,,,,90 32 54
+43.774066,Arturia KeyStep 37,aftertouch,1,,,,86,,D0 56
+43.778991,Arturia KeyStep 37,aftertouch,1,,,,83,,D0 53
+43.779011,Arturia KeyStep 37,aftertouch,1,,,,82,,D0 52
+43.779026,Arturia KeyStep 37,aftertouch,1,,,,79,,D0 4F
+43.783857,Arturia KeyStep 37,aftertouch,1,,,,76,,D0 4C
+43.788859,Arturia KeyStep 37,aftertouch,1,,,,73,,D0 49
+43.788879,Arturia KeyStep 37,aftertouch,1,,,,72,,D0 48
+43.788894,Arturia KeyStep 37,aftertouch,1,,,,69,,D0 45
+43.798987,Arturia KeyStep 37,aftertouch,1,,,,66,,D0 42
+43.799011,Arturia KeyStep 37,aftertouch,1,,,,63,,D0 3F
+43.799026,Arturia KeyStep 37,aftertouch,1,,,,60,,D0 3C
+43.803902,Arturia KeyStep 37,aftertouch,1,,,,57,,D0 39
+43.803924,Arturia KeyStep 37,aftertouch,1,,,,54,,D0 36
+43.808990,Arturia KeyStep 37,aftertouch,1,,,,52,,D0 34
+43.809021,Arturia KeyStep 37,aftertouch,1,,,,49,,D0 31
+43.813973,Arturia KeyStep 37,aftertouch,1,,,,46,,D0 2E
+43.813994,Arturia KeyStep 37,aftertouch,1,,,,45,,D0 2D
+43.818931,Arturia KeyStep 37,aftertouch,1,,,,42,,D0 2A
+43.818970,Arturia KeyStep 37,aftertouch,1,,,,39,,D0 27
+43.818988,Arturia KeyStep 37,aftertouch,1,,,,36,,D0 24
+43.823874,Arturia KeyStep 37,aftertouch,1,,,,33,,D0 21
+43.823900,Arturia KeyStep 37,aftertouch,1,,,,30,,D0 1E
+43.828940,Arturia KeyStep 37,aftertouch,1,,,,27,,D0 1B
+43.828958,Arturia KeyStep 37,aftertouch,1,,,,24,,D0 18
+43.828972,Arturia KeyStep 37,aftertouch,1,,,,21,,D0 15
+43.833901,Arturia KeyStep 37,aftertouch,1,,,,18,,D0 12
+43.833919,Arturia KeyStep 37,aftertouch,1,,,,15,,D0 0F
+43.838904,Arturia KeyStep 37,aftertouch,1,,,,12,,D0 0C
+43.838923,Arturia KeyStep 37,aftertouch,1,,,,9,,D0 09
+43.838941,Arturia KeyStep 37,note_off,1,50,64,,,,80 32 40
+43.838958,Arturia KeyStep 37,aftertouch,1,,,,6,,D0 06
+43.843869,Arturia KeyStep 37,aftertouch,1,,,,3,,D0 03
+43.843886,Arturia KeyStep 37,aftertouch,1,,,,0,,D0 00
+43.909008,Arturia KeyStep 37,note_on,1,50,84,,,,90 32 54
+43.974107,Arturia KeyStep 37,note_off,1,50,64,,,,80 32 40
+44.039125,Arturia KeyStep 37,note_on,1,55,95,,,,90 37 5F
+44.104129,Arturia KeyStep 37,note_off,1,55,64,,,,80 37 40
+44.174121,Arturia KeyStep 37,note_on,1,64,96,,,,90 40 60
+44.238977,Arturia KeyStep 37,note_off,1,64,64,,,,80 40 40
+44.304032,Arturia KeyStep 37,note_on,1,67,97,,,,90 43 61
+44.369011,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+44.439134,Arturia KeyStep 37,note_on,1,50,84,,,,90 32 54
+44.504134,Arturia KeyStep 37,note_off,1,50,64,,,,80 32 40
+44.569095,Arturia KeyStep 37,note_on,1,55,95,,,,90 37 5F
+44.633953,Arturia KeyStep 37,note_off,1,55,64,,,,80 37 40
+44.704136,Arturia KeyStep 37,note_on,1,64,96,,,,90 40 60
+44.768988,Arturia KeyStep 37,note_off,1,64,64,,,,80 40 40
+44.839174,Arturia KeyStep 37,note_on,1,67,97,,,,90 43 61
+44.904104,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+44.969058,Arturia KeyStep 37,note_on,1,50,84,,,,90 32 54
+45.034064,Arturia KeyStep 37,note_off,1,50,64,,,,80 32 40
+45.104214,Arturia KeyStep 37,note_on,1,55,95,,,,90 37 5F
+45.168955,Arturia KeyStep 37,note_off,1,55,64,,,,80 37 40
+45.234143,Arturia KeyStep 37,note_on,1,64,96,,,,90 40 60
+45.299101,Arturia KeyStep 37,note_off,1,64,64,,,,80 40 40
+45.369293,Arturia KeyStep 37,note_on,1,67,97,,,,90 43 61
+45.433931,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+45.499135,Arturia KeyStep 37,note_on,1,50,84,,,,90 32 54
+45.563916,Arturia KeyStep 37,note_off,1,50,64,,,,80 32 40
+45.634003,Arturia KeyStep 37,note_on,1,55,95,,,,90 37 5F
+45.698957,Arturia KeyStep 37,note_off,1,55,64,,,,80 37 40
+45.764027,Arturia KeyStep 37,note_on,1,64,96,,,,90 40 60
+45.828929,Arturia KeyStep 37,note_off,1,64,64,,,,80 40 40
+45.898925,Arturia KeyStep 37,note_on,1,67,97,,,,90 43 61
+45.963941,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+46.029069,Arturia KeyStep 37,note_on,1,50,84,,,,90 32 54
+46.094072,Arturia KeyStep 37,note_off,1,50,64,,,,80 32 40
+46.164068,Arturia KeyStep 37,note_on,1,55,95,,,,90 37 5F
+46.228849,Arturia KeyStep 37,note_off,1,55,64,,,,80 37 40
+46.298905,Arturia KeyStep 37,note_on,1,64,96,,,,90 40 60
+46.363998,Arturia KeyStep 37,note_off,1,64,64,,,,80 40 40
+46.429006,Arturia KeyStep 37,note_on,1,67,97,,,,90 43 61
+46.494059,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+46.563904,Arturia KeyStep 37,note_on,1,50,84,,,,90 32 54
+46.628918,Arturia KeyStep 37,note_off,1,50,64,,,,80 32 40
+46.693862,Arturia KeyStep 37,note_on,1,55,95,,,,90 37 5F
+46.758895,Arturia KeyStep 37,note_off,1,55,64,,,,80 37 40
+46.828853,Arturia KeyStep 37,note_on,1,64,96,,,,90 40 60
+46.893951,Arturia KeyStep 37,note_off,1,64,64,,,,80 40 40
+46.958967,Arturia KeyStep 37,note_on,1,67,97,,,,90 43 61
+47.023904,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+47.093823,Arturia KeyStep 37,note_on,1,50,84,,,,90 32 54
+47.158967,Arturia KeyStep 37,note_off,1,50,64,,,,80 32 40
+47.223644,Arturia KeyStep 37,note_on,1,55,95,,,,90 37 5F
+47.288861,Arturia KeyStep 37,note_off,1,55,64,,,,80 37 40
+47.358933,Arturia KeyStep 37,note_on,1,64,96,,,,90 40 60
+47.423971,Arturia KeyStep 37,note_off,1,64,64,,,,80 40 40
+47.488977,Arturia KeyStep 37,note_on,1,67,97,,,,90 43 61
+47.558953,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+47.623970,Arturia KeyStep 37,note_on,1,50,84,,,,90 32 54
+47.688775,Arturia KeyStep 37,note_off,1,50,64,,,,80 32 40
+47.758885,Arturia KeyStep 37,note_on,1,55,95,,,,90 37 5F
+47.823817,Arturia KeyStep 37,note_off,1,55,64,,,,80 37 40
+47.888912,Arturia KeyStep 37,note_on,1,64,96,,,,90 40 60
+47.953815,Arturia KeyStep 37,note_off,1,64,64,,,,80 40 40
+48.023746,Arturia KeyStep 37,note_on,1,67,97,,,,90 43 61
+48.088865,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+48.153856,Arturia KeyStep 37,note_on,1,50,84,,,,90 32 54
+48.218809,Arturia KeyStep 37,note_off,1,50,64,,,,80 32 40
+48.288843,Arturia KeyStep 37,note_on,1,55,95,,,,90 37 5F
+48.353732,Arturia KeyStep 37,note_off,1,55,64,,,,80 37 40
+48.418757,Arturia KeyStep 37,note_on,1,64,96,,,,90 40 60
+48.483643,Arturia KeyStep 37,note_off,1,64,64,,,,80 40 40
+48.553811,Arturia KeyStep 37,note_on,1,67,97,,,,90 43 61
+48.618866,Arturia KeyStep 37,note_off,1,67,64,,,,80 43 40
+48.683881,Arturia KeyStep 37,note_on,1,50,84,,,,90 32 54
+48.748756,Arturia KeyStep 37,note_off,1,50,64,,,,80 32 40
+48.818768,Arturia KeyStep 37,note_on,1,55,95,,,,90 37 5F
+48.883652,Arturia KeyStep 37,note_off,1,55,64,,,,80 37 40
+48.908901,Arturia KeyStep 37,control_change,1,,,51,127,,B0 33 7F
+48.909015,Arturia KeyStep 37,stop,,,,,,,FC
+48.978876,Arturia KeyStep 37,control_change,1,,,51,0,,B0 33 00

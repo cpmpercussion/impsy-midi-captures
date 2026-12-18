@@ -1,0 +1,20 @@
+device = "Keith McMillen QuNexus"
+ports = ["QuNexus Control Surface", "QuNexus Expander", "QuNexus CV"]  # all captured; only Control Surface sent anything
+recorded = 2026-12-18T16:13:28
+duration_seconds = 36.8
+messages = 2049
+notes = 152
+preset = "unknown"  # not noted at capture time
+arpeggiator = false
+played = "Free noodling, mostly short taps, up to 6 notes held. One bend-pad sweep at the end."
+
+[observed]
+layout = "One note per channel, rotating through channels 2-14. Channel 1 carries only the bend pad."
+message_types = ["note_on", "note_off", "aftertouch", "pitchwheel"]
+note_range = [48, 82]
+note_off = "explicit note_off, velocity 0"
+notes = """
+Each note is: pitchwheel, aftertouch, note_on (within about 0.2 ms), then a stream of
+channel aftertouch about every 10 ms, then aftertouch 0, note_off, pitchwheel 0.
+Per-note pitch bend is sent at onset only and is effectively 7-bit.
+"""

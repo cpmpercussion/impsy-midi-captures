@@ -1,0 +1,20 @@
+device = "Arturia KeyStep 37"
+ports = ["Arturia KeyStep 37"]
+recorded = 2026-12-18T16:15:50
+duration_seconds = 47.5
+messages = 922
+notes = 286
+preset = "unknown"  # not noted at capture time
+arpeggiator = "on from 21.3 s (inferred from the Play CC and note timing)"
+played = "Hand-played runs and chords for the first 21 s, then held keys driving the arpeggiator. Strips not touched."
+
+[observed]
+layout = "Everything on channel 1, up to 4 notes held at once."
+message_types = ["note_on", "note_off", "aftertouch", "control_change"]
+note_range = [36, 72]
+note_off = "explicit note_off, velocity 64"
+notes = """
+84 notes before 21.3 s are hand-played; the 202 after are arpeggiator output, one every 130-135 ms.
+Play is CC 54 at 21.3 s and Stop is CC 51 at 48.9 s, each sent as 127 then 0.
+Channel aftertouch appears only in 5 short gestures. Messages arrive on a 5 ms grid.
+"""

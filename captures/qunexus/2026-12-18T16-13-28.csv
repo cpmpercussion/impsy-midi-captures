@@ -1,0 +1,2050 @@
+time,port,type,channel,note,velocity,control,value,pitch,hex
+2.306075,QuNexus Control Surface,pitchwheel,2,,,,,-2688,E1 00 2B
+2.306246,QuNexus Control Surface,aftertouch,2,,,,41,,D1 29
+2.306306,QuNexus Control Surface,note_on,2,79,34,,,,91 4F 22
+2.316336,QuNexus Control Surface,aftertouch,2,,,,70,,D1 46
+2.326793,QuNexus Control Surface,aftertouch,2,,,,102,,D1 66
+2.339694,QuNexus Control Surface,aftertouch,2,,,,126,,D1 7E
+2.349656,QuNexus Control Surface,aftertouch,2,,,,127,,D1 7F
+2.553878,QuNexus Control Surface,pitchwheel,3,,,,,-6656,E2 00 0C
+2.554094,QuNexus Control Surface,aftertouch,3,,,,102,,D2 66
+2.554193,QuNexus Control Surface,note_on,3,74,86,,,,92 4A 56
+2.564053,QuNexus Control Surface,aftertouch,3,,,,30,,D2 1E
+2.574489,QuNexus Control Surface,aftertouch,3,,,,109,,D2 6D
+2.584765,QuNexus Control Surface,aftertouch,3,,,,127,,D2 7F
+2.747621,QuNexus Control Surface,aftertouch,2,,,,118,,D1 76
+2.757916,QuNexus Control Surface,aftertouch,2,,,,104,,D1 68
+2.764190,QuNexus Control Surface,aftertouch,3,,,,95,,D2 5F
+2.766110,QuNexus Control Surface,pitchwheel,4,,,,,-8192,E3 00 00
+2.766211,QuNexus Control Surface,aftertouch,4,,,,127,,D3 7F
+2.766279,QuNexus Control Surface,note_on,4,70,107,,,,93 46 6B
+2.768111,QuNexus Control Surface,aftertouch,2,,,,79,,D1 4F
+2.773965,QuNexus Control Surface,aftertouch,3,,,,37,,D2 25
+2.777190,QuNexus Control Surface,aftertouch,3,,,,0,,D2 00
+2.777326,QuNexus Control Surface,note_off,3,74,0,,,,82 4A 00
+2.777383,QuNexus Control Surface,pitchwheel,3,,,,,0,E2 00 40
+2.779130,QuNexus Control Surface,aftertouch,2,,,,46,,D1 2E
+2.781168,QuNexus Control Surface,aftertouch,2,,,,34,,D1 22
+2.783363,QuNexus Control Surface,aftertouch,2,,,,27,,D1 1B
+2.789316,QuNexus Control Surface,aftertouch,2,,,,0,,D1 00
+2.789375,QuNexus Control Surface,note_off,2,79,0,,,,81 4F 00
+2.789410,QuNexus Control Surface,pitchwheel,2,,,,,0,E1 00 40
+4.449068,QuNexus Control Surface,aftertouch,4,,,,84,,D3 54
+4.449303,QuNexus Control Surface,aftertouch,4,,,,21,,D3 15
+4.451275,QuNexus Control Surface,aftertouch,4,,,,0,,D3 00
+4.451392,QuNexus Control Surface,note_off,4,70,0,,,,83 46 00
+4.451481,QuNexus Control Surface,pitchwheel,4,,,,,0,E3 00 40
+6.231425,QuNexus Control Surface,pitchwheel,5,,,,,-5504,E4 00 15
+6.231627,QuNexus Control Surface,aftertouch,5,,,,84,,D4 54
+6.231722,QuNexus Control Surface,note_on,5,67,71,,,,94 43 47
+6.241551,QuNexus Control Surface,aftertouch,5,,,,37,,D4 25
+6.254418,QuNexus Control Surface,aftertouch,5,,,,111,,D4 6F
+6.264587,QuNexus Control Surface,aftertouch,5,,,,120,,D4 78
+6.274913,QuNexus Control Surface,aftertouch,5,,,,111,,D4 6F
+6.286119,QuNexus Control Surface,aftertouch,5,,,,19,,D4 13
+6.286148,QuNexus Control Surface,pitchwheel,6,,,,,-8064,E5 00 01
+6.286168,QuNexus Control Surface,aftertouch,6,,,,124,,D5 7C
+6.286189,QuNexus Control Surface,note_on,6,69,105,,,,95 45 69
+6.289992,QuNexus Control Surface,aftertouch,5,,,,0,,D4 00
+6.290143,QuNexus Control Surface,note_off,5,67,0,,,,84 43 00
+6.290208,QuNexus Control Surface,pitchwheel,5,,,,,0,E4 00 40
+6.295862,QuNexus Control Surface,aftertouch,6,,,,34,,D5 22
+6.306708,QuNexus Control Surface,aftertouch,6,,,,95,,D5 5F
+6.316897,QuNexus Control Surface,aftertouch,6,,,,34,,D5 22
+6.332010,QuNexus Control Surface,aftertouch,6,,,,0,,D5 00
+6.332048,QuNexus Control Surface,note_off,6,69,0,,,,85 45 00
+6.332071,QuNexus Control Surface,pitchwheel,6,,,,,0,E5 00 40
+6.348307,QuNexus Control Surface,pitchwheel,7,,,,,-8192,E6 00 00
+6.348341,QuNexus Control Surface,aftertouch,7,,,,127,,D6 7F
+6.348361,QuNexus Control Surface,note_on,7,72,107,,,,96 48 6B
+6.358656,QuNexus Control Surface,aftertouch,7,,,,82,,D6 52
+6.369101,QuNexus Control Surface,aftertouch,7,,,,127,,D6 7F
+6.390028,QuNexus Control Surface,aftertouch,7,,,,90,,D6 5A
+6.396661,QuNexus Control Surface,aftertouch,7,,,,0,,D6 00
+6.396689,QuNexus Control Surface,note_off,7,72,0,,,,86 48 00
+6.396711,QuNexus Control Surface,pitchwheel,7,,,,,0,E6 00 40
+6.403363,QuNexus Control Surface,pitchwheel,8,,,,,-4736,E7 00 1B
+6.403395,QuNexus Control Surface,aftertouch,8,,,,127,,D7 7F
+6.403414,QuNexus Control Surface,note_on,8,74,127,,,,97 4A 7F
+6.407215,QuNexus Control Surface,aftertouch,8,,,,18,,D7 12
+6.409129,QuNexus Control Surface,aftertouch,8,,,,32,,D7 20
+6.419481,QuNexus Control Surface,aftertouch,8,,,,113,,D7 71
+6.429946,QuNexus Control Surface,aftertouch,8,,,,100,,D7 64
+6.437894,QuNexus Control Surface,aftertouch,8,,,,19,,D7 13
+6.448849,QuNexus Control Surface,aftertouch,8,,,,0,,D7 00
+6.448883,QuNexus Control Surface,note_off,8,74,0,,,,87 4A 00
+6.448907,QuNexus Control Surface,pitchwheel,8,,,,,0,E7 00 40
+7.623562,QuNexus Control Surface,pitchwheel,9,,,,,-5248,E8 00 17
+7.623766,QuNexus Control Surface,aftertouch,9,,,,81,,D8 51
+7.623879,QuNexus Control Surface,note_on,9,82,68,,,,98 52 44
+7.633673,QuNexus Control Surface,aftertouch,9,,,,108,,D8 6C
+7.644058,QuNexus Control Surface,aftertouch,9,,,,127,,D8 7F
+7.677336,QuNexus Control Surface,aftertouch,9,,,,120,,D8 78
+7.677387,QuNexus Control Surface,pitchwheel,10,,,,,8191,E9 7F 7F
+7.677410,QuNexus Control Surface,aftertouch,10,,,,127,,D9 7F
+7.677429,QuNexus Control Surface,note_on,10,77,107,,,,99 4D 6B
+7.685388,QuNexus Control Surface,aftertouch,9,,,,106,,D8 6A
+7.691704,QuNexus Control Surface,aftertouch,9,,,,27,,D8 1B
+7.694693,QuNexus Control Surface,aftertouch,9,,,,0,,D8 00
+7.694721,QuNexus Control Surface,note_off,9,82,0,,,,88 52 00
+7.694741,QuNexus Control Surface,pitchwheel,9,,,,,0,E8 00 40
+7.714922,QuNexus Control Surface,pitchwheel,11,,,,,1152,EA 00 49
+7.714957,QuNexus Control Surface,aftertouch,11,,,,127,,DA 7F
+7.714973,QuNexus Control Surface,note_on,11,74,127,,,,9A 4A 7F
+7.721597,QuNexus Control Surface,note_off,10,77,0,,,,89 4D 00
+7.721633,QuNexus Control Surface,pitchwheel,10,,,,,0,E9 00 40
+7.760449,QuNexus Control Surface,note_off,11,74,0,,,,8A 4A 00
+7.760485,QuNexus Control Surface,pitchwheel,11,,,,,0,EA 00 40
+8.893015,QuNexus Control Surface,pitchwheel,12,,,,,-3328,EB 00 26
+8.893202,QuNexus Control Surface,aftertouch,12,,,,50,,DB 32
+8.893296,QuNexus Control Surface,note_on,12,75,42,,,,9B 4B 2A
+8.903204,QuNexus Control Surface,aftertouch,12,,,,46,,DB 2E
+8.914640,QuNexus Control Surface,aftertouch,12,,,,127,,DB 7F
+8.936479,QuNexus Control Surface,aftertouch,12,,,,120,,DB 78
+8.945005,QuNexus Control Surface,aftertouch,12,,,,32,,DB 20
+8.948303,QuNexus Control Surface,pitchwheel,13,,,,,8191,EC 7F 7F
+8.948328,QuNexus Control Surface,aftertouch,13,,,,127,,DC 7F
+8.948346,QuNexus Control Surface,note_on,13,74,107,,,,9C 4A 6B
+8.948363,QuNexus Control Surface,aftertouch,12,,,,0,,DB 00
+8.948380,QuNexus Control Surface,note_off,12,75,0,,,,8B 4B 00
+8.948396,QuNexus Control Surface,pitchwheel,12,,,,,0,EB 00 40
+8.991581,QuNexus Control Surface,pitchwheel,14,,,,,896,ED 00 47
+8.991621,QuNexus Control Surface,aftertouch,14,,,,79,,DD 4F
+8.991640,QuNexus Control Surface,note_on,14,68,121,,,,9D 44 79
+8.991658,QuNexus Control Surface,note_off,13,74,0,,,,8C 4A 00
+8.991674,QuNexus Control Surface,pitchwheel,13,,,,,0,EC 00 40
+9.034715,QuNexus Control Surface,note_off,14,68,0,,,,8D 44 00
+9.034751,QuNexus Control Surface,pitchwheel,14,,,,,0,ED 00 40
+10.144632,QuNexus Control Surface,pitchwheel,2,,,,,-6784,E1 00 0B
+10.144817,QuNexus Control Surface,aftertouch,2,,,,104,,D1 68
+10.144910,QuNexus Control Surface,note_on,2,74,88,,,,91 4A 58
+10.169697,QuNexus Control Surface,aftertouch,2,,,,61,,D1 3D
+10.179687,QuNexus Control Surface,aftertouch,2,,,,54,,D1 36
+10.190058,QuNexus Control Surface,aftertouch,2,,,,34,,D1 22
+10.194896,QuNexus Control Surface,aftertouch,2,,,,0,,D1 00
+10.194927,QuNexus Control Surface,note_off,2,74,0,,,,81 4A 00
+10.194947,QuNexus Control Surface,pitchwheel,2,,,,,0,E1 00 40
+10.198434,QuNexus Control Surface,pitchwheel,3,,,,,6912,E2 00 76
+10.198458,QuNexus Control Surface,aftertouch,3,,,,109,,D2 6D
+10.198474,QuNexus Control Surface,note_on,3,72,92,,,,92 48 5C
+10.233584,QuNexus Control Surface,pitchwheel,4,,,,,-128,E3 00 3F
+10.233617,QuNexus Control Surface,aftertouch,4,,,,127,,D3 7F
+10.233631,QuNexus Control Surface,note_on,4,66,127,,,,93 42 7F
+10.242512,QuNexus Control Surface,note_off,3,72,0,,,,82 48 00
+10.242531,QuNexus Control Surface,pitchwheel,3,,,,,0,E2 00 40
+10.277329,QuNexus Control Surface,note_off,4,66,0,,,,83 42 00
+10.277353,QuNexus Control Surface,pitchwheel,4,,,,,0,E3 00 40
+10.500784,QuNexus Control Surface,pitchwheel,5,,,,,-7040,E4 00 09
+10.500957,QuNexus Control Surface,aftertouch,5,,,,108,,D4 6C
+10.501013,QuNexus Control Surface,note_on,5,73,91,,,,94 49 5B
+10.506796,QuNexus Control Surface,aftertouch,5,,,,25,,D4 19
+10.525642,QuNexus Control Surface,aftertouch,5,,,,63,,D4 3F
+10.536126,QuNexus Control Surface,aftertouch,5,,,,64,,D4 40
+10.546492,QuNexus Control Surface,aftertouch,5,,,,55,,D4 37
+10.556766,QuNexus Control Surface,aftertouch,5,,,,34,,D4 22
+10.558974,QuNexus Control Surface,aftertouch,5,,,,28,,D4 1C
+10.561238,QuNexus Control Surface,aftertouch,5,,,,18,,D4 12
+10.563169,QuNexus Control Surface,aftertouch,5,,,,16,,D4 10
+10.569981,QuNexus Control Surface,aftertouch,5,,,,0,,D4 00
+10.570008,QuNexus Control Surface,note_off,5,73,0,,,,84 49 00
+10.570025,QuNexus Control Surface,pitchwheel,5,,,,,0,E4 00 40
+10.570048,QuNexus Control Surface,pitchwheel,6,,,,,8191,E5 7F 7F
+10.570061,QuNexus Control Surface,aftertouch,6,,,,127,,D5 7F
+10.570075,QuNexus Control Surface,note_on,6,71,107,,,,95 47 6B
+10.586099,QuNexus Control Surface,aftertouch,6,,,,30,,D5 1E
+10.596652,QuNexus Control Surface,aftertouch,6,,,,82,,D5 52
+10.606832,QuNexus Control Surface,aftertouch,6,,,,45,,D5 2D
+10.613414,QuNexus Control Surface,aftertouch,6,,,,0,,D5 00
+10.613435,QuNexus Control Surface,note_off,6,71,0,,,,85 47 00
+10.613454,QuNexus Control Surface,pitchwheel,6,,,,,0,E5 00 40
+10.635729,QuNexus Control Surface,pitchwheel,7,,,,,-8192,E6 00 00
+10.635759,QuNexus Control Surface,aftertouch,7,,,,127,,D6 7F
+10.635776,QuNexus Control Surface,note_on,7,65,107,,,,96 41 6B
+10.660793,QuNexus Control Surface,aftertouch,7,,,,88,,D6 58
+10.671294,QuNexus Control Surface,aftertouch,7,,,,81,,D6 51
+10.679516,QuNexus Control Surface,aftertouch,7,,,,19,,D6 13
+10.681999,QuNexus Control Surface,aftertouch,7,,,,0,,D6 00
+10.682031,QuNexus Control Surface,note_off,7,65,0,,,,86 41 00
+10.682050,QuNexus Control Surface,pitchwheel,7,,,,,0,E6 00 40
+11.553918,QuNexus Control Surface,pitchwheel,8,,,,,-4352,E7 00 1E
+11.554135,QuNexus Control Surface,aftertouch,8,,,,106,,D7 6A
+11.554229,QuNexus Control Surface,note_on,8,70,123,,,,97 46 7B
+11.598492,QuNexus Control Surface,pitchwheel,9,,,,,6656,E8 00 74
+11.598541,QuNexus Control Surface,aftertouch,9,,,,106,,D8 6A
+11.598563,QuNexus Control Surface,note_on,9,68,90,,,,98 44 5A
+11.598589,QuNexus Control Surface,note_off,8,70,0,,,,87 46 00
+11.598610,QuNexus Control Surface,pitchwheel,8,,,,,0,E7 00 40
+11.635276,QuNexus Control Surface,pitchwheel,10,,,,,-1664,E9 00 33
+11.635314,QuNexus Control Surface,aftertouch,10,,,,127,,D9 7F
+11.635336,QuNexus Control Surface,note_on,10,63,127,,,,99 3F 7F
+11.641168,QuNexus Control Surface,note_off,9,68,0,,,,88 44 00
+11.641190,QuNexus Control Surface,pitchwheel,9,,,,,0,E8 00 40
+11.659580,QuNexus Control Surface,aftertouch,10,,,,68,,D9 44
+11.672716,QuNexus Control Surface,aftertouch,10,,,,63,,D9 3F
+11.678737,QuNexus Control Surface,aftertouch,10,,,,0,,D9 00
+11.678777,QuNexus Control Surface,note_off,10,63,0,,,,89 3F 00
+11.678796,QuNexus Control Surface,pitchwheel,10,,,,,0,E9 00 40
+12.277411,QuNexus Control Surface,pitchwheel,11,,,,,-3840,EA 00 22
+12.277625,QuNexus Control Surface,aftertouch,11,,,,127,,DA 7F
+12.277721,QuNexus Control Surface,note_on,11,67,127,,,,9A 43 7F
+12.297979,QuNexus Control Surface,aftertouch,11,,,,16,,DA 10
+12.300084,QuNexus Control Surface,aftertouch,11,,,,18,,DA 12
+12.308391,QuNexus Control Surface,aftertouch,11,,,,16,,DA 10
+12.321248,QuNexus Control Surface,aftertouch,11,,,,0,,DA 00
+12.321281,QuNexus Control Surface,note_off,11,67,0,,,,8A 43 00
+12.321306,QuNexus Control Surface,pitchwheel,11,,,,,0,EA 00 40
+12.335686,QuNexus Control Surface,pitchwheel,12,,,,,-5632,EB 00 14
+12.335716,QuNexus Control Surface,aftertouch,12,,,,86,,DB 56
+12.335737,QuNexus Control Surface,note_on,12,65,73,,,,9B 41 49
+12.341701,QuNexus Control Surface,aftertouch,12,,,,19,,DB 13
+12.381404,QuNexus Control Surface,aftertouch,12,,,,0,,DB 00
+12.381447,QuNexus Control Surface,note_off,12,65,0,,,,8B 41 00
+12.381471,QuNexus Control Surface,pitchwheel,12,,,,,0,EB 00 40
+12.381497,QuNexus Control Surface,pitchwheel,13,,,,,-3968,EC 00 21
+12.381514,QuNexus Control Surface,aftertouch,13,,,,97,,DC 61
+12.381534,QuNexus Control Surface,note_on,13,62,113,,,,9C 3E 71
+12.389715,QuNexus Control Surface,aftertouch,13,,,,16,,DC 10
+12.406083,QuNexus Control Surface,aftertouch,13,,,,18,,DC 12
+12.408174,QuNexus Control Surface,aftertouch,13,,,,21,,DC 15
+12.410405,QuNexus Control Surface,aftertouch,13,,,,27,,DC 1B
+12.414569,QuNexus Control Surface,aftertouch,13,,,,34,,DC 22
+12.416526,QuNexus Control Surface,aftertouch,13,,,,27,,DC 1B
+12.427730,QuNexus Control Surface,aftertouch,13,,,,0,,DC 00
+12.427755,QuNexus Control Surface,note_off,13,62,0,,,,8C 3E 00
+12.427776,QuNexus Control Surface,pitchwheel,13,,,,,0,EC 00 40
+12.665192,QuNexus Control Surface,pitchwheel,14,,,,,-7808,ED 00 03
+12.665234,QuNexus Control Surface,aftertouch,14,,,,120,,DD 78
+12.665255,QuNexus Control Surface,note_on,14,63,102,,,,9D 3F 66
+12.677988,QuNexus Control Surface,aftertouch,14,,,,27,,DD 1B
+12.689945,QuNexus Control Surface,aftertouch,14,,,,111,,DD 6F
+12.700282,QuNexus Control Surface,aftertouch,14,,,,104,,DD 68
+12.710687,QuNexus Control Surface,aftertouch,14,,,,84,,DD 54
+12.720981,QuNexus Control Surface,aftertouch,14,,,,34,,DD 22
+12.723329,QuNexus Control Surface,aftertouch,14,,,,23,,DD 17
+12.728369,QuNexus Control Surface,aftertouch,14,,,,0,,DD 00
+12.728395,QuNexus Control Surface,note_off,14,63,0,,,,8D 3F 00
+12.728415,QuNexus Control Surface,pitchwheel,14,,,,,0,ED 00 40
+12.731898,QuNexus Control Surface,pitchwheel,2,,,,,8191,E1 7F 7F
+12.731922,QuNexus Control Surface,aftertouch,2,,,,127,,D1 7F
+12.731946,QuNexus Control Surface,note_on,2,62,107,,,,91 3E 6B
+12.778330,QuNexus Control Surface,note_off,2,62,0,,,,81 3E 00
+12.778384,QuNexus Control Surface,pitchwheel,2,,,,,0,E1 00 40
+12.813031,QuNexus Control Surface,pitchwheel,3,,,,,-8192,E2 00 00
+12.813069,QuNexus Control Surface,aftertouch,3,,,,127,,D2 7F
+12.813087,QuNexus Control Surface,note_on,3,60,107,,,,92 3C 6B
+12.823237,QuNexus Control Surface,aftertouch,3,,,,111,,D2 6F
+12.833559,QuNexus Control Surface,aftertouch,3,,,,127,,D2 7F
+12.844034,QuNexus Control Surface,aftertouch,3,,,,120,,D2 78
+12.854438,QuNexus Control Surface,aftertouch,3,,,,64,,D2 40
+12.860863,QuNexus Control Surface,aftertouch,3,,,,34,,D2 22
+12.862722,QuNexus Control Surface,aftertouch,3,,,,18,,D2 12
+12.865423,QuNexus Control Surface,aftertouch,3,,,,0,,D2 00
+12.865445,QuNexus Control Surface,note_off,3,60,0,,,,82 3C 00
+12.865465,QuNexus Control Surface,pitchwheel,3,,,,,0,E2 00 40
+15.037094,QuNexus Control Surface,pitchwheel,4,,,,,1920,E3 00 4F
+15.037301,QuNexus Control Surface,aftertouch,4,,,,127,,D3 7F
+15.037413,QuNexus Control Surface,note_on,4,48,127,,,,93 30 7F
+15.059043,QuNexus Control Surface,aftertouch,4,,,,108,,D3 6C
+15.069489,QuNexus Control Surface,aftertouch,4,,,,66,,D3 42
+15.079891,QuNexus Control Surface,aftertouch,4,,,,36,,D3 24
+15.081861,QuNexus Control Surface,aftertouch,4,,,,30,,D3 1E
+15.086670,QuNexus Control Surface,aftertouch,4,,,,25,,D3 19
+15.090600,QuNexus Control Surface,aftertouch,4,,,,0,,D3 00
+15.090625,QuNexus Control Surface,note_off,4,48,0,,,,83 30 00
+15.090649,QuNexus Control Surface,pitchwheel,4,,,,,0,E3 00 40
+15.213541,QuNexus Control Surface,pitchwheel,5,,,,,-4608,E4 00 1C
+15.213740,QuNexus Control Surface,aftertouch,5,,,,70,,D4 46
+15.213820,QuNexus Control Surface,note_on,5,49,59,,,,94 31 3B
+15.224081,QuNexus Control Surface,aftertouch,5,,,,30,,D4 1E
+15.236816,QuNexus Control Surface,aftertouch,5,,,,18,,D4 12
+15.257800,QuNexus Control Surface,aftertouch,5,,,,0,,D4 00
+15.257868,QuNexus Control Surface,note_off,5,49,0,,,,84 31 00
+15.257901,QuNexus Control Surface,pitchwheel,5,,,,,0,E4 00 40
+15.337054,QuNexus Control Surface,pitchwheel,6,,,,,-6400,E5 00 0E
+15.337106,QuNexus Control Surface,aftertouch,6,,,,99,,D5 63
+15.337129,QuNexus Control Surface,note_on,6,50,84,,,,95 32 54
+15.344777,QuNexus Control Surface,aftertouch,6,,,,127,,D5 7F
+15.365598,QuNexus Control Surface,aftertouch,6,,,,79,,D5 4F
+15.369755,QuNexus Control Surface,aftertouch,6,,,,34,,D5 22
+15.380800,QuNexus Control Surface,aftertouch,6,,,,0,,D5 00
+15.380831,QuNexus Control Surface,note_off,6,50,0,,,,85 32 00
+15.380847,QuNexus Control Surface,pitchwheel,6,,,,,0,E5 00 40
+15.466242,QuNexus Control Surface,pitchwheel,7,,,,,-640,E6 00 3B
+15.466419,QuNexus Control Surface,aftertouch,7,,,,37,,D6 25
+15.466490,QuNexus Control Surface,note_on,7,51,55,,,,96 33 37
+15.476587,QuNexus Control Surface,aftertouch,7,,,,86,,D6 56
+15.489404,QuNexus Control Surface,aftertouch,7,,,,81,,D6 51
+15.499198,QuNexus Control Surface,aftertouch,7,,,,23,,D6 17
+15.510267,QuNexus Control Surface,aftertouch,7,,,,0,,D6 00
+15.510293,QuNexus Control Surface,note_off,7,51,0,,,,86 33 00
+15.510320,QuNexus Control Surface,pitchwheel,7,,,,,0,E6 00 40
+15.580757,QuNexus Control Surface,pitchwheel,8,,,,,-4224,E7 00 1F
+15.580816,QuNexus Control Surface,aftertouch,8,,,,64,,D7 40
+15.580838,QuNexus Control Surface,note_on,8,52,54,,,,97 34 36
+15.590997,QuNexus Control Surface,aftertouch,8,,,,127,,D7 7F
+15.601699,QuNexus Control Surface,aftertouch,8,,,,95,,D7 5F
+15.624618,QuNexus Control Surface,aftertouch,8,,,,0,,D7 00
+15.624670,QuNexus Control Surface,note_off,8,52,0,,,,87 34 00
+15.624696,QuNexus Control Surface,pitchwheel,8,,,,,0,E7 00 40
+15.747629,QuNexus Control Surface,pitchwheel,9,,,,,-2816,E8 00 2A
+15.747803,QuNexus Control Surface,aftertouch,9,,,,113,,D8 71
+15.747861,QuNexus Control Surface,note_on,9,51,127,,,,98 33 7F
+15.757988,QuNexus Control Surface,aftertouch,9,,,,95,,D8 5F
+15.768243,QuNexus Control Surface,aftertouch,9,,,,79,,D8 4F
+15.776429,QuNexus Control Surface,aftertouch,9,,,,23,,D8 17
+15.791405,QuNexus Control Surface,aftertouch,9,,,,0,,D8 00
+15.791439,QuNexus Control Surface,note_off,9,51,0,,,,88 33 00
+15.791462,QuNexus Control Surface,pitchwheel,9,,,,,0,E8 00 40
+15.864155,QuNexus Control Surface,pitchwheel,10,,,,,-5632,E9 00 14
+15.864188,QuNexus Control Surface,aftertouch,10,,,,86,,D9 56
+15.864206,QuNexus Control Surface,note_on,10,50,73,,,,99 32 49
+15.874605,QuNexus Control Surface,aftertouch,10,,,,127,,D9 7F
+15.884990,QuNexus Control Surface,aftertouch,10,,,,124,,D9 7C
+15.895301,QuNexus Control Surface,aftertouch,10,,,,18,,D9 12
+15.908120,QuNexus Control Surface,aftertouch,10,,,,0,,D9 00
+15.908157,QuNexus Control Surface,note_off,10,50,0,,,,89 32 00
+15.908181,QuNexus Control Surface,pitchwheel,10,,,,,0,E9 00 40
+16.003861,QuNexus Control Surface,pitchwheel,11,,,,,768,EA 00 46
+16.003916,QuNexus Control Surface,aftertouch,11,,,,70,,DA 46
+16.003936,QuNexus Control Surface,note_on,11,49,107,,,,9A 31 6B
+16.014195,QuNexus Control Surface,aftertouch,11,,,,88,,DA 58
+16.024553,QuNexus Control Surface,aftertouch,11,,,,52,,DA 34
+16.028725,QuNexus Control Surface,aftertouch,11,,,,16,,DA 10
+16.048165,QuNexus Control Surface,aftertouch,11,,,,0,,DA 00
+16.048204,QuNexus Control Surface,note_off,11,49,0,,,,8A 31 00
+16.048224,QuNexus Control Surface,pitchwheel,11,,,,,0,EA 00 40
+16.116400,QuNexus Control Surface,pitchwheel,12,,,,,-7424,EB 00 06
+16.116465,QuNexus Control Surface,aftertouch,12,,,,115,,DB 73
+16.116486,QuNexus Control Surface,note_on,12,48,97,,,,9B 30 61
+16.126803,QuNexus Control Surface,aftertouch,12,,,,127,,DB 7F
+16.158067,QuNexus Control Surface,aftertouch,12,,,,124,,DB 7C
+16.168549,QuNexus Control Surface,aftertouch,12,,,,108,,DB 6C
+16.178873,QuNexus Control Surface,aftertouch,12,,,,68,,DB 44
+16.185108,QuNexus Control Surface,aftertouch,12,,,,21,,DB 15
+16.190192,QuNexus Control Surface,aftertouch,12,,,,0,,DB 00
+16.190229,QuNexus Control Surface,note_off,12,48,0,,,,8B 30 00
+16.190253,QuNexus Control Surface,pitchwheel,12,,,,,0,EB 00 40
+16.256460,QuNexus Control Surface,pitchwheel,13,,,,,-2176,EC 00 2F
+16.256526,QuNexus Control Surface,aftertouch,13,,,,127,,DC 7F
+16.256547,QuNexus Control Surface,note_on,13,49,127,,,,9C 31 7F
+16.266523,QuNexus Control Surface,aftertouch,13,,,,115,,DC 73
+16.276945,QuNexus Control Surface,aftertouch,13,,,,118,,DC 76
+16.292749,QuNexus Control Surface,aftertouch,13,,,,54,,DC 36
+16.292777,QuNexus Control Surface,aftertouch,13,,,,21,,DC 15
+16.300191,QuNexus Control Surface,aftertouch,13,,,,0,,DC 00
+16.300226,QuNexus Control Surface,note_off,13,49,0,,,,8C 31 00
+16.300249,QuNexus Control Surface,pitchwheel,13,,,,,0,EC 00 40
+16.385529,QuNexus Control Surface,pitchwheel,14,,,,,-8192,ED 00 00
+16.385584,QuNexus Control Surface,aftertouch,14,,,,127,,DD 7F
+16.385604,QuNexus Control Surface,note_on,14,50,107,,,,9D 32 6B
+16.427452,QuNexus Control Surface,aftertouch,14,,,,90,,DD 5A
+16.435630,QuNexus Control Surface,aftertouch,14,,,,32,,DD 20
+16.442594,QuNexus Control Surface,aftertouch,14,,,,21,,DD 15
+16.442635,QuNexus Control Surface,aftertouch,14,,,,0,,DD 00
+16.442665,QuNexus Control Surface,note_off,14,50,0,,,,8D 32 00
+16.442693,QuNexus Control Surface,pitchwheel,14,,,,,0,ED 00 40
+16.521185,QuNexus Control Surface,pitchwheel,2,,,,,-128,E1 00 3F
+16.521278,QuNexus Control Surface,aftertouch,2,,,,127,,D1 7F
+16.521306,QuNexus Control Surface,note_on,2,51,127,,,,91 33 7F
+16.552558,QuNexus Control Surface,aftertouch,2,,,,27,,D1 1B
+16.565266,QuNexus Control Surface,aftertouch,2,,,,0,,D1 00
+16.565312,QuNexus Control Surface,note_off,2,51,0,,,,81 33 00
+16.565331,QuNexus Control Surface,pitchwheel,2,,,,,0,E1 00 40
+16.648475,QuNexus Control Surface,pitchwheel,3,,,,,-6272,E2 00 0F
+16.648669,QuNexus Control Surface,aftertouch,3,,,,97,,D2 61
+16.648770,QuNexus Control Surface,note_on,3,52,82,,,,92 34 52
+16.658895,QuNexus Control Surface,aftertouch,3,,,,127,,D2 7F
+16.669320,QuNexus Control Surface,aftertouch,3,,,,126,,D2 7E
+16.679584,QuNexus Control Surface,aftertouch,3,,,,109,,D2 6D
+16.694589,QuNexus Control Surface,aftertouch,3,,,,0,,D2 00
+16.694641,QuNexus Control Surface,note_off,3,52,0,,,,82 34 00
+16.694664,QuNexus Control Surface,pitchwheel,3,,,,,0,E2 00 40
+16.777742,QuNexus Control Surface,pitchwheel,4,,,,,-512,E3 00 3C
+16.777817,QuNexus Control Surface,aftertouch,4,,,,127,,D3 7F
+16.777843,QuNexus Control Surface,note_on,4,51,127,,,,93 33 7F
+16.808869,QuNexus Control Surface,aftertouch,4,,,,118,,D3 76
+16.821678,QuNexus Control Surface,aftertouch,4,,,,0,,D3 00
+16.821712,QuNexus Control Surface,note_off,4,51,0,,,,83 33 00
+16.821731,QuNexus Control Surface,pitchwheel,4,,,,,0,E3 00 40
+16.902958,QuNexus Control Surface,pitchwheel,5,,,,,-8192,E4 00 00
+16.903160,QuNexus Control Surface,aftertouch,5,,,,127,,D4 7F
+16.903246,QuNexus Control Surface,note_on,5,50,107,,,,94 32 6B
+16.945156,QuNexus Control Surface,aftertouch,5,,,,70,,D4 46
+16.950940,QuNexus Control Surface,aftertouch,5,,,,19,,D4 13
+16.952922,QuNexus Control Surface,aftertouch,5,,,,0,,D4 00
+16.953010,QuNexus Control Surface,note_off,5,50,0,,,,84 32 00
+16.953059,QuNexus Control Surface,pitchwheel,5,,,,,0,E4 00 40
+17.036299,QuNexus Control Surface,pitchwheel,6,,,,,-2304,E5 00 2E
+17.036479,QuNexus Control Surface,aftertouch,6,,,,127,,D5 7F
+17.036530,QuNexus Control Surface,note_on,6,49,127,,,,95 31 7F
+17.067340,QuNexus Control Surface,aftertouch,6,,,,23,,D5 17
+17.080176,QuNexus Control Surface,aftertouch,6,,,,0,,D5 00
+17.080224,QuNexus Control Surface,note_off,6,49,0,,,,85 31 00
+17.080248,QuNexus Control Surface,pitchwheel,6,,,,,0,E5 00 40
+17.148966,QuNexus Control Surface,pitchwheel,7,,,,,-7680,E6 00 04
+17.149010,QuNexus Control Surface,aftertouch,7,,,,118,,D6 76
+17.149031,QuNexus Control Surface,note_on,7,48,100,,,,96 30 64
+17.159075,QuNexus Control Surface,aftertouch,7,,,,127,,D6 7F
+17.282241,QuNexus Control Surface,pitchwheel,8,,,,,-6272,E7 00 0F
+17.282380,QuNexus Control Surface,aftertouch,8,,,,127,,D7 7F
+17.282444,QuNexus Control Surface,note_on,8,49,127,,,,97 31 7F
+19.162947,QuNexus Control Surface,aftertouch,8,,,,126,,D7 7E
+19.173330,QuNexus Control Surface,aftertouch,8,,,,82,,D7 52
+19.179577,QuNexus Control Surface,aftertouch,8,,,,34,,D7 22
+19.181427,QuNexus Control Surface,aftertouch,8,,,,21,,D7 15
+19.184055,QuNexus Control Surface,aftertouch,8,,,,0,,D7 00
+19.184080,QuNexus Control Surface,note_off,8,49,0,,,,87 31 00
+19.184100,QuNexus Control Surface,pitchwheel,8,,,,,0,E7 00 40
+19.208587,QuNexus Control Surface,aftertouch,7,,,,82,,D6 52
+19.217204,QuNexus Control Surface,aftertouch,7,,,,0,,D6 00
+19.217236,QuNexus Control Surface,note_off,7,48,0,,,,86 30 00
+19.217255,QuNexus Control Surface,pitchwheel,7,,,,,0,E6 00 40
+19.455132,QuNexus Control Surface,pitchwheel,9,,,,,8191,E8 7F 7F
+19.455326,QuNexus Control Surface,aftertouch,9,,,,127,,D8 7F
+19.455421,QuNexus Control Surface,note_on,9,48,107,,,,98 30 6B
+19.559216,QuNexus Control Surface,aftertouch,9,,,,104,,D8 68
+19.569676,QuNexus Control Surface,aftertouch,9,,,,27,,D8 1B
+19.571760,QuNexus Control Surface,aftertouch,9,,,,0,,D8 00
+19.571851,QuNexus Control Surface,note_off,9,48,0,,,,88 30 00
+19.571903,QuNexus Control Surface,pitchwheel,9,,,,,0,E8 00 40
+19.690636,QuNexus Control Surface,pitchwheel,10,,,,,2432,E9 00 53
+19.690752,QuNexus Control Surface,aftertouch,10,,,,39,,D9 27
+19.690820,QuNexus Control Surface,note_on,10,50,33,,,,99 32 21
+19.703654,QuNexus Control Surface,aftertouch,10,,,,127,,D9 7F
+19.765556,QuNexus Control Surface,aftertouch,10,,,,118,,D9 76
+19.775799,QuNexus Control Surface,aftertouch,10,,,,57,,D9 39
+19.779937,QuNexus Control Surface,aftertouch,10,,,,27,,D9 1B
+19.782558,QuNexus Control Surface,aftertouch,10,,,,0,,D9 00
+19.782602,QuNexus Control Surface,note_off,10,50,0,,,,89 32 00
+19.782638,QuNexus Control Surface,pitchwheel,10,,,,,0,E9 00 40
+19.857575,QuNexus Control Surface,pitchwheel,11,,,,,2560,EA 00 54
+19.857728,QuNexus Control Surface,aftertouch,11,,,,41,,DA 29
+19.857797,QuNexus Control Surface,note_on,11,49,34,,,,9A 31 22
+19.867602,QuNexus Control Surface,aftertouch,11,,,,102,,DA 66
+19.878079,QuNexus Control Surface,aftertouch,11,,,,127,,DA 7F
+19.930478,QuNexus Control Surface,aftertouch,11,,,,97,,DA 61
+19.938532,QuNexus Control Surface,aftertouch,11,,,,28,,DA 1C
+19.940564,QuNexus Control Surface,aftertouch,11,,,,18,,DA 12
+19.942985,QuNexus Control Surface,aftertouch,11,,,,0,,DA 00
+19.943117,QuNexus Control Surface,note_off,11,49,0,,,,8A 31 00
+19.943190,QuNexus Control Surface,pitchwheel,11,,,,,0,EA 00 40
+20.006626,QuNexus Control Surface,pitchwheel,12,,,,,8191,EB 7F 7F
+20.006704,QuNexus Control Surface,aftertouch,12,,,,127,,DB 7F
+20.006735,QuNexus Control Surface,note_on,12,51,107,,,,9B 33 6B
+20.091090,QuNexus Control Surface,aftertouch,12,,,,88,,DB 58
+20.099261,QuNexus Control Surface,aftertouch,12,,,,30,,DB 1E
+20.101796,QuNexus Control Surface,aftertouch,12,,,,0,,DB 00
+20.101907,QuNexus Control Surface,note_off,12,51,0,,,,8B 33 00
+20.101989,QuNexus Control Surface,pitchwheel,12,,,,,0,EB 00 40
+20.130518,QuNexus Control Surface,pitchwheel,13,,,,,3328,EC 00 5A
+20.130563,QuNexus Control Surface,aftertouch,13,,,,54,,DC 36
+20.130584,QuNexus Control Surface,note_on,13,52,45,,,,9C 34 2D
+20.140825,QuNexus Control Surface,aftertouch,13,,,,127,,DC 7F
+20.172261,QuNexus Control Surface,aftertouch,13,,,,122,,DC 7A
+20.182711,QuNexus Control Surface,aftertouch,13,,,,108,,DC 6C
+20.193002,QuNexus Control Surface,aftertouch,13,,,,73,,DC 49
+20.199184,QuNexus Control Surface,aftertouch,13,,,,25,,DC 19
+20.201862,QuNexus Control Surface,aftertouch,13,,,,0,,DC 00
+20.201899,QuNexus Control Surface,note_off,13,52,0,,,,8C 34 00
+20.201921,QuNexus Control Surface,pitchwheel,13,,,,,0,EC 00 40
+20.270275,QuNexus Control Surface,pitchwheel,14,,,,,-1664,ED 00 33
+20.270315,QuNexus Control Surface,aftertouch,14,,,,127,,DD 7F
+20.270334,QuNexus Control Surface,note_on,14,51,127,,,,9D 33 7F
+20.332564,QuNexus Control Surface,aftertouch,14,,,,102,,DD 66
+20.343202,QuNexus Control Surface,aftertouch,14,,,,61,,DD 3D
+20.351348,QuNexus Control Surface,aftertouch,14,,,,21,,DD 15
+20.356968,QuNexus Control Surface,aftertouch,14,,,,0,,DD 00
+20.356996,QuNexus Control Surface,note_off,14,51,0,,,,8D 33 00
+20.357015,QuNexus Control Surface,pitchwheel,14,,,,,0,ED 00 40
+20.378737,QuNexus Control Surface,pitchwheel,2,,,,,-7936,E1 00 02
+20.378769,QuNexus Control Surface,aftertouch,2,,,,122,,D1 7A
+20.378789,QuNexus Control Surface,note_on,2,50,103,,,,91 32 67
+20.388823,QuNexus Control Surface,aftertouch,2,,,,127,,D1 7F
+20.430828,QuNexus Control Surface,aftertouch,2,,,,57,,D1 39
+20.432814,QuNexus Control Surface,aftertouch,2,,,,32,,D1 20
+20.434875,QuNexus Control Surface,aftertouch,2,,,,18,,D1 12
+20.437344,QuNexus Control Surface,aftertouch,2,,,,0,,D1 00
+20.437367,QuNexus Control Surface,note_off,2,50,0,,,,81 32 00
+20.437383,QuNexus Control Surface,pitchwheel,2,,,,,0,E1 00 40
+20.447282,QuNexus Control Surface,pitchwheel,3,,,,,5248,E2 00 69
+20.447311,QuNexus Control Surface,aftertouch,3,,,,113,,D2 71
+20.447332,QuNexus Control Surface,note_on,3,49,121,,,,92 31 79
+20.458095,QuNexus Control Surface,aftertouch,3,,,,109,,D2 6D
+20.468020,QuNexus Control Surface,aftertouch,3,,,,113,,D2 71
+20.478399,QuNexus Control Surface,aftertouch,3,,,,111,,D2 6F
+20.488894,QuNexus Control Surface,aftertouch,3,,,,106,,D2 6A
+20.499225,QuNexus Control Surface,aftertouch,3,,,,100,,D2 64
+20.509730,QuNexus Control Surface,aftertouch,3,,,,84,,D2 54
+20.520112,QuNexus Control Surface,aftertouch,3,,,,30,,D2 1E
+20.522222,QuNexus Control Surface,aftertouch,3,,,,16,,D2 10
+20.524602,QuNexus Control Surface,aftertouch,3,,,,0,,D2 00
+20.524630,QuNexus Control Surface,note_off,3,49,0,,,,82 31 00
+20.524652,QuNexus Control Surface,pitchwheel,3,,,,,0,E2 00 40
+20.601550,QuNexus Control Surface,pitchwheel,4,,,,,-8192,E3 00 00
+20.601603,QuNexus Control Surface,aftertouch,4,,,,127,,D3 7F
+20.601631,QuNexus Control Surface,note_on,4,48,107,,,,93 30 6B
+20.645284,QuNexus Control Surface,aftertouch,4,,,,118,,D3 76
+20.658195,QuNexus Control Surface,aftertouch,4,,,,72,,D3 48
+20.666121,QuNexus Control Surface,aftertouch,4,,,,25,,D3 19
+20.668573,QuNexus Control Surface,aftertouch,4,,,,0,,D3 00
+20.668606,QuNexus Control Surface,note_off,4,48,0,,,,83 30 00
+20.668629,QuNexus Control Surface,pitchwheel,4,,,,,0,E3 00 40
+20.793621,QuNexus Control Surface,pitchwheel,5,,,,,-3328,E4 00 26
+20.793673,QuNexus Control Surface,aftertouch,5,,,,50,,D4 32
+20.793696,QuNexus Control Surface,note_on,5,50,42,,,,94 32 2A
+20.804096,QuNexus Control Surface,aftertouch,5,,,,127,,D4 7F
+20.845742,QuNexus Control Surface,aftertouch,5,,,,118,,D4 76
+20.858917,QuNexus Control Surface,aftertouch,5,,,,28,,D4 1C
+20.862774,QuNexus Control Surface,aftertouch,5,,,,0,,D4 00
+20.862805,QuNexus Control Surface,note_off,5,50,0,,,,84 32 00
+20.862824,QuNexus Control Surface,pitchwheel,5,,,,,0,E4 00 40
+20.899748,QuNexus Control Surface,pitchwheel,6,,,,,2816,E5 00 56
+20.899781,QuNexus Control Surface,aftertouch,6,,,,46,,D5 2E
+20.899800,QuNexus Control Surface,note_on,6,49,39,,,,95 31 27
+20.910287,QuNexus Control Surface,aftertouch,6,,,,64,,D5 40
+20.920498,QuNexus Control Surface,aftertouch,6,,,,79,,D5 4F
+20.930965,QuNexus Control Surface,aftertouch,6,,,,90,,D5 5A
+20.941408,QuNexus Control Surface,aftertouch,6,,,,95,,D5 5F
+20.952134,QuNexus Control Surface,aftertouch,6,,,,97,,D5 61
+20.962525,QuNexus Control Surface,aftertouch,6,,,,91,,D5 5B
+20.972721,QuNexus Control Surface,aftertouch,6,,,,59,,D5 3B
+20.976768,QuNexus Control Surface,aftertouch,6,,,,27,,D5 1B
+20.979087,QuNexus Control Surface,aftertouch,6,,,,19,,D5 13
+20.981252,QuNexus Control Surface,aftertouch,6,,,,0,,D5 00
+20.981273,QuNexus Control Surface,note_off,6,49,0,,,,85 31 00
+20.981289,QuNexus Control Surface,pitchwheel,6,,,,,0,E5 00 40
+21.010657,QuNexus Control Surface,pitchwheel,7,,,,,-1024,E6 00 38
+21.010720,QuNexus Control Surface,aftertouch,7,,,,28,,D6 1C
+21.010747,QuNexus Control Surface,note_on,7,51,35,,,,96 33 23
+21.026905,QuNexus Control Surface,aftertouch,7,,,,75,,D6 4B
+21.037374,QuNexus Control Surface,aftertouch,7,,,,118,,D6 76
+21.047837,QuNexus Control Surface,aftertouch,7,,,,127,,D6 7F
+21.081274,QuNexus Control Surface,aftertouch,7,,,,108,,D6 6C
+21.091511,QuNexus Control Surface,aftertouch,7,,,,34,,D6 22
+21.093695,QuNexus Control Surface,aftertouch,7,,,,16,,D6 10
+21.096333,QuNexus Control Surface,aftertouch,7,,,,0,,D6 00
+21.096384,QuNexus Control Surface,note_off,7,51,0,,,,86 33 00
+21.096408,QuNexus Control Surface,pitchwheel,7,,,,,0,E6 00 40
+21.135533,QuNexus Control Surface,pitchwheel,8,,,,,-4352,E7 00 1E
+21.135576,QuNexus Control Surface,aftertouch,8,,,,66,,D7 42
+21.135596,QuNexus Control Surface,note_on,8,52,56,,,,97 34 38
+21.145923,QuNexus Control Surface,aftertouch,8,,,,127,,D7 7F
+21.211111,QuNexus Control Surface,aftertouch,8,,,,75,,D7 4B
+21.214951,QuNexus Control Surface,aftertouch,8,,,,34,,D7 22
+21.217238,QuNexus Control Surface,aftertouch,8,,,,0,,D7 00
+21.217265,QuNexus Control Surface,note_off,8,52,0,,,,87 34 00
+21.217295,QuNexus Control Surface,pitchwheel,8,,,,,0,E7 00 40
+21.334222,QuNexus Control Surface,pitchwheel,9,,,,,-128,E8 00 3F
+21.334265,QuNexus Control Surface,aftertouch,9,,,,127,,D8 7F
+21.334291,QuNexus Control Surface,note_on,9,53,127,,,,98 35 7F
+21.406716,QuNexus Control Surface,aftertouch,9,,,,63,,D8 3F
+21.412087,QuNexus Control Surface,aftertouch,9,,,,0,,D8 00
+21.412267,QuNexus Control Surface,note_off,9,53,0,,,,88 35 00
+21.412391,QuNexus Control Surface,pitchwheel,9,,,,,0,E8 00 40
+21.490317,QuNexus Control Surface,pitchwheel,10,,,,,-6528,E9 00 0D
+21.490465,QuNexus Control Surface,aftertouch,10,,,,127,,D9 7F
+21.490534,QuNexus Control Surface,note_on,10,55,127,,,,99 37 7F
+21.500534,QuNexus Control Surface,aftertouch,10,,,,115,,D9 73
+21.511878,QuNexus Control Surface,aftertouch,10,,,,127,,D9 7F
+21.565313,QuNexus Control Surface,aftertouch,10,,,,61,,D9 3D
+21.569280,QuNexus Control Surface,aftertouch,10,,,,27,,D9 1B
+21.571418,QuNexus Control Surface,aftertouch,10,,,,18,,D9 12
+21.573712,QuNexus Control Surface,aftertouch,10,,,,0,,D9 00
+21.573769,QuNexus Control Surface,note_off,10,55,0,,,,89 37 00
+21.573812,QuNexus Control Surface,pitchwheel,10,,,,,0,E9 00 40
+21.642188,QuNexus Control Surface,pitchwheel,11,,,,,-2560,EA 00 2C
+21.642345,QuNexus Control Surface,aftertouch,11,,,,39,,DA 27
+21.642393,QuNexus Control Surface,note_on,11,49,33,,,,9A 31 21
+21.652525,QuNexus Control Surface,aftertouch,11,,,,77,,DA 4D
+21.663134,QuNexus Control Surface,aftertouch,11,,,,88,,DA 58
+21.673247,QuNexus Control Surface,aftertouch,11,,,,75,,DA 4B
+21.683734,QuNexus Control Surface,aftertouch,11,,,,41,,DA 29
+21.687855,QuNexus Control Surface,aftertouch,11,,,,27,,DA 1B
+21.689829,QuNexus Control Surface,aftertouch,11,,,,23,,DA 17
+21.692432,QuNexus Control Surface,aftertouch,11,,,,0,,DA 00
+21.692459,QuNexus Control Surface,note_off,11,49,0,,,,8A 31 00
+21.692480,QuNexus Control Surface,pitchwheel,11,,,,,0,EA 00 40
+21.802825,QuNexus Control Surface,pitchwheel,12,,,,,-3328,EB 00 26
+21.802875,QuNexus Control Surface,aftertouch,12,,,,50,,DB 32
+21.802898,QuNexus Control Surface,note_on,12,51,42,,,,9B 33 2A
+21.813717,QuNexus Control Surface,aftertouch,12,,,,91,,DB 5B
+21.823833,QuNexus Control Surface,aftertouch,12,,,,122,,DB 7A
+21.834180,QuNexus Control Surface,aftertouch,12,,,,127,,DB 7F
+21.844601,QuNexus Control Surface,aftertouch,12,,,,113,,DB 71
+21.854789,QuNexus Control Surface,aftertouch,12,,,,50,,DB 32
+21.856811,QuNexus Control Surface,aftertouch,12,,,,32,,DB 20
+21.862319,QuNexus Control Surface,aftertouch,12,,,,0,,DB 00
+21.862357,QuNexus Control Surface,note_off,12,51,0,,,,8B 33 00
+21.862396,QuNexus Control Surface,pitchwheel,12,,,,,0,EB 00 40
+21.953233,QuNexus Control Surface,pitchwheel,13,,,,,-8192,EC 00 00
+21.953447,QuNexus Control Surface,aftertouch,13,,,,127,,DC 7F
+21.953506,QuNexus Control Surface,note_on,13,53,107,,,,9C 35 6B
+22.025939,QuNexus Control Surface,aftertouch,13,,,,30,,DC 1E
+22.028514,QuNexus Control Surface,aftertouch,13,,,,0,,DC 00
+22.028658,QuNexus Control Surface,note_off,13,53,0,,,,8C 35 00
+22.028720,QuNexus Control Surface,pitchwheel,13,,,,,0,EC 00 40
+22.080320,QuNexus Control Surface,pitchwheel,14,,,,,-5504,ED 00 15
+22.080565,QuNexus Control Surface,aftertouch,14,,,,84,,DD 54
+22.080632,QuNexus Control Surface,note_on,14,51,71,,,,9D 33 47
+22.090361,QuNexus Control Surface,aftertouch,14,,,,127,,DD 7F
+22.136446,QuNexus Control Surface,aftertouch,14,,,,108,,DD 6C
+22.144761,QuNexus Control Surface,aftertouch,14,,,,30,,DD 1E
+22.146616,QuNexus Control Surface,aftertouch,14,,,,18,,DD 12
+22.149490,QuNexus Control Surface,aftertouch,14,,,,0,,DD 00
+22.149513,QuNexus Control Surface,note_off,14,51,0,,,,8D 33 00
+22.149545,QuNexus Control Surface,pitchwheel,14,,,,,0,ED 00 40
+22.155273,QuNexus Control Surface,pitchwheel,2,,,,,-8192,E1 00 00
+22.155300,QuNexus Control Surface,aftertouch,2,,,,127,,D1 7F
+22.155324,QuNexus Control Surface,note_on,2,55,107,,,,91 37 6B
+22.165766,QuNexus Control Surface,aftertouch,2,,,,95,,D1 5F
+22.176318,QuNexus Control Surface,aftertouch,2,,,,127,,D1 7F
+22.217862,QuNexus Control Surface,aftertouch,2,,,,126,,D1 7E
+22.228226,QuNexus Control Surface,aftertouch,2,,,,73,,D1 49
+22.232285,QuNexus Control Surface,aftertouch,2,,,,28,,D1 1C
+22.235281,QuNexus Control Surface,aftertouch,2,,,,0,,D1 00
+22.235319,QuNexus Control Surface,note_off,2,55,0,,,,81 37 00
+22.235348,QuNexus Control Surface,pitchwheel,2,,,,,0,E1 00 40
+22.303301,QuNexus Control Surface,pitchwheel,3,,,,,-8192,E2 00 00
+22.303395,QuNexus Control Surface,aftertouch,3,,,,127,,D2 7F
+22.303423,QuNexus Control Surface,note_on,3,53,107,,,,92 35 6B
+22.367841,QuNexus Control Surface,aftertouch,3,,,,63,,D2 3F
+22.371958,QuNexus Control Surface,aftertouch,3,,,,16,,D2 10
+22.374489,QuNexus Control Surface,aftertouch,3,,,,0,,D2 00
+22.374522,QuNexus Control Surface,note_off,3,53,0,,,,82 35 00
+22.374552,QuNexus Control Surface,pitchwheel,3,,,,,0,E2 00 40
+22.455674,QuNexus Control Surface,pitchwheel,4,,,,,-1152,E3 00 37
+22.455862,QuNexus Control Surface,aftertouch,4,,,,39,,D3 27
+22.455929,QuNexus Control Surface,note_on,4,56,52,,,,93 38 34
+22.457802,QuNexus Control Surface,pitchwheel,5,,,,,-3968,E4 00 21
+22.457960,QuNexus Control Surface,aftertouch,5,,,,61,,D4 3D
+22.458025,QuNexus Control Surface,note_on,5,54,51,,,,94 36 33
+22.466139,QuNexus Control Surface,aftertouch,4,,,,32,,D3 20
+22.469377,QuNexus Control Surface,aftertouch,5,,,,72,,D4 48
+22.469503,QuNexus Control Surface,aftertouch,4,,,,30,,D3 1E
+22.480558,QuNexus Control Surface,aftertouch,5,,,,104,,D4 68
+22.480667,QuNexus Control Surface,aftertouch,4,,,,34,,D3 22
+22.484491,QuNexus Control Surface,aftertouch,4,,,,30,,D3 1E
+22.486508,QuNexus Control Surface,aftertouch,4,,,,23,,D3 17
+22.491267,QuNexus Control Surface,aftertouch,5,,,,88,,D4 58
+22.491306,QuNexus Control Surface,aftertouch,4,,,,19,,D3 13
+22.491340,QuNexus Control Surface,aftertouch,4,,,,18,,D3 12
+22.500375,QuNexus Control Surface,aftertouch,5,,,,39,,D4 27
+22.500399,QuNexus Control Surface,aftertouch,4,,,,0,,D3 00
+22.500418,QuNexus Control Surface,note_off,4,56,0,,,,83 38 00
+22.500437,QuNexus Control Surface,pitchwheel,4,,,,,0,E3 00 40
+22.503398,QuNexus Control Surface,aftertouch,5,,,,16,,D4 10
+22.505906,QuNexus Control Surface,aftertouch,5,,,,0,,D4 00
+22.505938,QuNexus Control Surface,note_off,5,54,0,,,,84 36 00
+22.505961,QuNexus Control Surface,pitchwheel,5,,,,,0,E4 00 40
+22.587168,QuNexus Control Surface,pitchwheel,6,,,,,-6400,E5 00 0E
+22.587408,QuNexus Control Surface,aftertouch,6,,,,99,,D5 63
+22.587490,QuNexus Control Surface,note_on,6,53,84,,,,95 35 54
+22.597302,QuNexus Control Surface,aftertouch,6,,,,115,,D5 73
+22.607588,QuNexus Control Surface,aftertouch,6,,,,127,,D5 7F
+22.692538,QuNexus Control Surface,pitchwheel,7,,,,,-4352,E6 00 1E
+22.692588,QuNexus Control Surface,aftertouch,7,,,,66,,D6 42
+22.692609,QuNexus Control Surface,note_on,7,55,56,,,,96 37 38
+22.699910,QuNexus Control Surface,aftertouch,7,,,,32,,D6 20
+22.702964,QuNexus Control Surface,aftertouch,7,,,,19,,D6 13
+22.711148,QuNexus Control Surface,aftertouch,6,,,,0,,D5 00
+22.711274,QuNexus Control Surface,note_off,6,53,0,,,,85 35 00
+22.711339,QuNexus Control Surface,pitchwheel,6,,,,,0,E5 00 40
+22.722634,QuNexus Control Surface,aftertouch,7,,,,64,,D6 40
+22.732842,QuNexus Control Surface,aftertouch,7,,,,70,,D6 46
+22.743217,QuNexus Control Surface,aftertouch,7,,,,77,,D6 4D
+22.753651,QuNexus Control Surface,aftertouch,7,,,,48,,D6 30
+22.755846,QuNexus Control Surface,aftertouch,7,,,,32,,D6 20
+22.757831,QuNexus Control Surface,aftertouch,7,,,,27,,D6 1B
+22.759804,QuNexus Control Surface,aftertouch,7,,,,21,,D6 15
+22.765379,QuNexus Control Surface,aftertouch,7,,,,0,,D6 00
+22.765408,QuNexus Control Surface,note_off,7,55,0,,,,86 37 00
+22.765427,QuNexus Control Surface,pitchwheel,7,,,,,0,E6 00 40
+22.772730,QuNexus Control Surface,pitchwheel,8,,,,,-7808,E7 00 03
+22.772755,QuNexus Control Surface,aftertouch,8,,,,120,,D7 78
+22.772774,QuNexus Control Surface,note_on,8,58,102,,,,97 3A 66
+22.783049,QuNexus Control Surface,aftertouch,8,,,,73,,D7 49
+22.793425,QuNexus Control Surface,aftertouch,8,,,,127,,D7 7F
+22.860235,QuNexus Control Surface,aftertouch,8,,,,25,,D7 19
+22.866193,QuNexus Control Surface,aftertouch,8,,,,0,,D7 00
+22.866226,QuNexus Control Surface,note_off,8,58,0,,,,87 3A 00
+22.866248,QuNexus Control Surface,pitchwheel,8,,,,,0,E7 00 40
+22.916800,QuNexus Control Surface,pitchwheel,9,,,,,-8192,E8 00 00
+22.916846,QuNexus Control Surface,aftertouch,9,,,,127,,D8 7F
+22.916871,QuNexus Control Surface,note_on,9,54,107,,,,98 36 6B
+23.033372,QuNexus Control Surface,aftertouch,9,,,,77,,D8 4D
+23.037375,QuNexus Control Surface,aftertouch,9,,,,16,,D8 10
+23.039839,QuNexus Control Surface,aftertouch,9,,,,0,,D8 00
+23.039939,QuNexus Control Surface,note_off,9,54,0,,,,88 36 00
+23.040007,QuNexus Control Surface,pitchwheel,9,,,,,0,E8 00 40
+23.072996,QuNexus Control Surface,pitchwheel,10,,,,,-5888,E9 00 12
+23.073177,QuNexus Control Surface,aftertouch,10,,,,91,,D9 5B
+23.073225,QuNexus Control Surface,note_on,10,57,77,,,,99 39 4D
+23.083110,QuNexus Control Surface,aftertouch,10,,,,127,,D9 7F
+23.156374,QuNexus Control Surface,aftertouch,10,,,,81,,D9 51
+23.167375,QuNexus Control Surface,aftertouch,10,,,,16,,D9 10
+23.171219,QuNexus Control Surface,aftertouch,10,,,,0,,D9 00
+23.171335,QuNexus Control Surface,note_off,10,57,0,,,,89 39 00
+23.171409,QuNexus Control Surface,pitchwheel,10,,,,,0,E9 00 40
+23.195812,QuNexus Control Surface,pitchwheel,11,,,,,-1408,EA 00 35
+23.195882,QuNexus Control Surface,aftertouch,11,,,,113,,DA 71
+23.195912,QuNexus Control Surface,note_on,11,56,127,,,,9A 38 7F
+23.206078,QuNexus Control Surface,aftertouch,11,,,,81,,DA 51
+23.219277,QuNexus Control Surface,aftertouch,11,,,,127,,DA 7F
+23.291601,QuNexus Control Surface,aftertouch,11,,,,108,,DA 6C
+23.301980,QuNexus Control Surface,aftertouch,11,,,,18,,DA 12
+23.304817,QuNexus Control Surface,aftertouch,11,,,,0,,DA 00
+23.304852,QuNexus Control Surface,note_off,11,56,0,,,,8A 38 00
+23.304872,QuNexus Control Surface,pitchwheel,11,,,,,0,EA 00 40
+23.319032,QuNexus Control Surface,pitchwheel,12,,,,,-8192,EB 00 00
+23.319066,QuNexus Control Surface,aftertouch,12,,,,127,,DB 7F
+23.319090,QuNexus Control Surface,note_on,12,59,107,,,,9B 3B 6B
+23.329358,QuNexus Control Surface,aftertouch,12,,,,93,,DB 5D
+23.339744,QuNexus Control Surface,aftertouch,12,,,,127,,DB 7F
+23.432160,QuNexus Control Surface,pitchwheel,13,,,,,-2432,EC 00 2D
+23.432421,QuNexus Control Surface,aftertouch,13,,,,37,,DC 25
+23.432508,QuNexus Control Surface,note_on,13,60,31,,,,9C 3C 1F
+23.442042,QuNexus Control Surface,aftertouch,13,,,,88,,DC 58
+23.443909,QuNexus Control Surface,aftertouch,12,,,,106,,DB 6A
+23.456460,QuNexus Control Surface,aftertouch,12,,,,30,,DB 1E
+23.456491,QuNexus Control Surface,aftertouch,13,,,,104,,DC 68
+23.456511,QuNexus Control Surface,pitchwheel,14,,,,,-8192,ED 00 00
+23.456526,QuNexus Control Surface,aftertouch,14,,,,127,,DD 7F
+23.456543,QuNexus Control Surface,note_on,14,54,107,,,,9D 36 6B
+23.456556,QuNexus Control Surface,aftertouch,12,,,,0,,DB 00
+23.456569,QuNexus Control Surface,note_off,12,59,0,,,,8B 3B 00
+23.456586,QuNexus Control Surface,pitchwheel,12,,,,,0,EB 00 40
+23.464539,QuNexus Control Surface,aftertouch,13,,,,117,,DC 75
+23.475668,QuNexus Control Surface,aftertouch,13,,,,127,,DC 7F
+23.531349,QuNexus Control Surface,aftertouch,13,,,,108,,DC 6C
+23.541777,QuNexus Control Surface,aftertouch,13,,,,28,,DC 1C
+23.545488,QuNexus Control Surface,aftertouch,13,,,,0,,DC 00
+23.545517,QuNexus Control Surface,note_off,13,60,0,,,,8C 3C 00
+23.545539,QuNexus Control Surface,pitchwheel,13,,,,,0,EC 00 40
+23.585411,QuNexus Control Surface,aftertouch,14,,,,113,,DD 71
+23.595862,QuNexus Control Surface,aftertouch,14,,,,100,,DD 64
+23.606170,QuNexus Control Surface,aftertouch,14,,,,104,,DD 68
+23.619490,QuNexus Control Surface,aftertouch,14,,,,115,,DD 73
+23.627623,QuNexus Control Surface,aftertouch,14,,,,127,,DD 7F
+23.650505,QuNexus Control Surface,pitchwheel,13,,,,,8191,EC 7F 7F
+23.650568,QuNexus Control Surface,aftertouch,13,,,,127,,DC 7F
+23.650593,QuNexus Control Surface,note_on,13,59,107,,,,9C 3B 6B
+23.660653,QuNexus Control Surface,pitchwheel,12,,,,,-3584,EB 00 24
+23.660679,QuNexus Control Surface,aftertouch,12,,,,54,,DB 36
+23.660698,QuNexus Control Surface,note_on,12,62,45,,,,9B 3E 2D
+23.671861,QuNexus Control Surface,aftertouch,14,,,,34,,DD 22
+23.675625,QuNexus Control Surface,aftertouch,14,,,,0,,DD 00
+23.675654,QuNexus Control Surface,note_off,14,54,0,,,,8D 36 00
+23.675675,QuNexus Control Surface,pitchwheel,14,,,,,0,ED 00 40
+23.682208,QuNexus Control Surface,aftertouch,12,,,,70,,DB 46
+23.692347,QuNexus Control Surface,aftertouch,12,,,,59,,DB 3B
+23.702586,QuNexus Control Surface,aftertouch,12,,,,48,,DB 30
+23.706707,QuNexus Control Surface,aftertouch,12,,,,32,,DB 20
+23.711121,QuNexus Control Surface,aftertouch,12,,,,23,,DB 17
+23.712941,QuNexus Control Surface,aftertouch,12,,,,19,,DB 13
+23.719258,QuNexus Control Surface,aftertouch,12,,,,0,,DB 00
+23.719290,QuNexus Control Surface,note_off,12,62,0,,,,8B 3E 00
+23.719313,QuNexus Control Surface,pitchwheel,12,,,,,0,EB 00 40
+23.735897,QuNexus Control Surface,aftertouch,13,,,,93,,DC 5D
+23.746207,QuNexus Control Surface,aftertouch,13,,,,36,,DC 24
+23.748342,QuNexus Control Surface,aftertouch,13,,,,19,,DC 13
+23.750887,QuNexus Control Surface,aftertouch,13,,,,0,,DC 00
+23.750915,QuNexus Control Surface,note_off,13,59,0,,,,8C 3B 00
+23.750937,QuNexus Control Surface,pitchwheel,13,,,,,0,EC 00 40
+23.769970,QuNexus Control Surface,pitchwheel,13,,,,,-2560,EC 00 2C
+23.770014,QuNexus Control Surface,aftertouch,13,,,,39,,DC 27
+23.770035,QuNexus Control Surface,note_on,13,61,33,,,,9C 3D 21
+23.777505,QuNexus Control Surface,aftertouch,13,,,,59,,DC 3B
+23.788252,QuNexus Control Surface,aftertouch,13,,,,115,,DC 73
+23.798832,QuNexus Control Surface,aftertouch,13,,,,124,,DC 7C
+23.821837,QuNexus Control Surface,aftertouch,13,,,,127,,DC 7F
+23.828101,QuNexus Control Surface,pitchwheel,14,,,,,1280,ED 00 4A
+23.828149,QuNexus Control Surface,aftertouch,14,,,,86,,DD 56
+23.828181,QuNexus Control Surface,note_on,14,59,127,,,,9D 3B 7F
+23.831870,QuNexus Control Surface,aftertouch,13,,,,126,,DC 7E
+23.838056,QuNexus Control Surface,aftertouch,14,,,,45,,DD 2D
+23.842062,QuNexus Control Surface,aftertouch,13,,,,127,,DC 7F
+23.848260,QuNexus Control Surface,aftertouch,14,,,,118,,DD 76
+23.858728,QuNexus Control Surface,aftertouch,14,,,,127,,DD 7F
+23.862924,QuNexus Control Surface,aftertouch,13,,,,126,,DC 7E
+23.873145,QuNexus Control Surface,aftertouch,13,,,,122,,DC 7A
+23.883624,QuNexus Control Surface,aftertouch,13,,,,118,,DC 76
+23.894120,QuNexus Control Surface,aftertouch,13,,,,113,,DC 71
+23.904314,QuNexus Control Surface,aftertouch,13,,,,106,,DC 6A
+23.914771,QuNexus Control Surface,aftertouch,13,,,,91,,DC 5B
+23.925437,QuNexus Control Surface,aftertouch,13,,,,70,,DC 46
+23.935723,QuNexus Control Surface,aftertouch,13,,,,37,,DC 25
+23.937790,QuNexus Control Surface,aftertouch,13,,,,30,,DC 1E
+23.939809,QuNexus Control Surface,aftertouch,13,,,,25,,DC 19
+23.942914,QuNexus Control Surface,pitchwheel,12,,,,,-2432,EB 00 2D
+23.942956,QuNexus Control Surface,aftertouch,12,,,,36,,DB 24
+23.942979,QuNexus Control Surface,note_on,12,60,30,,,,9B 3C 1E
+23.943002,QuNexus Control Surface,aftertouch,13,,,,18,,DC 12
+23.947161,QuNexus Control Surface,aftertouch,14,,,,63,,DD 3F
+23.947189,QuNexus Control Surface,aftertouch,13,,,,0,,DC 00
+23.947210,QuNexus Control Surface,note_off,13,61,0,,,,8C 3D 00
+23.947228,QuNexus Control Surface,pitchwheel,13,,,,,0,EC 00 40
+23.950303,QuNexus Control Surface,aftertouch,14,,,,32,,DD 20
+23.953630,QuNexus Control Surface,aftertouch,14,,,,0,,DD 00
+23.953657,QuNexus Control Surface,note_off,14,59,0,,,,8D 3B 00
+23.953674,QuNexus Control Surface,pitchwheel,14,,,,,0,ED 00 40
+23.971627,QuNexus Control Surface,aftertouch,12,,,,113,,DB 71
+23.981944,QuNexus Control Surface,aftertouch,12,,,,127,,DB 7F
+24.004207,QuNexus Control Surface,pitchwheel,13,,,,,4480,EC 00 63
+24.004243,QuNexus Control Surface,aftertouch,13,,,,72,,DC 48
+24.004262,QuNexus Control Surface,note_on,13,62,61,,,,9C 3E 3D
+24.014223,QuNexus Control Surface,aftertouch,13,,,,127,,DC 7F
+24.035209,QuNexus Control Surface,aftertouch,12,,,,115,,DB 73
+24.045294,QuNexus Control Surface,aftertouch,12,,,,91,,DB 5B
+24.055477,QuNexus Control Surface,aftertouch,12,,,,73,,DB 49
+24.055502,QuNexus Control Surface,aftertouch,13,,,,122,,DC 7A
+24.066478,QuNexus Control Surface,aftertouch,12,,,,63,,DB 3F
+24.066500,QuNexus Control Surface,aftertouch,13,,,,97,,DC 61
+24.076942,QuNexus Control Surface,aftertouch,12,,,,45,,DB 2D
+24.076966,QuNexus Control Surface,aftertouch,13,,,,82,,DC 52
+24.081396,QuNexus Control Surface,aftertouch,12,,,,30,,DB 1E
+24.083773,QuNexus Control Surface,aftertouch,12,,,,25,,DB 19
+24.088317,QuNexus Control Surface,aftertouch,12,,,,34,,DB 22
+24.088343,QuNexus Control Surface,aftertouch,13,,,,70,,DC 46
+24.088358,QuNexus Control Surface,aftertouch,12,,,,25,,DB 19
+24.090045,QuNexus Control Surface,aftertouch,12,,,,21,,DB 15
+24.091783,QuNexus Control Surface,aftertouch,12,,,,27,,DB 1B
+24.093958,QuNexus Control Surface,aftertouch,12,,,,21,,DB 15
+24.098630,QuNexus Control Surface,aftertouch,12,,,,23,,DB 17
+24.098652,QuNexus Control Surface,aftertouch,13,,,,45,,DC 2D
+24.103782,QuNexus Control Surface,aftertouch,12,,,,32,,DB 20
+24.103812,QuNexus Control Surface,aftertouch,13,,,,30,,DC 1E
+24.103831,QuNexus Control Surface,aftertouch,12,,,,30,,DB 1E
+24.103849,QuNexus Control Surface,aftertouch,13,,,,25,,DC 19
+24.110504,QuNexus Control Surface,aftertouch,12,,,,32,,DB 20
+24.110529,QuNexus Control Surface,aftertouch,13,,,,16,,DC 10
+24.110546,QuNexus Control Surface,aftertouch,12,,,,25,,DB 19
+24.110562,QuNexus Control Surface,aftertouch,13,,,,0,,DC 00
+24.110583,QuNexus Control Surface,note_off,13,62,0,,,,8C 3E 00
+24.110602,QuNexus Control Surface,pitchwheel,13,,,,,0,EC 00 40
+24.112888,QuNexus Control Surface,aftertouch,12,,,,21,,DB 15
+24.115359,QuNexus Control Surface,aftertouch,12,,,,19,,DB 13
+24.122078,QuNexus Control Surface,aftertouch,12,,,,0,,DB 00
+24.122104,QuNexus Control Surface,note_off,12,60,0,,,,8B 3C 00
+24.122121,QuNexus Control Surface,pitchwheel,12,,,,,0,EB 00 40
+24.129791,QuNexus Control Surface,pitchwheel,14,,,,,-5888,ED 00 12
+24.129819,QuNexus Control Surface,aftertouch,14,,,,90,,DD 5A
+24.129837,QuNexus Control Surface,note_on,14,58,76,,,,9D 3A 4C
+24.150487,QuNexus Control Surface,aftertouch,14,,,,126,,DD 7E
+24.159096,QuNexus Control Surface,pitchwheel,13,,,,,-1664,EC 00 33
+24.159137,QuNexus Control Surface,aftertouch,13,,,,30,,DC 1E
+24.159155,QuNexus Control Surface,note_on,13,56,29,,,,9C 38 1D
+24.161044,QuNexus Control Surface,aftertouch,14,,,,127,,DD 7F
+24.172914,QuNexus Control Surface,aftertouch,13,,,,34,,DC 22
+24.184826,QuNexus Control Surface,aftertouch,13,,,,50,,DC 32
+24.195193,QuNexus Control Surface,aftertouch,13,,,,57,,DC 39
+24.205527,QuNexus Control Surface,aftertouch,13,,,,66,,DC 42
+24.216228,QuNexus Control Surface,aftertouch,13,,,,68,,DC 44
+24.237237,QuNexus Control Surface,aftertouch,13,,,,61,,DC 3D
+24.247254,QuNexus Control Surface,aftertouch,13,,,,63,,DC 3F
+24.259458,QuNexus Control Surface,aftertouch,13,,,,46,,DC 2E
+24.259490,QuNexus Control Surface,pitchwheel,12,,,,,6528,EB 00 73
+24.259511,QuNexus Control Surface,aftertouch,12,,,,127,,DB 7F
+24.259532,QuNexus Control Surface,note_on,12,64,127,,,,9B 40 7F
+24.271148,QuNexus Control Surface,aftertouch,13,,,,34,,DC 22
+24.273004,QuNexus Control Surface,aftertouch,13,,,,19,,DC 13
+24.275107,QuNexus Control Surface,aftertouch,13,,,,16,,DC 10
+24.278531,QuNexus Control Surface,aftertouch,13,,,,18,,DC 12
+24.281501,QuNexus Control Surface,aftertouch,13,,,,16,,DC 10
+24.283977,QuNexus Control Surface,aftertouch,13,,,,0,,DC 00
+24.284003,QuNexus Control Surface,note_off,13,56,0,,,,8C 38 00
+24.284027,QuNexus Control Surface,pitchwheel,13,,,,,0,EC 00 40
+24.300512,QuNexus Control Surface,aftertouch,14,,,,68,,DD 44
+24.300547,QuNexus Control Surface,aftertouch,14,,,,32,,DD 20
+24.302906,QuNexus Control Surface,aftertouch,14,,,,0,,DD 00
+24.302931,QuNexus Control Surface,note_off,14,58,0,,,,8D 3A 00
+24.302951,QuNexus Control Surface,pitchwheel,14,,,,,0,ED 00 40
+24.325919,QuNexus Control Surface,pitchwheel,13,,,,,-6784,EC 00 0B
+24.325956,QuNexus Control Surface,aftertouch,13,,,,104,,DC 68
+24.325985,QuNexus Control Surface,note_on,13,63,88,,,,9C 3F 58
+24.334093,QuNexus Control Surface,aftertouch,12,,,,81,,DB 51
+24.336297,QuNexus Control Surface,aftertouch,13,,,,127,,DC 7F
+24.344226,QuNexus Control Surface,aftertouch,12,,,,50,,DB 32
+24.354652,QuNexus Control Surface,aftertouch,12,,,,32,,DB 20
+24.359187,QuNexus Control Surface,aftertouch,12,,,,27,,DB 1B
+24.359211,QuNexus Control Surface,aftertouch,12,,,,28,,DB 1C
+24.361345,QuNexus Control Surface,aftertouch,12,,,,25,,DB 19
+24.363246,QuNexus Control Surface,aftertouch,12,,,,21,,DB 15
+24.365501,QuNexus Control Surface,aftertouch,12,,,,18,,DB 12
+24.373223,QuNexus Control Surface,aftertouch,12,,,,16,,DB 10
+24.373245,QuNexus Control Surface,aftertouch,12,,,,0,,DB 00
+24.373263,QuNexus Control Surface,note_off,12,64,0,,,,8B 40 00
+24.373281,QuNexus Control Surface,pitchwheel,12,,,,,0,EB 00 40
+24.464001,QuNexus Control Surface,pitchwheel,14,,,,,-4736,ED 00 1B
+24.464072,QuNexus Control Surface,aftertouch,14,,,,73,,DD 49
+24.464097,QuNexus Control Surface,note_on,14,65,62,,,,9D 41 3E
+24.475056,QuNexus Control Surface,aftertouch,14,,,,18,,DD 12
+24.485512,QuNexus Control Surface,aftertouch,14,,,,117,,DD 75
+24.490436,QuNexus Control Surface,pitchwheel,12,,,,,3456,EB 00 5B
+24.490487,QuNexus Control Surface,aftertouch,12,,,,55,,DB 37
+24.490511,QuNexus Control Surface,note_on,12,58,46,,,,9B 3A 2E
+24.495859,QuNexus Control Surface,aftertouch,13,,,,95,,DC 5F
+24.495888,QuNexus Control Surface,aftertouch,14,,,,127,,DD 7F
+24.500790,QuNexus Control Surface,aftertouch,12,,,,75,,DB 4B
+24.505818,QuNexus Control Surface,aftertouch,13,,,,127,,DC 7F
+24.511243,QuNexus Control Surface,aftertouch,12,,,,100,,DB 64
+24.516208,QuNexus Control Surface,aftertouch,13,,,,93,,DC 5D
+24.525552,QuNexus Control Surface,aftertouch,12,,,,109,,DB 6D
+24.525581,QuNexus Control Surface,aftertouch,13,,,,70,,DC 46
+24.527989,QuNexus Control Surface,pitchwheel,11,,,,,-3328,EA 00 26
+24.528013,QuNexus Control Surface,aftertouch,11,,,,50,,DA 32
+24.528031,QuNexus Control Surface,note_on,11,61,42,,,,9A 3D 2A
+24.531829,QuNexus Control Surface,aftertouch,13,,,,30,,DC 1E
+24.534644,QuNexus Control Surface,aftertouch,13,,,,19,,DC 13
+24.537047,QuNexus Control Surface,aftertouch,13,,,,0,,DC 00
+24.537069,QuNexus Control Surface,note_off,13,63,0,,,,8C 3F 00
+24.537088,QuNexus Control Surface,pitchwheel,13,,,,,0,EC 00 40
+24.540432,QuNexus Control Surface,aftertouch,11,,,,88,,DA 58
+24.544097,QuNexus Control Surface,aftertouch,12,,,,108,,DB 6C
+24.550849,QuNexus Control Surface,aftertouch,11,,,,127,,DA 7F
+24.554634,QuNexus Control Surface,aftertouch,12,,,,100,,DB 64
+24.559001,QuNexus Control Surface,aftertouch,14,,,,118,,DD 76
+24.564906,QuNexus Control Surface,aftertouch,12,,,,113,,DB 71
+24.572766,QuNexus Control Surface,aftertouch,14,,,,95,,DD 5F
+24.576535,QuNexus Control Surface,aftertouch,12,,,,120,,DB 78
+24.579868,QuNexus Control Surface,aftertouch,14,,,,48,,DD 30
+24.584068,QuNexus Control Surface,aftertouch,14,,,,18,,DD 12
+24.588243,QuNexus Control Surface,aftertouch,12,,,,122,,DB 7A
+24.588262,QuNexus Control Surface,aftertouch,14,,,,0,,DD 00
+24.588281,QuNexus Control Surface,note_off,14,65,0,,,,8D 41 00
+24.588301,QuNexus Control Surface,pitchwheel,14,,,,,0,ED 00 40
+24.597352,QuNexus Control Surface,aftertouch,12,,,,120,,DB 78
+24.607797,QuNexus Control Surface,aftertouch,12,,,,117,,DB 75
+24.618369,QuNexus Control Surface,aftertouch,12,,,,99,,DB 63
+24.628581,QuNexus Control Surface,aftertouch,12,,,,88,,DB 58
+24.638903,QuNexus Control Surface,aftertouch,12,,,,100,,DB 64
+24.649829,QuNexus Control Surface,aftertouch,12,,,,104,,DB 68
+24.649859,QuNexus Control Surface,aftertouch,11,,,,113,,DA 71
+24.653274,QuNexus Control Surface,pitchwheel,13,,,,,2304,EC 00 52
+24.653300,QuNexus Control Surface,aftertouch,13,,,,37,,DC 25
+24.653320,QuNexus Control Surface,note_on,13,64,31,,,,9C 40 1F
+24.660977,QuNexus Control Surface,aftertouch,12,,,,90,,DB 5A
+24.661008,QuNexus Control Surface,aftertouch,11,,,,30,,DA 1E
+24.661024,QuNexus Control Surface,aftertouch,11,,,,21,,DA 15
+24.664620,QuNexus Control Surface,aftertouch,11,,,,0,,DA 00
+24.664641,QuNexus Control Surface,note_off,11,61,0,,,,8A 3D 00
+24.664658,QuNexus Control Surface,pitchwheel,11,,,,,0,EA 00 40
+24.664674,QuNexus Control Surface,aftertouch,13,,,,95,,DC 5F
+24.668990,QuNexus Control Surface,aftertouch,12,,,,55,,DB 37
+24.676311,QuNexus Control Surface,aftertouch,13,,,,113,,DC 71
+24.679371,QuNexus Control Surface,aftertouch,12,,,,48,,DB 30
+24.686320,QuNexus Control Surface,aftertouch,13,,,,127,,DC 7F
+24.689785,QuNexus Control Surface,aftertouch,12,,,,55,,DB 37
+24.700467,QuNexus Control Surface,aftertouch,12,,,,63,,DB 3F
+24.708592,QuNexus Control Surface,pitchwheel,14,,,,,-2432,ED 00 2D
+24.708619,QuNexus Control Surface,aftertouch,14,,,,37,,DD 25
+24.708639,QuNexus Control Surface,note_on,14,56,31,,,,9D 38 1F
+24.708660,QuNexus Control Surface,aftertouch,13,,,,124,,DC 7C
+24.710608,QuNexus Control Surface,aftertouch,12,,,,73,,DB 49
+24.718855,QuNexus Control Surface,aftertouch,14,,,,41,,DD 29
+24.718876,QuNexus Control Surface,aftertouch,13,,,,100,,DC 64
+24.724814,QuNexus Control Surface,aftertouch,12,,,,81,,DB 51
+24.730047,QuNexus Control Surface,aftertouch,14,,,,39,,DD 27
+24.730072,QuNexus Control Surface,aftertouch,13,,,,43,,DC 2B
+24.730088,QuNexus Control Surface,aftertouch,13,,,,27,,DC 1B
+24.734027,QuNexus Control Surface,aftertouch,13,,,,19,,DC 13
+24.739277,QuNexus Control Surface,aftertouch,12,,,,86,,DB 56
+24.739299,QuNexus Control Surface,aftertouch,13,,,,0,,DC 00
+24.739320,QuNexus Control Surface,note_off,13,64,0,,,,8C 40 00
+24.739339,QuNexus Control Surface,pitchwheel,13,,,,,0,EC 00 40
+24.739355,QuNexus Control Surface,aftertouch,14,,,,43,,DD 2B
+24.746051,QuNexus Control Surface,aftertouch,12,,,,93,,DB 5D
+24.752318,QuNexus Control Surface,aftertouch,14,,,,41,,DD 29
+24.752343,QuNexus Control Surface,pitchwheel,13,,,,,4352,EC 00 62
+24.752359,QuNexus Control Surface,aftertouch,13,,,,70,,DC 46
+24.752378,QuNexus Control Surface,note_on,13,65,59,,,,9C 41 3B
+24.756504,QuNexus Control Surface,aftertouch,12,,,,102,,DB 66
+24.760583,QuNexus Control Surface,aftertouch,14,,,,46,,DD 2E
+24.763569,QuNexus Control Surface,aftertouch,13,,,,127,,DC 7F
+24.767783,QuNexus Control Surface,aftertouch,12,,,,111,,DB 6F
+24.773918,QuNexus Control Surface,aftertouch,14,,,,57,,DD 39
+24.777891,QuNexus Control Surface,aftertouch,12,,,,115,,DB 73
+24.787948,QuNexus Control Surface,aftertouch,14,,,,61,,DD 3D
+24.787980,QuNexus Control Surface,aftertouch,12,,,,122,,DB 7A
+24.798283,QuNexus Control Surface,aftertouch,14,,,,59,,DD 3B
+24.798316,QuNexus Control Surface,aftertouch,12,,,,127,,DB 7F
+24.808560,QuNexus Control Surface,aftertouch,14,,,,54,,DD 36
+24.814819,QuNexus Control Surface,aftertouch,14,,,,34,,DD 22
+24.817584,QuNexus Control Surface,aftertouch,13,,,,66,,DC 42
+24.819095,QuNexus Control Surface,aftertouch,12,,,,115,,DB 73
+24.825015,QuNexus Control Surface,aftertouch,13,,,,0,,DC 00
+24.825046,QuNexus Control Surface,note_off,13,65,0,,,,8C 41 00
+24.825064,QuNexus Control Surface,pitchwheel,13,,,,,0,EC 00 40
+24.827622,QuNexus Control Surface,aftertouch,14,,,,28,,DD 1C
+24.833853,QuNexus Control Surface,aftertouch,14,,,,30,,DD 1E
+24.833877,QuNexus Control Surface,aftertouch,12,,,,99,,DB 63
+24.833891,QuNexus Control Surface,aftertouch,14,,,,25,,DD 19
+24.833904,QuNexus Control Surface,aftertouch,14,,,,23,,DD 17
+24.836028,QuNexus Control Surface,aftertouch,14,,,,18,,DD 12
+24.838330,QuNexus Control Surface,aftertouch,14,,,,16,,DD 10
+24.841301,QuNexus Control Surface,aftertouch,14,,,,0,,DD 00
+24.841323,QuNexus Control Surface,note_off,14,56,0,,,,8D 38 00
+24.841339,QuNexus Control Surface,pitchwheel,14,,,,,0,ED 00 40
+24.841352,QuNexus Control Surface,aftertouch,12,,,,66,,DB 42
+24.848904,QuNexus Control Surface,aftertouch,12,,,,32,,DB 20
+24.850622,QuNexus Control Surface,aftertouch,12,,,,28,,DB 1C
+24.852714,QuNexus Control Surface,aftertouch,12,,,,19,,DB 13
+24.855330,QuNexus Control Surface,aftertouch,12,,,,0,,DB 00
+24.855347,QuNexus Control Surface,note_off,12,58,0,,,,8B 3A 00
+24.855367,QuNexus Control Surface,pitchwheel,12,,,,,0,EB 00 40
+24.865762,QuNexus Control Surface,pitchwheel,14,,,,,-2816,ED 00 2A
+24.865805,QuNexus Control Surface,aftertouch,14,,,,43,,DD 2B
+24.865827,QuNexus Control Surface,note_on,14,61,36,,,,9D 3D 24
+24.875840,QuNexus Control Surface,aftertouch,14,,,,88,,DD 58
+24.886303,QuNexus Control Surface,aftertouch,14,,,,117,,DD 75
+24.896570,QuNexus Control Surface,aftertouch,14,,,,127,,DD 7F
+24.903449,QuNexus Control Surface,pitchwheel,13,,,,,7552,EC 00 7B
+24.903481,QuNexus Control Surface,aftertouch,13,,,,120,,DC 78
+24.903498,QuNexus Control Surface,note_on,13,68,102,,,,9C 44 66
+24.911746,QuNexus Control Surface,aftertouch,13,,,,19,,DC 13
+24.913773,QuNexus Control Surface,aftertouch,13,,,,27,,DC 1B
+24.925447,QuNexus Control Surface,aftertouch,13,,,,93,,DC 5D
+24.939736,QuNexus Control Surface,aftertouch,13,,,,113,,DC 71
+24.939773,QuNexus Control Surface,pitchwheel,12,,,,,8191,EB 7F 7F
+24.939790,QuNexus Control Surface,aftertouch,12,,,,127,,DB 7F
+24.939808,QuNexus Control Surface,note_on,12,64,107,,,,9B 40 6B
+24.947181,QuNexus Control Surface,aftertouch,13,,,,124,,DC 7C
+24.949893,QuNexus Control Surface,aftertouch,12,,,,109,,DB 6D
+24.957530,QuNexus Control Surface,aftertouch,13,,,,118,,DC 76
+24.960188,QuNexus Control Surface,aftertouch,12,,,,127,,DB 7F
+24.967571,QuNexus Control Surface,aftertouch,13,,,,113,,DC 71
+24.974291,QuNexus Control Surface,aftertouch,14,,,,88,,DD 58
+24.975962,QuNexus Control Surface,aftertouch,14,,,,30,,DD 1E
+24.978951,QuNexus Control Surface,aftertouch,14,,,,0,,DD 00
+24.978981,QuNexus Control Surface,note_off,14,61,0,,,,8D 3D 00
+24.979001,QuNexus Control Surface,pitchwheel,14,,,,,0,ED 00 40
+24.979019,QuNexus Control Surface,aftertouch,13,,,,111,,DC 6F
+24.990544,QuNexus Control Surface,aftertouch,13,,,,102,,DC 66
+25.000961,QuNexus Control Surface,aftertouch,13,,,,104,,DC 68
+25.005072,QuNexus Control Surface,pitchwheel,14,,,,,2176,ED 00 51
+25.005093,QuNexus Control Surface,aftertouch,14,,,,36,,DD 24
+25.005111,QuNexus Control Surface,note_on,14,57,30,,,,9D 39 1E
+25.008799,QuNexus Control Surface,aftertouch,14,,,,30,,DD 1E
+25.014216,QuNexus Control Surface,aftertouch,14,,,,19,,DD 13
+25.014235,QuNexus Control Surface,aftertouch,13,,,,102,,DC 66
+25.026164,QuNexus Control Surface,aftertouch,13,,,,84,,DC 54
+25.037646,QuNexus Control Surface,aftertouch,13,,,,70,,DC 46
+25.044411,QuNexus Control Surface,aftertouch,12,,,,19,,DB 13
+25.047868,QuNexus Control Surface,aftertouch,12,,,,0,,DB 00
+25.047889,QuNexus Control Surface,note_off,12,64,0,,,,8B 40 00
+25.047908,QuNexus Control Surface,pitchwheel,12,,,,,0,EB 00 40
+25.047923,QuNexus Control Surface,aftertouch,13,,,,50,,DC 32
+25.051322,QuNexus Control Surface,aftertouch,14,,,,0,,DD 00
+25.051342,QuNexus Control Surface,note_off,14,57,0,,,,8D 39 00
+25.051358,QuNexus Control Surface,pitchwheel,14,,,,,0,ED 00 40
+25.055586,QuNexus Control Surface,aftertouch,13,,,,34,,DC 22
+25.057719,QuNexus Control Surface,aftertouch,13,,,,28,,DC 1C
+25.059486,QuNexus Control Surface,aftertouch,13,,,,25,,DC 19
+25.064135,QuNexus Control Surface,aftertouch,13,,,,0,,DC 00
+25.064159,QuNexus Control Surface,note_off,13,68,0,,,,8C 44 00
+25.064173,QuNexus Control Surface,pitchwheel,13,,,,,0,EC 00 40
+25.064186,QuNexus Control Surface,pitchwheel,2,,,,,-3072,E1 00 28
+25.064208,QuNexus Control Surface,aftertouch,2,,,,46,,D1 2E
+25.064223,QuNexus Control Surface,note_on,2,57,39,,,,91 39 27
+25.075880,QuNexus Control Surface,aftertouch,2,,,,108,,D1 6C
+25.080672,QuNexus Control Surface,pitchwheel,3,,,,,-2688,E2 00 2B
+25.080694,QuNexus Control Surface,aftertouch,3,,,,41,,D2 29
+25.080715,QuNexus Control Surface,note_on,3,70,34,,,,92 46 22
+25.085768,QuNexus Control Surface,aftertouch,2,,,,126,,D1 7E
+25.091126,QuNexus Control Surface,aftertouch,3,,,,91,,D2 5B
+25.096230,QuNexus Control Surface,aftertouch,2,,,,127,,D1 7F
+25.101409,QuNexus Control Surface,aftertouch,3,,,,108,,D2 6C
+25.109362,QuNexus Control Surface,pitchwheel,4,,,,,7168,E3 00 78
+25.109390,QuNexus Control Surface,aftertouch,4,,,,113,,D3 71
+25.109408,QuNexus Control Surface,note_on,4,60,96,,,,93 3C 60
+25.111770,QuNexus Control Surface,aftertouch,3,,,,120,,D2 78
+25.125284,QuNexus Control Surface,aftertouch,3,,,,126,,D2 7E
+25.135139,QuNexus Control Surface,aftertouch,4,,,,21,,D3 15
+25.135169,QuNexus Control Surface,aftertouch,3,,,,127,,D2 7F
+25.135187,QuNexus Control Surface,aftertouch,4,,,,28,,D3 1C
+25.146788,QuNexus Control Surface,aftertouch,4,,,,88,,D3 58
+25.157076,QuNexus Control Surface,aftertouch,4,,,,118,,D3 76
+25.159006,QuNexus Control Surface,aftertouch,2,,,,122,,D1 7A
+25.167783,QuNexus Control Surface,aftertouch,4,,,,127,,D3 7F
+25.169182,QuNexus Control Surface,aftertouch,2,,,,106,,D1 6A
+25.177412,QuNexus Control Surface,pitchwheel,5,,,,,3968,E4 00 5F
+25.177441,QuNexus Control Surface,aftertouch,5,,,,63,,D4 3F
+25.177460,QuNexus Control Surface,note_on,5,62,53,,,,94 3E 35
+25.180648,QuNexus Control Surface,aftertouch,2,,,,68,,D1 44
+25.184390,QuNexus Control Surface,aftertouch,5,,,,16,,D4 10
+25.189842,QuNexus Control Surface,aftertouch,2,,,,18,,D1 12
+25.189865,QuNexus Control Surface,aftertouch,5,,,,23,,D4 17
+25.193794,QuNexus Control Surface,aftertouch,2,,,,0,,D1 00
+25.193829,QuNexus Control Surface,note_off,2,57,0,,,,81 39 00
+25.193846,QuNexus Control Surface,pitchwheel,2,,,,,0,E1 00 40
+25.203057,QuNexus Control Surface,aftertouch,5,,,,127,,D4 7F
+25.213744,QuNexus Control Surface,aftertouch,3,,,,124,,D2 7C
+25.219122,QuNexus Control Surface,pitchwheel,6,,,,,2432,E5 00 53
+25.219148,QuNexus Control Surface,aftertouch,6,,,,39,,D5 27
+25.219170,QuNexus Control Surface,note_on,6,67,33,,,,95 43 21
+25.219187,QuNexus Control Surface,pitchwheel,7,,,,,-2560,E6 00 2C
+25.219207,QuNexus Control Surface,aftertouch,7,,,,39,,D6 27
+25.219222,QuNexus Control Surface,note_on,7,65,33,,,,96 41 21
+25.219236,QuNexus Control Surface,aftertouch,6,,,,19,,D5 13
+25.228633,QuNexus Control Surface,aftertouch,7,,,,16,,D6 10
+25.228658,QuNexus Control Surface,aftertouch,3,,,,90,,D2 5A
+25.231296,QuNexus Control Surface,aftertouch,7,,,,18,,D6 12
+25.231315,QuNexus Control Surface,aftertouch,6,,,,127,,D5 7F
+25.238126,QuNexus Control Surface,aftertouch,3,,,,27,,D2 1B
+25.238145,QuNexus Control Surface,aftertouch,4,,,,124,,D3 7C
+25.238159,QuNexus Control Surface,aftertouch,3,,,,0,,D2 00
+25.238177,QuNexus Control Surface,note_off,3,70,0,,,,82 46 00
+25.238192,QuNexus Control Surface,pitchwheel,3,,,,,0,E2 00 40
+25.241750,QuNexus Control Surface,aftertouch,7,,,,82,,D6 52
+25.244307,QuNexus Control Surface,aftertouch,5,,,,118,,D4 76
+25.246412,QuNexus Control Surface,aftertouch,4,,,,64,,D3 40
+25.252282,QuNexus Control Surface,aftertouch,4,,,,28,,D3 1C
+25.252301,QuNexus Control Surface,aftertouch,7,,,,88,,D6 58
+25.256014,QuNexus Control Surface,aftertouch,4,,,,0,,D3 00
+25.256037,QuNexus Control Surface,note_off,4,60,0,,,,83 3C 00
+25.256053,QuNexus Control Surface,pitchwheel,4,,,,,0,E3 00 40
+25.256067,QuNexus Control Surface,aftertouch,5,,,,82,,D4 52
+25.266044,QuNexus Control Surface,aftertouch,7,,,,90,,D6 5A
+25.266069,QuNexus Control Surface,aftertouch,5,,,,46,,D4 2E
+25.267751,QuNexus Control Surface,aftertouch,5,,,,32,,D4 20
+25.269483,QuNexus Control Surface,aftertouch,5,,,,25,,D4 19
+25.276851,QuNexus Control Surface,aftertouch,5,,,,0,,D4 00
+25.276874,QuNexus Control Surface,note_off,5,62,0,,,,84 3E 00
+25.276889,QuNexus Control Surface,pitchwheel,5,,,,,0,E4 00 40
+25.276903,QuNexus Control Surface,aftertouch,7,,,,82,,D6 52
+25.280604,QuNexus Control Surface,pitchwheel,8,,,,,-2432,E7 00 2D
+25.280627,QuNexus Control Surface,aftertouch,8,,,,37,,D7 25
+25.280644,QuNexus Control Surface,note_on,8,64,31,,,,97 40 1F
+25.282253,QuNexus Control Surface,aftertouch,8,,,,34,,D7 22
+25.287428,QuNexus Control Surface,aftertouch,7,,,,72,,D6 48
+25.293185,QuNexus Control Surface,aftertouch,8,,,,43,,D7 2B
+25.297801,QuNexus Control Surface,aftertouch,7,,,,54,,D6 36
+25.303456,QuNexus Control Surface,aftertouch,8,,,,45,,D7 2D
+25.309161,QuNexus Control Surface,aftertouch,7,,,,39,,D6 27
+25.309186,QuNexus Control Surface,aftertouch,7,,,,34,,D6 22
+25.314772,QuNexus Control Surface,aftertouch,8,,,,34,,D7 22
+25.314790,QuNexus Control Surface,aftertouch,7,,,,28,,D6 1C
+25.314804,QuNexus Control Surface,aftertouch,8,,,,32,,D7 20
+25.314817,QuNexus Control Surface,aftertouch,7,,,,23,,D6 17
+25.320009,QuNexus Control Surface,aftertouch,8,,,,21,,D7 15
+25.320033,QuNexus Control Surface,aftertouch,7,,,,0,,D6 00
+25.320051,QuNexus Control Surface,note_off,7,65,0,,,,86 41 00
+25.320068,QuNexus Control Surface,pitchwheel,7,,,,,0,E6 00 40
+25.320085,QuNexus Control Surface,aftertouch,6,,,,122,,D5 7A
+25.327377,QuNexus Control Surface,aftertouch,8,,,,0,,D7 00
+25.327396,QuNexus Control Surface,note_off,8,64,0,,,,87 40 00
+25.327413,QuNexus Control Surface,pitchwheel,8,,,,,0,E7 00 40
+25.330732,QuNexus Control Surface,aftertouch,6,,,,102,,D5 66
+25.340989,QuNexus Control Surface,aftertouch,6,,,,64,,D5 40
+25.351369,QuNexus Control Surface,aftertouch,6,,,,34,,D5 22
+25.357755,QuNexus Control Surface,pitchwheel,9,,,,,2176,E8 00 51
+25.357778,QuNexus Control Surface,aftertouch,9,,,,36,,D8 24
+25.357795,QuNexus Control Surface,note_on,9,59,30,,,,98 3B 1E
+25.357814,QuNexus Control Surface,aftertouch,6,,,,23,,D5 17
+25.357831,QuNexus Control Surface,aftertouch,6,,,,18,,D5 12
+25.360269,QuNexus Control Surface,pitchwheel,10,,,,,1152,E9 00 49
+25.360287,QuNexus Control Surface,aftertouch,10,,,,30,,D9 1E
+25.360304,QuNexus Control Surface,note_on,10,65,34,,,,99 41 22
+25.360319,QuNexus Control Surface,aftertouch,6,,,,16,,D5 10
+25.365306,QuNexus Control Surface,aftertouch,6,,,,0,,D5 00
+25.365325,QuNexus Control Surface,note_off,6,67,0,,,,85 43 00
+25.365338,QuNexus Control Surface,pitchwheel,6,,,,,0,E5 00 40
+25.365350,QuNexus Control Surface,aftertouch,9,,,,124,,D8 7C
+25.369806,QuNexus Control Surface,aftertouch,10,,,,32,,D9 20
+25.378238,QuNexus Control Surface,aftertouch,9,,,,127,,D8 7F
+25.378260,QuNexus Control Surface,aftertouch,10,,,,34,,D9 22
+25.380183,QuNexus Control Surface,aftertouch,10,,,,30,,D9 1E
+25.386538,QuNexus Control Surface,aftertouch,10,,,,28,,D9 1C
+25.390741,QuNexus Control Surface,aftertouch,10,,,,27,,D9 1B
+25.393067,QuNexus Control Surface,aftertouch,10,,,,30,,D9 1E
+25.394706,QuNexus Control Surface,aftertouch,10,,,,27,,D9 1B
+25.396915,QuNexus Control Surface,aftertouch,10,,,,23,,D9 17
+25.401152,QuNexus Control Surface,aftertouch,10,,,,21,,D9 15
+25.401175,QuNexus Control Surface,aftertouch,10,,,,18,,D9 12
+25.403643,QuNexus Control Surface,aftertouch,10,,,,0,,D9 00
+25.403664,QuNexus Control Surface,note_off,10,65,0,,,,89 41 00
+25.403682,QuNexus Control Surface,pitchwheel,10,,,,,0,E9 00 40
+25.420860,QuNexus Control Surface,pitchwheel,11,,,,,-8192,EA 00 00
+25.420902,QuNexus Control Surface,aftertouch,11,,,,127,,DA 7F
+25.420918,QuNexus Control Surface,note_on,11,61,107,,,,9A 3D 6B
+25.430942,QuNexus Control Surface,aftertouch,11,,,,61,,DA 3D
+25.433019,QuNexus Control Surface,pitchwheel,12,,,,,2176,EB 00 51
+25.433044,QuNexus Control Surface,aftertouch,12,,,,36,,DB 24
+25.433062,QuNexus Control Surface,note_on,12,71,30,,,,9B 47 1E
+25.441470,QuNexus Control Surface,aftertouch,11,,,,127,,DA 7F
+25.443215,QuNexus Control Surface,aftertouch,12,,,,66,,DB 42
+25.453575,QuNexus Control Surface,aftertouch,12,,,,109,,DB 6D
+25.464117,QuNexus Control Surface,aftertouch,12,,,,111,,DB 6F
+25.483990,QuNexus Control Surface,aftertouch,12,,,,102,,DB 66
+25.493760,QuNexus Control Surface,aftertouch,12,,,,122,,DB 7A
+25.504378,QuNexus Control Surface,aftertouch,12,,,,127,,DB 7F
+25.531711,QuNexus Control Surface,aftertouch,9,,,,37,,D8 25
+25.531754,QuNexus Control Surface,aftertouch,9,,,,0,,D8 00
+25.531777,QuNexus Control Surface,note_off,9,59,0,,,,88 3B 00
+25.531801,QuNexus Control Surface,pitchwheel,9,,,,,0,E8 00 40
+25.531819,QuNexus Control Surface,pitchwheel,13,,,,,-3072,EC 00 28
+25.531835,QuNexus Control Surface,aftertouch,13,,,,46,,DC 2E
+25.531851,QuNexus Control Surface,note_on,13,63,39,,,,9C 3F 27
+25.540803,QuNexus Control Surface,aftertouch,13,,,,32,,DC 20
+25.551317,QuNexus Control Surface,aftertouch,13,,,,127,,DC 7F
+25.591354,QuNexus Control Surface,pitchwheel,14,,,,,2432,ED 00 53
+25.591386,QuNexus Control Surface,aftertouch,14,,,,39,,DD 27
+25.591404,QuNexus Control Surface,note_on,14,65,33,,,,9D 41 21
+25.605124,QuNexus Control Surface,aftertouch,14,,,,45,,DD 2D
+25.610822,QuNexus Control Surface,aftertouch,11,,,,61,,DA 3D
+25.618776,QuNexus Control Surface,aftertouch,14,,,,122,,DD 7A
+25.618818,QuNexus Control Surface,aftertouch,11,,,,25,,DA 19
+25.618841,QuNexus Control Surface,aftertouch,11,,,,0,,DA 00
+25.618864,QuNexus Control Surface,note_off,11,61,0,,,,8A 3D 00
+25.618887,QuNexus Control Surface,pitchwheel,11,,,,,0,EA 00 40
+25.627936,QuNexus Control Surface,aftertouch,14,,,,127,,DD 7F
+25.630067,QuNexus Control Surface,aftertouch,13,,,,70,,DC 46
+25.637053,QuNexus Control Surface,aftertouch,13,,,,16,,DC 10
+25.637075,QuNexus Control Surface,aftertouch,13,,,,0,,DC 00
+25.637098,QuNexus Control Surface,note_off,13,63,0,,,,8C 3F 00
+25.637118,QuNexus Control Surface,pitchwheel,13,,,,,0,EC 00 40
+25.707365,QuNexus Control Surface,pitchwheel,13,,,,,-3328,EC 00 26
+25.707412,QuNexus Control Surface,aftertouch,13,,,,50,,DC 32
+25.707429,QuNexus Control Surface,note_on,13,61,42,,,,9C 3D 2A
+25.717433,QuNexus Control Surface,aftertouch,13,,,,120,,DC 78
+25.719407,QuNexus Control Surface,aftertouch,14,,,,122,,DD 7A
+25.723245,QuNexus Control Surface,pitchwheel,11,,,,,-2560,EA 00 2C
+25.723283,QuNexus Control Surface,aftertouch,11,,,,39,,DA 27
+25.723322,QuNexus Control Surface,note_on,11,66,33,,,,9A 42 21
+25.735683,QuNexus Control Surface,aftertouch,13,,,,127,,DC 7F
+25.735713,QuNexus Control Surface,aftertouch,14,,,,106,,DD 6A
+25.735730,QuNexus Control Surface,pitchwheel,10,,,,,-3840,E9 00 22
+25.735746,QuNexus Control Surface,aftertouch,10,,,,59,,D9 3B
+25.735762,QuNexus Control Surface,note_on,10,70,50,,,,99 46 32
+25.735779,QuNexus Control Surface,aftertouch,11,,,,79,,DA 4F
+25.735793,QuNexus Control Surface,pitchwheel,9,,,,,-4480,E8 00 1D
+25.735808,QuNexus Control Surface,aftertouch,9,,,,91,,D8 5B
+25.735824,QuNexus Control Surface,note_on,9,68,96,,,,98 44 60
+25.746251,QuNexus Control Surface,aftertouch,14,,,,77,,DD 4D
+25.746276,QuNexus Control Surface,aftertouch,9,,,,27,,D8 1B
+25.746293,QuNexus Control Surface,aftertouch,10,,,,52,,D9 34
+25.746307,QuNexus Control Surface,aftertouch,12,,,,126,,DB 7E
+25.746323,QuNexus Control Surface,aftertouch,11,,,,86,,DA 56
+25.746337,QuNexus Control Surface,aftertouch,10,,,,27,,D9 1B
+25.749141,QuNexus Control Surface,aftertouch,14,,,,19,,DD 13
+25.751599,QuNexus Control Surface,aftertouch,14,,,,0,,DD 00
+25.751618,QuNexus Control Surface,note_off,14,65,0,,,,8D 41 00
+25.751634,QuNexus Control Surface,pitchwheel,14,,,,,0,ED 00 40
+25.754870,QuNexus Control Surface,aftertouch,9,,,,23,,D8 17
+25.754905,QuNexus Control Surface,aftertouch,10,,,,25,,D9 19
+25.754931,QuNexus Control Surface,aftertouch,12,,,,37,,DB 25
+25.758751,QuNexus Control Surface,aftertouch,11,,,,66,,DA 42
+25.758771,QuNexus Control Surface,aftertouch,10,,,,23,,D9 17
+25.758788,QuNexus Control Surface,aftertouch,12,,,,27,,DB 1B
+25.762428,QuNexus Control Surface,aftertouch,12,,,,0,,DB 00
+25.762450,QuNexus Control Surface,note_off,12,71,0,,,,8B 47 00
+25.762468,QuNexus Control Surface,pitchwheel,12,,,,,0,EB 00 40
+25.767779,QuNexus Control Surface,aftertouch,9,,,,66,,D8 42
+25.767801,QuNexus Control Surface,aftertouch,11,,,,59,,DA 3B
+25.778918,QuNexus Control Surface,pitchwheel,12,,,,,7168,EB 00 78
+25.778942,QuNexus Control Surface,aftertouch,12,,,,113,,DB 71
+25.778960,QuNexus Control Surface,note_on,12,63,96,,,,9B 3F 60
+25.778977,QuNexus Control Surface,aftertouch,9,,,,68,,D8 44
+25.782300,QuNexus Control Surface,aftertouch,10,,,,0,,D9 00
+25.782320,QuNexus Control Surface,note_off,10,70,0,,,,89 46 00
+25.782333,QuNexus Control Surface,pitchwheel,10,,,,,0,E9 00 40
+25.784028,QuNexus Control Surface,aftertouch,12,,,,52,,DB 34
+25.795541,QuNexus Control Surface,aftertouch,11,,,,73,,DA 49
+25.795567,QuNexus Control Surface,aftertouch,9,,,,82,,D8 52
+25.795581,QuNexus Control Surface,aftertouch,12,,,,115,,DB 73
+25.795595,QuNexus Control Surface,pitchwheel,14,,,,,2304,ED 00 52
+25.795610,QuNexus Control Surface,aftertouch,14,,,,37,,DD 25
+25.795625,QuNexus Control Surface,note_on,14,69,31,,,,9D 45 1F
+25.803562,QuNexus Control Surface,aftertouch,11,,,,97,,DA 61
+25.803581,QuNexus Control Surface,aftertouch,9,,,,91,,D8 5B
+25.803596,QuNexus Control Surface,aftertouch,12,,,,127,,DB 7F
+25.805561,QuNexus Control Surface,aftertouch,14,,,,43,,DD 2B
+25.814041,QuNexus Control Surface,aftertouch,11,,,,68,,DA 44
+25.814061,QuNexus Control Surface,aftertouch,9,,,,90,,D8 5A
+25.814074,QuNexus Control Surface,aftertouch,13,,,,124,,DC 7C
+25.816154,QuNexus Control Surface,aftertouch,14,,,,59,,DD 3B
+25.829198,QuNexus Control Surface,aftertouch,11,,,,59,,DA 3B
+25.829266,QuNexus Control Surface,aftertouch,9,,,,82,,D8 52
+25.829298,QuNexus Control Surface,aftertouch,13,,,,68,,DC 44
+25.829329,QuNexus Control Surface,aftertouch,14,,,,72,,DD 48
+25.832889,QuNexus Control Surface,aftertouch,13,,,,0,,DC 00
+25.832921,QuNexus Control Surface,note_off,13,61,0,,,,8C 3D 00
+25.832941,QuNexus Control Surface,pitchwheel,13,,,,,0,EC 00 40
+25.832957,QuNexus Control Surface,aftertouch,11,,,,73,,DA 49
+25.834483,QuNexus Control Surface,aftertouch,9,,,,64,,D8 40
+25.840708,QuNexus Control Surface,aftertouch,14,,,,77,,DD 4D
+25.850555,QuNexus Control Surface,aftertouch,11,,,,95,,DA 5F
+25.850589,QuNexus Control Surface,aftertouch,9,,,,28,,D8 1C
+25.850611,QuNexus Control Surface,aftertouch,9,,,,19,,D8 13
+25.850631,QuNexus Control Surface,aftertouch,9,,,,0,,D8 00
+25.850654,QuNexus Control Surface,note_off,9,68,0,,,,88 44 00
+25.850672,QuNexus Control Surface,pitchwheel,9,,,,,0,E8 00 40
+25.850686,QuNexus Control Surface,aftertouch,14,,,,86,,DD 56
+25.854778,QuNexus Control Surface,aftertouch,11,,,,104,,DA 68
+25.862002,QuNexus Control Surface,aftertouch,14,,,,90,,DD 5A
+25.865113,QuNexus Control Surface,aftertouch,11,,,,113,,DA 71
+25.879352,QuNexus Control Surface,aftertouch,11,,,,117,,DA 75
+25.882584,QuNexus Control Surface,aftertouch,14,,,,79,,DD 4F
+25.890130,QuNexus Control Surface,aftertouch,11,,,,124,,DA 7C
+25.892768,QuNexus Control Surface,aftertouch,14,,,,70,,DD 46
+25.900608,QuNexus Control Surface,aftertouch,11,,,,126,,DA 7E
+25.903140,QuNexus Control Surface,aftertouch,14,,,,81,,DD 51
+25.913630,QuNexus Control Surface,aftertouch,14,,,,25,,DD 19
+25.916258,QuNexus Control Surface,aftertouch,14,,,,0,,DD 00
+25.916290,QuNexus Control Surface,note_off,14,69,0,,,,8D 45 00
+25.916316,QuNexus Control Surface,pitchwheel,14,,,,,0,ED 00 40
+25.923046,QuNexus Control Surface,pitchwheel,2,,,,,2432,E1 00 53
+25.923071,QuNexus Control Surface,aftertouch,2,,,,39,,D1 27
+25.923094,QuNexus Control Surface,note_on,2,71,33,,,,91 47 21
+25.923110,QuNexus Control Surface,aftertouch,11,,,,127,,DA 7F
+25.923129,QuNexus Control Surface,pitchwheel,3,,,,,-2560,E2 00 2C
+25.923153,QuNexus Control Surface,aftertouch,3,,,,39,,D2 27
+25.923176,QuNexus Control Surface,note_on,3,72,33,,,,92 48 21
+25.930812,QuNexus Control Surface,aftertouch,2,,,,59,,D1 3B
+25.935492,QuNexus Control Surface,aftertouch,11,,,,126,,DA 7E
+25.935519,QuNexus Control Surface,aftertouch,3,,,,48,,D2 30
+25.941502,QuNexus Control Surface,aftertouch,12,,,,97,,DB 61
+25.941528,QuNexus Control Surface,aftertouch,2,,,,70,,D1 46
+25.946132,QuNexus Control Surface,pitchwheel,4,,,,,-2688,E3 00 2B
+25.946151,QuNexus Control Surface,aftertouch,4,,,,41,,D3 29
+25.946168,QuNexus Control Surface,note_on,4,61,34,,,,93 3D 22
+25.946183,QuNexus Control Surface,aftertouch,11,,,,122,,DA 7A
+25.946198,QuNexus Control Surface,aftertouch,3,,,,57,,D2 39
+25.951712,QuNexus Control Surface,aftertouch,12,,,,66,,DB 42
+25.951730,QuNexus Control Surface,aftertouch,2,,,,75,,D1 4B
+25.956492,QuNexus Control Surface,aftertouch,4,,,,97,,D3 61
+25.956511,QuNexus Control Surface,aftertouch,11,,,,120,,DA 78
+25.956528,QuNexus Control Surface,aftertouch,3,,,,70,,D2 46
+25.961936,QuNexus Control Surface,aftertouch,12,,,,0,,DB 00
+25.961956,QuNexus Control Surface,note_off,12,63,0,,,,8B 3F 00
+25.961973,QuNexus Control Surface,pitchwheel,12,,,,,0,EB 00 40
+25.961988,QuNexus Control Surface,pitchwheel,5,,,,,-8192,E4 00 00
+25.962002,QuNexus Control Surface,aftertouch,5,,,,127,,D4 7F
+25.962017,QuNexus Control Surface,note_on,5,68,107,,,,94 44 6B
+25.962030,QuNexus Control Surface,aftertouch,2,,,,70,,D1 46
+25.964819,QuNexus Control Surface,aftertouch,4,,,,127,,D3 7F
+25.968542,QuNexus Control Surface,aftertouch,11,,,,100,,DA 64
+25.968563,QuNexus Control Surface,aftertouch,3,,,,86,,D2 56
+25.972663,QuNexus Control Surface,aftertouch,2,,,,73,,D1 49
+25.983349,QuNexus Control Surface,aftertouch,11,,,,68,,DA 44
+25.983384,QuNexus Control Surface,aftertouch,3,,,,97,,D2 61
+25.988250,QuNexus Control Surface,aftertouch,11,,,,27,,DA 1B
+25.995989,QuNexus Control Surface,aftertouch,11,,,,16,,DA 10
+25.996008,QuNexus Control Surface,aftertouch,3,,,,106,,D2 6A
+25.996022,QuNexus Control Surface,aftertouch,11,,,,0,,DA 00
+25.996039,QuNexus Control Surface,note_off,11,66,0,,,,8A 42 00
+25.996057,QuNexus Control Surface,pitchwheel,11,,,,,0,EA 00 40
+25.996072,QuNexus Control Surface,aftertouch,2,,,,52,,D1 34
+26.000873,QuNexus Control Surface,aftertouch,3,,,,117,,D2 75
+26.002812,QuNexus Control Surface,aftertouch,2,,,,32,,D1 20
+26.008248,QuNexus Control Surface,aftertouch,2,,,,19,,D1 13
+26.008273,QuNexus Control Surface,aftertouch,2,,,,0,,D1 00
+26.008293,QuNexus Control Surface,note_off,2,71,0,,,,81 47 00
+26.008310,QuNexus Control Surface,pitchwheel,2,,,,,0,E1 00 40
+26.012032,QuNexus Control Surface,aftertouch,3,,,,122,,D2 7A
+26.021699,QuNexus Control Surface,aftertouch,3,,,,126,,D2 7E
+26.032717,QuNexus Control Surface,aftertouch,3,,,,127,,D2 7F
+26.053261,QuNexus Control Surface,aftertouch,3,,,,120,,D2 78
+26.063751,QuNexus Control Surface,aftertouch,3,,,,117,,D2 75
+26.074177,QuNexus Control Surface,aftertouch,3,,,,118,,D2 76
+26.084466,QuNexus Control Surface,aftertouch,3,,,,124,,D2 7C
+26.095051,QuNexus Control Surface,aftertouch,3,,,,127,,D2 7F
+26.105469,QuNexus Control Surface,aftertouch,3,,,,126,,D2 7E
+26.111443,QuNexus Control Surface,aftertouch,5,,,,82,,D4 52
+26.116043,QuNexus Control Surface,aftertouch,3,,,,127,,D2 7F
+26.121824,QuNexus Control Surface,aftertouch,5,,,,37,,D4 25
+26.123729,QuNexus Control Surface,aftertouch,5,,,,23,,D4 17
+26.131065,QuNexus Control Surface,aftertouch,5,,,,0,,D4 00
+26.131092,QuNexus Control Surface,note_off,5,68,0,,,,84 44 00
+26.131113,QuNexus Control Surface,pitchwheel,5,,,,,0,E4 00 40
+26.143639,QuNexus Control Surface,pitchwheel,6,,,,,-2432,E5 00 2D
+26.143660,QuNexus Control Surface,aftertouch,6,,,,36,,D5 24
+26.143675,QuNexus Control Surface,note_on,6,63,30,,,,95 3F 1E
+26.153892,QuNexus Control Surface,aftertouch,6,,,,86,,D5 56
+26.164324,QuNexus Control Surface,aftertouch,6,,,,113,,D5 71
+26.174649,QuNexus Control Surface,aftertouch,6,,,,127,,D5 7F
+26.189645,QuNexus Control Surface,pitchwheel,7,,,,,-2432,E6 00 2D
+26.189678,QuNexus Control Surface,aftertouch,7,,,,36,,D6 24
+26.189695,QuNexus Control Surface,note_on,7,66,30,,,,96 42 1E
+26.199980,QuNexus Control Surface,aftertouch,7,,,,99,,D6 63
+26.209103,QuNexus Control Surface,aftertouch,7,,,,127,,D6 7F
+26.268313,QuNexus Control Surface,aftertouch,6,,,,117,,D5 75
+26.280783,QuNexus Control Surface,aftertouch,6,,,,90,,D5 5A
+26.295456,QuNexus Control Surface,aftertouch,6,,,,54,,D5 36
+26.298106,QuNexus Control Surface,aftertouch,6,,,,34,,D5 22
+26.300285,QuNexus Control Surface,aftertouch,6,,,,32,,D5 20
+26.302197,QuNexus Control Surface,aftertouch,6,,,,30,,D5 1E
+26.305835,QuNexus Control Surface,aftertouch,6,,,,27,,D5 1B
+26.311356,QuNexus Control Surface,aftertouch,6,,,,19,,D5 13
+26.311378,QuNexus Control Surface,aftertouch,6,,,,0,,D5 00
+26.311400,QuNexus Control Surface,note_off,6,63,0,,,,85 3F 00
+26.311422,QuNexus Control Surface,pitchwheel,6,,,,,0,E5 00 40
+26.451306,QuNexus Control Surface,pitchwheel,8,,,,,-640,E7 00 3B
+26.451519,QuNexus Control Surface,aftertouch,8,,,,25,,D7 19
+26.451606,QuNexus Control Surface,note_on,8,63,34,,,,97 3F 22
+26.461029,QuNexus Control Surface,aftertouch,8,,,,43,,D7 2B
+26.471464,QuNexus Control Surface,aftertouch,8,,,,59,,D7 3B
+26.481777,QuNexus Control Surface,aftertouch,8,,,,68,,D7 44
+26.502587,QuNexus Control Surface,aftertouch,8,,,,73,,D7 49
+26.512906,QuNexus Control Surface,aftertouch,8,,,,75,,D7 4B
+26.523551,QuNexus Control Surface,aftertouch,8,,,,77,,D7 4D
+26.534582,QuNexus Control Surface,aftertouch,8,,,,75,,D7 4B
+26.544910,QuNexus Control Surface,aftertouch,8,,,,88,,D7 58
+26.555347,QuNexus Control Surface,aftertouch,8,,,,97,,D7 61
+26.565836,QuNexus Control Surface,aftertouch,8,,,,102,,D7 66
+26.576203,QuNexus Control Surface,aftertouch,8,,,,111,,D7 6F
+26.586767,QuNexus Control Surface,aftertouch,8,,,,115,,D7 73
+26.597136,QuNexus Control Surface,aftertouch,8,,,,118,,D7 76
+26.607751,QuNexus Control Surface,aftertouch,8,,,,120,,D7 78
+26.618209,QuNexus Control Surface,aftertouch,8,,,,124,,D7 7C
+26.631390,QuNexus Control Surface,aftertouch,8,,,,126,,D7 7E
+26.649480,QuNexus Control Surface,aftertouch,8,,,,127,,D7 7F
+26.670016,QuNexus Control Surface,aftertouch,8,,,,124,,D7 7C
+26.684863,QuNexus Control Surface,aftertouch,8,,,,127,,D7 7F
+26.695157,QuNexus Control Surface,aftertouch,8,,,,126,,D7 7E
+26.715918,QuNexus Control Surface,aftertouch,8,,,,127,,D7 7F
+26.726306,QuNexus Control Surface,aftertouch,8,,,,126,,D7 7E
+26.736818,QuNexus Control Surface,aftertouch,8,,,,124,,D7 7C
+26.747031,QuNexus Control Surface,aftertouch,8,,,,120,,D7 78
+26.757468,QuNexus Control Surface,aftertouch,8,,,,115,,D7 73
+26.768071,QuNexus Control Surface,aftertouch,8,,,,111,,D7 6F
+26.783317,QuNexus Control Surface,aftertouch,8,,,,108,,D7 6C
+26.794761,QuNexus Control Surface,aftertouch,8,,,,100,,D7 64
+26.806457,QuNexus Control Surface,aftertouch,8,,,,95,,D7 5F
+26.814549,QuNexus Control Surface,aftertouch,8,,,,90,,D7 5A
+26.835502,QuNexus Control Surface,aftertouch,8,,,,86,,D7 56
+26.846267,QuNexus Control Surface,aftertouch,8,,,,84,,D7 54
+26.866829,QuNexus Control Surface,aftertouch,8,,,,79,,D7 4F
+26.877003,QuNexus Control Surface,aftertouch,8,,,,81,,D7 51
+26.888743,QuNexus Control Surface,aftertouch,8,,,,82,,D7 52
+26.899024,QuNexus Control Surface,aftertouch,8,,,,88,,D7 58
+26.909380,QuNexus Control Surface,aftertouch,8,,,,93,,D7 5D
+26.919789,QuNexus Control Surface,aftertouch,8,,,,97,,D7 61
+26.933344,QuNexus Control Surface,aftertouch,8,,,,99,,D7 63
+26.970599,QuNexus Control Surface,aftertouch,8,,,,95,,D7 5F
+26.984839,QuNexus Control Surface,aftertouch,8,,,,90,,D7 5A
+26.993551,QuNexus Control Surface,aftertouch,8,,,,91,,D7 5B
+27.014520,QuNexus Control Surface,aftertouch,8,,,,88,,D7 58
+27.024890,QuNexus Control Surface,aftertouch,8,,,,90,,D7 5A
+27.036274,QuNexus Control Surface,aftertouch,8,,,,88,,D7 58
+27.046918,QuNexus Control Surface,aftertouch,8,,,,90,,D7 5A
+27.057039,QuNexus Control Surface,aftertouch,8,,,,91,,D7 5B
+27.078153,QuNexus Control Surface,aftertouch,8,,,,97,,D7 61
+27.088258,QuNexus Control Surface,aftertouch,8,,,,99,,D7 63
+27.133834,QuNexus Control Surface,aftertouch,8,,,,95,,D7 5F
+27.140245,QuNexus Control Surface,aftertouch,8,,,,90,,D7 5A
+27.150609,QuNexus Control Surface,aftertouch,8,,,,86,,D7 56
+27.161267,QuNexus Control Surface,aftertouch,8,,,,90,,D7 5A
+27.171388,QuNexus Control Surface,aftertouch,8,,,,88,,D7 58
+27.185851,QuNexus Control Surface,aftertouch,8,,,,81,,D7 51
+27.196692,QuNexus Control Surface,aftertouch,8,,,,73,,D7 49
+27.206996,QuNexus Control Surface,aftertouch,8,,,,66,,D7 42
+27.217754,QuNexus Control Surface,aftertouch,8,,,,70,,D7 46
+27.233767,QuNexus Control Surface,aftertouch,8,,,,68,,D7 44
+27.240264,QuNexus Control Surface,aftertouch,8,,,,64,,D7 40
+27.250728,QuNexus Control Surface,aftertouch,8,,,,68,,D7 44
+27.261123,QuNexus Control Surface,aftertouch,8,,,,64,,D7 40
+27.271594,QuNexus Control Surface,aftertouch,8,,,,63,,D7 3F
+27.285960,QuNexus Control Surface,aftertouch,8,,,,59,,D7 3B
+27.291072,QuNexus Control Surface,aftertouch,8,,,,54,,D7 36
+27.301514,QuNexus Control Surface,aftertouch,8,,,,48,,D7 30
+27.312223,QuNexus Control Surface,aftertouch,8,,,,46,,D7 2E
+27.322546,QuNexus Control Surface,aftertouch,8,,,,43,,D7 2B
+27.335065,QuNexus Control Surface,aftertouch,8,,,,32,,D7 20
+27.341771,QuNexus Control Surface,aftertouch,8,,,,28,,D7 1C
+27.341800,QuNexus Control Surface,aftertouch,8,,,,30,,D7 1E
+27.345086,QuNexus Control Surface,aftertouch,8,,,,25,,D7 19
+27.348620,QuNexus Control Surface,aftertouch,8,,,,21,,D7 15
+27.353043,QuNexus Control Surface,aftertouch,8,,,,0,,D7 00
+27.353077,QuNexus Control Surface,note_off,8,63,0,,,,87 3F 00
+27.353102,QuNexus Control Surface,pitchwheel,8,,,,,0,E7 00 40
+27.486640,QuNexus Control Surface,aftertouch,7,,,,109,,D6 6D
+27.491894,QuNexus Control Surface,aftertouch,7,,,,28,,D6 1C
+27.492066,QuNexus Control Surface,aftertouch,7,,,,0,,D6 00
+27.492153,QuNexus Control Surface,note_off,7,66,0,,,,86 42 00
+27.492218,QuNexus Control Surface,pitchwheel,7,,,,,0,E6 00 40
+27.561909,QuNexus Control Surface,aftertouch,4,,,,126,,D3 7E
+27.572126,QuNexus Control Surface,aftertouch,4,,,,120,,D3 78
+27.585263,QuNexus Control Surface,aftertouch,4,,,,102,,D3 66
+27.597077,QuNexus Control Surface,aftertouch,4,,,,88,,D3 58
+27.607541,QuNexus Control Surface,aftertouch,4,,,,70,,D3 46
+27.628328,QuNexus Control Surface,aftertouch,4,,,,75,,D3 4B
+27.635985,QuNexus Control Surface,aftertouch,3,,,,108,,D2 6C
+27.638689,QuNexus Control Surface,aftertouch,4,,,,95,,D3 5F
+27.641581,QuNexus Control Surface,pitchwheel,9,,,,,8191,E8 7F 7F
+27.641711,QuNexus Control Surface,aftertouch,9,,,,127,,D8 7F
+27.641784,QuNexus Control Surface,note_on,9,67,107,,,,98 43 6B
+27.645387,QuNexus Control Surface,aftertouch,3,,,,77,,D2 4D
+27.649155,QuNexus Control Surface,aftertouch,4,,,,120,,D3 78
+27.652594,QuNexus Control Surface,pitchwheel,10,,,,,-8192,E9 00 00
+27.652617,QuNexus Control Surface,aftertouch,10,,,,127,,D9 7F
+27.652636,QuNexus Control Surface,note_on,10,70,107,,,,99 46 6B
+27.659132,QuNexus Control Surface,aftertouch,3,,,,64,,D2 40
+27.659153,QuNexus Control Surface,pitchwheel,11,,,,,2304,EA 00 52
+27.659169,QuNexus Control Surface,aftertouch,11,,,,37,,DA 25
+27.659184,QuNexus Control Surface,note_on,11,65,31,,,,9A 41 1F
+27.663318,QuNexus Control Surface,aftertouch,11,,,,30,,DA 1E
+27.663340,QuNexus Control Surface,aftertouch,10,,,,97,,D9 61
+27.666735,QuNexus Control Surface,aftertouch,3,,,,63,,D2 3F
+27.676977,QuNexus Control Surface,aftertouch,4,,,,84,,D3 54
+27.677000,QuNexus Control Surface,aftertouch,3,,,,23,,D2 17
+27.677022,QuNexus Control Surface,aftertouch,11,,,,99,,DA 63
+27.677037,QuNexus Control Surface,aftertouch,10,,,,127,,D9 7F
+27.677052,QuNexus Control Surface,aftertouch,3,,,,0,,D2 00
+27.677069,QuNexus Control Surface,note_off,3,72,0,,,,82 48 00
+27.677086,QuNexus Control Surface,pitchwheel,3,,,,,0,E2 00 40
+27.677102,QuNexus Control Surface,aftertouch,4,,,,0,,D3 00
+27.677118,QuNexus Control Surface,note_off,4,61,0,,,,83 3D 00
+27.677134,QuNexus Control Surface,pitchwheel,4,,,,,0,E3 00 40
+27.687577,QuNexus Control Surface,aftertouch,11,,,,127,,DA 7F
+28.237914,QuNexus Control Surface,aftertouch,11,,,,95,,DA 5F
+28.243106,QuNexus Control Surface,aftertouch,11,,,,30,,DA 1E
+28.245582,QuNexus Control Surface,aftertouch,11,,,,0,,DA 00
+28.245638,QuNexus Control Surface,note_off,11,65,0,,,,8A 41 00
+28.245677,QuNexus Control Surface,pitchwheel,11,,,,,0,EA 00 40
+28.252442,QuNexus Control Surface,aftertouch,10,,,,90,,D9 5A
+28.266349,QuNexus Control Surface,aftertouch,9,,,,25,,D8 19
+28.266386,QuNexus Control Surface,aftertouch,10,,,,23,,D9 17
+28.266407,QuNexus Control Surface,aftertouch,9,,,,0,,D8 00
+28.266426,QuNexus Control Surface,note_off,9,67,0,,,,88 43 00
+28.266443,QuNexus Control Surface,pitchwheel,9,,,,,0,E8 00 40
+28.266456,QuNexus Control Surface,aftertouch,10,,,,0,,D9 00
+28.266469,QuNexus Control Surface,note_off,10,70,0,,,,89 46 00
+28.266482,QuNexus Control Surface,pitchwheel,10,,,,,0,E9 00 40
+28.382943,QuNexus Control Surface,pitchwheel,12,,,,,-3328,EB 00 26
+28.383124,QuNexus Control Surface,aftertouch,12,,,,50,,DB 32
+28.383215,QuNexus Control Surface,note_on,12,64,42,,,,9B 40 2A
+28.393349,QuNexus Control Surface,aftertouch,12,,,,113,,DB 71
+28.403908,QuNexus Control Surface,aftertouch,12,,,,127,,DB 7F
+28.406934,QuNexus Control Surface,pitchwheel,13,,,,,-8192,EC 00 00
+28.407021,QuNexus Control Surface,aftertouch,13,,,,127,,DC 7F
+28.407064,QuNexus Control Surface,note_on,13,66,107,,,,9C 42 6B
+28.407099,QuNexus Control Surface,pitchwheel,14,,,,,8191,ED 7F 7F
+28.407136,QuNexus Control Surface,aftertouch,14,,,,127,,DD 7F
+28.407173,QuNexus Control Surface,note_on,14,69,107,,,,9D 45 6B
+28.694302,QuNexus Control Surface,aftertouch,13,,,,118,,DC 76
+28.704671,QuNexus Control Surface,aftertouch,13,,,,36,,DC 24
+28.708444,QuNexus Control Surface,aftertouch,13,,,,0,,DC 00
+28.708542,QuNexus Control Surface,note_off,13,66,0,,,,8C 42 00
+28.708598,QuNexus Control Surface,pitchwheel,13,,,,,0,EC 00 40
+28.714894,QuNexus Control Surface,aftertouch,12,,,,115,,DB 73
+28.725711,QuNexus Control Surface,aftertouch,12,,,,54,,DB 36
+28.725740,QuNexus Control Surface,aftertouch,14,,,,81,,DD 51
+28.727994,QuNexus Control Surface,aftertouch,12,,,,16,,DB 10
+28.731779,QuNexus Control Surface,aftertouch,12,,,,0,,DB 00
+28.731805,QuNexus Control Surface,note_off,12,64,0,,,,8B 40 00
+28.731823,QuNexus Control Surface,pitchwheel,12,,,,,0,EB 00 40
+28.731838,QuNexus Control Surface,aftertouch,14,,,,19,,DD 13
+28.738410,QuNexus Control Surface,aftertouch,14,,,,0,,DD 00
+28.738429,QuNexus Control Surface,note_off,14,69,0,,,,8D 45 00
+28.738446,QuNexus Control Surface,pitchwheel,14,,,,,0,ED 00 40
+28.873661,QuNexus Control Surface,pitchwheel,2,,,,,8191,E1 7F 7F
+28.873778,QuNexus Control Surface,aftertouch,2,,,,127,,D1 7F
+28.873834,QuNexus Control Surface,note_on,2,65,107,,,,91 41 6B
+28.873869,QuNexus Control Surface,pitchwheel,3,,,,,-8192,E2 00 00
+28.873897,QuNexus Control Surface,aftertouch,3,,,,127,,D2 7F
+28.873924,QuNexus Control Surface,note_on,3,68,107,,,,92 44 6B
+28.883906,QuNexus Control Surface,aftertouch,2,,,,120,,D1 78
+28.891262,QuNexus Control Surface,pitchwheel,4,,,,,-8192,E3 00 00
+28.891370,QuNexus Control Surface,aftertouch,4,,,,127,,D3 7F
+28.891418,QuNexus Control Surface,note_on,4,63,107,,,,93 3F 6B
+28.894214,QuNexus Control Surface,aftertouch,2,,,,127,,D1 7F
+29.145172,QuNexus Control Surface,aftertouch,2,,,,124,,D1 7C
+29.147373,QuNexus Control Surface,aftertouch,3,,,,120,,D2 78
+29.155521,QuNexus Control Surface,aftertouch,2,,,,113,,D1 71
+29.157872,QuNexus Control Surface,aftertouch,3,,,,77,,D2 4D
+29.169181,QuNexus Control Surface,aftertouch,2,,,,81,,D1 51
+29.169271,QuNexus Control Surface,aftertouch,3,,,,28,,D2 1C
+29.169310,QuNexus Control Surface,aftertouch,3,,,,0,,D2 00
+29.169344,QuNexus Control Surface,note_off,3,68,0,,,,82 44 00
+29.169381,QuNexus Control Surface,pitchwheel,3,,,,,0,E2 00 40
+29.176543,QuNexus Control Surface,aftertouch,2,,,,45,,D1 2D
+29.180584,QuNexus Control Surface,aftertouch,2,,,,27,,D1 1B
+29.182786,QuNexus Control Surface,aftertouch,2,,,,21,,D1 15
+29.185557,QuNexus Control Surface,aftertouch,2,,,,0,,D1 00
+29.185583,QuNexus Control Surface,note_off,2,65,0,,,,81 41 00
+29.185601,QuNexus Control Surface,pitchwheel,2,,,,,0,E1 00 40
+29.205735,QuNexus Control Surface,aftertouch,4,,,,90,,D3 5A
+29.209798,QuNexus Control Surface,aftertouch,4,,,,28,,D3 1C
+29.212485,QuNexus Control Surface,aftertouch,4,,,,0,,D3 00
+29.212515,QuNexus Control Surface,note_off,4,63,0,,,,83 3F 00
+29.212540,QuNexus Control Surface,pitchwheel,4,,,,,0,E3 00 40
+29.316469,QuNexus Control Surface,pitchwheel,5,,,,,3200,E4 00 59
+29.316719,QuNexus Control Surface,aftertouch,5,,,,52,,D4 34
+29.316818,QuNexus Control Surface,note_on,5,62,44,,,,94 3E 2C
+29.326594,QuNexus Control Surface,aftertouch,5,,,,127,,D4 7F
+29.329395,QuNexus Control Surface,pitchwheel,6,,,,,3456,E5 00 5B
+29.329555,QuNexus Control Surface,aftertouch,6,,,,120,,D5 78
+29.329651,QuNexus Control Surface,note_on,6,67,127,,,,95 43 7F
+29.342566,QuNexus Control Surface,pitchwheel,7,,,,,1920,E6 00 4F
+29.342687,QuNexus Control Surface,aftertouch,7,,,,126,,D6 7E
+29.342758,QuNexus Control Surface,note_on,7,64,127,,,,96 40 7F
+29.342815,QuNexus Control Surface,aftertouch,6,,,,127,,D5 7F
+29.358907,QuNexus Control Surface,aftertouch,7,,,,97,,D6 61
+29.369776,QuNexus Control Surface,aftertouch,7,,,,91,,D6 5B
+29.379770,QuNexus Control Surface,aftertouch,7,,,,81,,D6 51
+29.393085,QuNexus Control Surface,aftertouch,7,,,,84,,D6 54
+29.404837,QuNexus Control Surface,aftertouch,7,,,,88,,D6 58
+29.415481,QuNexus Control Surface,aftertouch,7,,,,91,,D6 5B
+29.425789,QuNexus Control Surface,aftertouch,7,,,,90,,D6 5A
+29.436155,QuNexus Control Surface,aftertouch,7,,,,86,,D6 56
+29.456981,QuNexus Control Surface,aftertouch,7,,,,84,,D6 54
+29.467445,QuNexus Control Surface,aftertouch,7,,,,86,,D6 56
+29.477743,QuNexus Control Surface,aftertouch,7,,,,90,,D6 5A
+29.492175,QuNexus Control Surface,aftertouch,7,,,,95,,D6 5F
+29.498552,QuNexus Control Surface,aftertouch,7,,,,97,,D6 61
+29.508897,QuNexus Control Surface,aftertouch,7,,,,99,,D6 63
+29.519313,QuNexus Control Surface,aftertouch,7,,,,109,,D6 6D
+29.529699,QuNexus Control Surface,aftertouch,7,,,,118,,D6 76
+29.543036,QuNexus Control Surface,aftertouch,7,,,,126,,D6 7E
+29.549372,QuNexus Control Surface,aftertouch,7,,,,127,,D6 7F
+29.580857,QuNexus Control Surface,pitchwheel,7,,,,,6656,E6 00 74
+29.594749,QuNexus Control Surface,pitchwheel,7,,,,,6400,E6 00 72
+29.594951,QuNexus Control Surface,aftertouch,7,,,,111,,D6 6F
+29.604131,QuNexus Control Surface,pitchwheel,7,,,,,5120,E6 00 68
+29.604161,QuNexus Control Surface,aftertouch,7,,,,82,,D6 52
+29.614527,QuNexus Control Surface,pitchwheel,7,,,,,2816,E6 00 56
+29.614550,QuNexus Control Surface,aftertouch,7,,,,45,,D6 2D
+29.617398,QuNexus Control Surface,pitchwheel,7,,,,,1792,E6 00 4E
+29.617420,QuNexus Control Surface,aftertouch,7,,,,30,,D6 1E
+29.621459,QuNexus Control Surface,pitchwheel,7,,,,,0,E6 00 40
+29.621482,QuNexus Control Surface,aftertouch,7,,,,0,,D6 00
+29.621502,QuNexus Control Surface,note_off,7,64,0,,,,86 40 00
+29.621523,QuNexus Control Surface,pitchwheel,7,,,,,0,E6 00 40
+29.630431,QuNexus Control Surface,pitchwheel,5,,,,,8191,E4 7F 7F
+29.645857,QuNexus Control Surface,pitchwheel,5,,,,,0,E4 00 40
+29.645883,QuNexus Control Surface,aftertouch,5,,,,0,,D4 00
+29.645901,QuNexus Control Surface,note_off,5,62,0,,,,84 3E 00
+29.645915,QuNexus Control Surface,pitchwheel,5,,,,,0,E4 00 40
+29.649791,QuNexus Control Surface,aftertouch,6,,,,122,,D5 7A
+29.659931,QuNexus Control Surface,aftertouch,6,,,,100,,D5 64
+29.670337,QuNexus Control Surface,aftertouch,6,,,,57,,D5 39
+29.674509,QuNexus Control Surface,aftertouch,6,,,,28,,D5 1C
+29.676467,QuNexus Control Surface,aftertouch,6,,,,18,,D5 12
+29.679386,QuNexus Control Surface,aftertouch,6,,,,0,,D5 00
+29.679409,QuNexus Control Surface,note_off,6,67,0,,,,85 43 00
+29.679429,QuNexus Control Surface,pitchwheel,6,,,,,0,E5 00 40
+29.779669,QuNexus Control Surface,pitchwheel,8,,,,,-8192,E7 00 00
+29.779912,QuNexus Control Surface,aftertouch,8,,,,127,,D7 7F
+29.780011,QuNexus Control Surface,note_on,8,66,107,,,,97 42 6B
+29.785072,QuNexus Control Surface,pitchwheel,9,,,,,-8192,E8 00 00
+29.785231,QuNexus Control Surface,aftertouch,9,,,,127,,D8 7F
+29.785297,QuNexus Control Surface,note_on,9,63,107,,,,98 3F 6B
+29.793773,QuNexus Control Surface,pitchwheel,10,,,,,-8192,E9 00 00
+29.793937,QuNexus Control Surface,aftertouch,10,,,,127,,D9 7F
+29.794003,QuNexus Control Surface,note_on,10,61,107,,,,99 3D 6B
+30.070035,QuNexus Control Surface,aftertouch,9,,,,124,,D8 7C
+30.078610,QuNexus Control Surface,aftertouch,8,,,,115,,D7 73
+30.080415,QuNexus Control Surface,aftertouch,9,,,,63,,D8 3F
+30.084626,QuNexus Control Surface,aftertouch,9,,,,30,,D8 1E
+30.089370,QuNexus Control Surface,aftertouch,10,,,,120,,D9 78
+30.089513,QuNexus Control Surface,aftertouch,9,,,,0,,D8 00
+30.089568,QuNexus Control Surface,note_off,9,63,0,,,,88 3F 00
+30.089617,QuNexus Control Surface,pitchwheel,9,,,,,0,E8 00 40
+30.089654,QuNexus Control Surface,aftertouch,8,,,,39,,D7 27
+30.097096,QuNexus Control Surface,aftertouch,8,,,,23,,D7 17
+30.097132,QuNexus Control Surface,aftertouch,10,,,,30,,D9 1E
+30.097149,QuNexus Control Surface,aftertouch,8,,,,0,,D7 00
+30.097167,QuNexus Control Surface,note_off,8,66,0,,,,87 42 00
+30.097184,QuNexus Control Surface,pitchwheel,8,,,,,0,E7 00 40
+30.099854,QuNexus Control Surface,aftertouch,10,,,,0,,D9 00
+30.099891,QuNexus Control Surface,note_off,10,61,0,,,,89 3D 00
+30.099912,QuNexus Control Surface,pitchwheel,10,,,,,0,E9 00 40
+30.269198,QuNexus Control Surface,pitchwheel,11,,,,,-2432,EA 00 2D
+30.269309,QuNexus Control Surface,aftertouch,11,,,,37,,DA 25
+30.269364,QuNexus Control Surface,note_on,11,60,31,,,,9A 3C 1F
+30.269404,QuNexus Control Surface,pitchwheel,12,,,,,-6656,EB 00 0C
+30.269440,QuNexus Control Surface,aftertouch,12,,,,102,,DB 66
+30.269471,QuNexus Control Surface,note_on,12,65,86,,,,9B 41 56
+30.273252,QuNexus Control Surface,pitchwheel,13,,,,,-1152,EC 00 37
+30.273346,QuNexus Control Surface,aftertouch,13,,,,127,,DC 7F
+30.273415,QuNexus Control Surface,note_on,13,62,127,,,,9C 3E 7F
+30.278372,QuNexus Control Surface,aftertouch,11,,,,127,,DA 7F
+30.283204,QuNexus Control Surface,aftertouch,13,,,,115,,DC 73
+30.285042,QuNexus Control Surface,aftertouch,12,,,,104,,DB 68
+30.296919,QuNexus Control Surface,aftertouch,13,,,,127,,DC 7F
+30.296964,QuNexus Control Surface,aftertouch,12,,,,124,,DB 7C
+30.307612,QuNexus Control Surface,aftertouch,12,,,,127,,DB 7F
+30.401851,QuNexus Control Surface,aftertouch,12,,,,126,,DB 7E
+30.432878,QuNexus Control Surface,aftertouch,12,,,,124,,DB 7C
+30.468528,QuNexus Control Surface,aftertouch,12,,,,122,,DB 7A
+30.478930,QuNexus Control Surface,aftertouch,12,,,,120,,DB 78
+30.541206,QuNexus Control Surface,aftertouch,12,,,,118,,DB 76
+30.561853,QuNexus Control Surface,aftertouch,12,,,,117,,DB 75
+30.572160,QuNexus Control Surface,aftertouch,12,,,,115,,DB 73
+30.582594,QuNexus Control Surface,aftertouch,12,,,,113,,DB 71
+30.588930,QuNexus Control Surface,aftertouch,13,,,,122,,DC 7A
+30.596071,QuNexus Control Surface,aftertouch,12,,,,108,,DB 6C
+30.600752,QuNexus Control Surface,aftertouch,13,,,,111,,DC 6F
+30.603293,QuNexus Control Surface,aftertouch,12,,,,97,,DB 61
+30.610765,QuNexus Control Surface,aftertouch,13,,,,93,,DC 5D
+30.614155,QuNexus Control Surface,aftertouch,12,,,,79,,DB 4F
+30.621387,QuNexus Control Surface,aftertouch,13,,,,61,,DC 3D
+30.624193,QuNexus Control Surface,aftertouch,12,,,,59,,DB 3B
+30.626439,QuNexus Control Surface,aftertouch,13,,,,34,,DC 22
+30.628675,QuNexus Control Surface,aftertouch,13,,,,27,,DC 1B
+30.631191,QuNexus Control Surface,aftertouch,13,,,,0,,DC 00
+30.631222,QuNexus Control Surface,note_off,13,62,0,,,,8C 3E 00
+30.631244,QuNexus Control Surface,pitchwheel,13,,,,,0,EC 00 40
+30.634895,QuNexus Control Surface,aftertouch,12,,,,34,,DB 22
+30.637035,QuNexus Control Surface,aftertouch,12,,,,25,,DB 19
+30.639238,QuNexus Control Surface,aftertouch,12,,,,16,,DB 10
+30.642047,QuNexus Control Surface,aftertouch,11,,,,52,,DA 34
+30.642070,QuNexus Control Surface,aftertouch,12,,,,0,,DB 00
+30.642087,QuNexus Control Surface,note_off,12,65,0,,,,8B 41 00
+30.642103,QuNexus Control Surface,pitchwheel,12,,,,,0,EB 00 40
+30.647905,QuNexus Control Surface,aftertouch,11,,,,0,,DA 00
+30.647925,QuNexus Control Surface,note_off,11,60,0,,,,8A 3C 00
+30.647940,QuNexus Control Surface,pitchwheel,11,,,,,0,EA 00 40
+30.949664,QuNexus Control Surface,pitchwheel,14,,,,,-8192,ED 00 00
+30.949889,QuNexus Control Surface,aftertouch,14,,,,127,,DD 7F
+30.950004,QuNexus Control Surface,note_on,14,61,107,,,,9D 3D 6B
+30.950091,QuNexus Control Surface,pitchwheel,13,,,,,6528,EC 00 73
+30.950161,QuNexus Control Surface,aftertouch,13,,,,104,,DC 68
+30.950241,QuNexus Control Surface,note_on,13,64,88,,,,9C 40 58
+30.959702,QuNexus Control Surface,pitchwheel,12,,,,,-7552,EB 00 05
+30.959858,QuNexus Control Surface,aftertouch,12,,,,117,,DB 75
+30.959946,QuNexus Control Surface,note_on,12,58,99,,,,9B 3A 63
+30.960018,QuNexus Control Surface,aftertouch,13,,,,117,,DC 75
+30.970378,QuNexus Control Surface,aftertouch,12,,,,127,,DB 7F
+30.970473,QuNexus Control Surface,aftertouch,13,,,,127,,DC 7F
+31.337146,QuNexus Control Surface,aftertouch,13,,,,99,,DC 63
+31.341055,QuNexus Control Surface,aftertouch,14,,,,99,,DD 63
+31.350257,QuNexus Control Surface,aftertouch,13,,,,61,,DC 3D
+31.351878,QuNexus Control Surface,aftertouch,14,,,,27,,DD 1B
+31.354113,QuNexus Control Surface,aftertouch,14,,,,0,,DD 00
+31.354171,QuNexus Control Surface,note_off,14,61,0,,,,8D 3D 00
+31.354213,QuNexus Control Surface,pitchwheel,14,,,,,0,ED 00 40
+31.356828,QuNexus Control Surface,aftertouch,12,,,,75,,DB 4B
+31.356918,QuNexus Control Surface,aftertouch,13,,,,25,,DC 19
+31.361174,QuNexus Control Surface,aftertouch,12,,,,30,,DB 1E
+31.361257,QuNexus Control Surface,aftertouch,13,,,,0,,DC 00
+31.361301,QuNexus Control Surface,note_off,13,64,0,,,,8C 40 00
+31.361338,QuNexus Control Surface,pitchwheel,13,,,,,0,EC 00 40
+31.364432,QuNexus Control Surface,aftertouch,12,,,,0,,DB 00
+31.364469,QuNexus Control Surface,note_off,12,58,0,,,,8B 3A 00
+31.364488,QuNexus Control Surface,pitchwheel,12,,,,,0,EB 00 40
+31.823112,QuNexus Control Surface,pitchwheel,13,,,,,-8192,EC 00 00
+31.823239,QuNexus Control Surface,aftertouch,13,,,,126,,DC 7E
+31.823306,QuNexus Control Surface,note_on,13,57,107,,,,9C 39 6B
+31.827435,QuNexus Control Surface,pitchwheel,14,,,,,-256,ED 00 3E
+31.827565,QuNexus Control Surface,aftertouch,14,,,,100,,DD 64
+31.827644,QuNexus Control Surface,note_on,14,59,127,,,,9D 3B 7F
+31.835026,QuNexus Control Surface,aftertouch,13,,,,127,,DC 7F
+31.835197,QuNexus Control Surface,pitchwheel,12,,,,,-6656,EB 00 0C
+31.835300,QuNexus Control Surface,aftertouch,12,,,,102,,DB 66
+31.835384,QuNexus Control Surface,note_on,12,63,86,,,,9B 3F 56
+31.837419,QuNexus Control Surface,aftertouch,14,,,,55,,DD 37
+31.844733,QuNexus Control Surface,aftertouch,12,,,,127,,DB 7F
+31.850770,QuNexus Control Surface,aftertouch,14,,,,86,,DD 56
+31.858245,QuNexus Control Surface,aftertouch,14,,,,68,,DD 44
+31.879432,QuNexus Control Surface,aftertouch,14,,,,91,,DD 5B
+31.889601,QuNexus Control Surface,aftertouch,14,,,,97,,DD 61
+31.902561,QuNexus Control Surface,aftertouch,14,,,,95,,DD 5F
+31.914367,QuNexus Control Surface,aftertouch,14,,,,99,,DD 63
+31.924781,QuNexus Control Surface,aftertouch,14,,,,95,,DD 5F
+31.935715,QuNexus Control Surface,aftertouch,14,,,,91,,DD 5B
+31.956158,QuNexus Control Surface,aftertouch,14,,,,81,,DD 51
+31.966631,QuNexus Control Surface,aftertouch,14,,,,72,,DD 48
+31.977145,QuNexus Control Surface,aftertouch,14,,,,66,,DD 42
+31.987177,QuNexus Control Surface,aftertouch,14,,,,52,,DD 34
+31.997564,QuNexus Control Surface,aftertouch,14,,,,39,,DD 27
+32.008922,QuNexus Control Surface,aftertouch,14,,,,41,,DD 29
+32.029015,QuNexus Control Surface,aftertouch,14,,,,39,,DD 27
+32.039362,QuNexus Control Surface,aftertouch,14,,,,37,,DD 25
+32.065196,QuNexus Control Surface,aftertouch,14,,,,32,,DD 20
+32.083617,QuNexus Control Surface,aftertouch,14,,,,18,,DD 12
+32.101709,QuNexus Control Surface,aftertouch,14,,,,16,,DD 10
+32.104405,QuNexus Control Surface,aftertouch,14,,,,0,,DD 00
+32.104438,QuNexus Control Surface,note_off,14,59,0,,,,8D 3B 00
+32.104459,QuNexus Control Surface,pitchwheel,14,,,,,0,ED 00 40
+32.171741,QuNexus Control Surface,pitchwheel,14,,,,,1280,ED 00 4A
+32.172011,QuNexus Control Surface,aftertouch,14,,,,28,,DD 1C
+32.172109,QuNexus Control Surface,note_on,14,59,29,,,,9D 3B 1D
+32.172178,QuNexus Control Surface,aftertouch,14,,,,27,,DD 1B
+32.181466,QuNexus Control Surface,aftertouch,14,,,,30,,DD 1E
+32.204338,QuNexus Control Surface,aftertouch,14,,,,32,,DD 20
+32.208277,QuNexus Control Surface,aftertouch,14,,,,34,,DD 22
+32.218831,QuNexus Control Surface,aftertouch,14,,,,30,,DD 1E
+32.223251,QuNexus Control Surface,aftertouch,14,,,,32,,DD 20
+32.223292,QuNexus Control Surface,aftertouch,14,,,,34,,DD 22
+32.230618,QuNexus Control Surface,aftertouch,14,,,,32,,DD 20
+32.230651,QuNexus Control Surface,aftertouch,14,,,,34,,DD 22
+32.239495,QuNexus Control Surface,aftertouch,14,,,,32,,DD 20
+32.243595,QuNexus Control Surface,aftertouch,14,,,,34,,DD 22
+32.258486,QuNexus Control Surface,aftertouch,14,,,,32,,DD 20
+32.258510,QuNexus Control Surface,aftertouch,14,,,,30,,DD 1E
+32.260357,QuNexus Control Surface,aftertouch,14,,,,28,,DD 1C
+32.268904,QuNexus Control Surface,aftertouch,14,,,,30,,DD 1E
+32.270902,QuNexus Control Surface,aftertouch,14,,,,28,,DD 1C
+32.272745,QuNexus Control Surface,aftertouch,14,,,,30,,DD 1E
+32.277873,QuNexus Control Surface,aftertouch,14,,,,32,,DD 20
+32.277889,QuNexus Control Surface,aftertouch,14,,,,30,,DD 1E
+32.281086,QuNexus Control Surface,aftertouch,14,,,,25,,DD 19
+32.283213,QuNexus Control Surface,aftertouch,14,,,,23,,DD 17
+32.288097,QuNexus Control Surface,aftertouch,14,,,,25,,DD 19
+32.288114,QuNexus Control Surface,aftertouch,14,,,,23,,DD 17
+32.291389,QuNexus Control Surface,aftertouch,14,,,,18,,DD 12
+32.293812,QuNexus Control Surface,aftertouch,14,,,,16,,DD 10
+32.302088,QuNexus Control Surface,aftertouch,14,,,,18,,DD 12
+32.302110,QuNexus Control Surface,aftertouch,14,,,,16,,DD 10
+32.305089,QuNexus Control Surface,aftertouch,14,,,,0,,DD 00
+32.305132,QuNexus Control Surface,note_off,14,59,0,,,,8D 3B 00
+32.305162,QuNexus Control Surface,pitchwheel,14,,,,,0,ED 00 40
+32.319963,QuNexus Control Surface,aftertouch,13,,,,124,,DC 7C
+32.319987,QuNexus Control Surface,aftertouch,12,,,,113,,DB 71
+32.330552,QuNexus Control Surface,aftertouch,13,,,,108,,DC 6C
+32.330584,QuNexus Control Surface,aftertouch,12,,,,59,,DB 3B
+32.333662,QuNexus Control Surface,aftertouch,12,,,,30,,DB 1E
+32.335550,QuNexus Control Surface,aftertouch,12,,,,16,,DB 10
+32.339687,QuNexus Control Surface,aftertouch,12,,,,0,,DB 00
+32.339726,QuNexus Control Surface,note_off,12,63,0,,,,8B 3F 00
+32.339749,QuNexus Control Surface,pitchwheel,12,,,,,0,EB 00 40
+32.339768,QuNexus Control Surface,aftertouch,13,,,,72,,DC 48
+32.352530,QuNexus Control Surface,aftertouch,13,,,,32,,DC 20
+32.356471,QuNexus Control Surface,aftertouch,13,,,,0,,DC 00
+32.356494,QuNexus Control Surface,note_off,13,57,0,,,,8C 39 00
+32.356512,QuNexus Control Surface,pitchwheel,13,,,,,0,EC 00 40
+33.083198,QuNexus Control Surface,pitchwheel,2,,,,,-2432,E1 00 2D
+33.083430,QuNexus Control Surface,aftertouch,2,,,,36,,D1 24
+33.083543,QuNexus Control Surface,note_on,2,58,30,,,,91 3A 1E
+33.083646,QuNexus Control Surface,pitchwheel,3,,,,,2816,E2 00 56
+33.083715,QuNexus Control Surface,aftertouch,3,,,,45,,D2 2D
+33.083790,QuNexus Control Surface,note_on,3,62,38,,,,92 3E 26
+33.094215,QuNexus Control Surface,pitchwheel,4,,,,,-3712,E3 00 23
+33.094367,QuNexus Control Surface,aftertouch,4,,,,57,,D3 39
+33.094449,QuNexus Control Surface,note_on,4,56,48,,,,93 38 30
+33.094518,QuNexus Control Surface,aftertouch,2,,,,86,,D1 56
+33.094581,QuNexus Control Surface,aftertouch,3,,,,77,,D2 4D
+33.108273,QuNexus Control Surface,aftertouch,4,,,,117,,D3 75
+33.108367,QuNexus Control Surface,aftertouch,2,,,,111,,D1 6F
+33.108408,QuNexus Control Surface,aftertouch,3,,,,108,,D2 6C
+33.112924,QuNexus Control Surface,aftertouch,4,,,,122,,D3 7A
+33.118218,QuNexus Control Surface,aftertouch,2,,,,117,,D1 75
+33.118242,QuNexus Control Surface,aftertouch,3,,,,118,,D2 76
+33.123520,QuNexus Control Surface,aftertouch,4,,,,127,,D3 7F
+33.128637,QuNexus Control Surface,aftertouch,2,,,,109,,D1 6D
+33.128666,QuNexus Control Surface,aftertouch,3,,,,122,,D2 7A
+33.139282,QuNexus Control Surface,aftertouch,2,,,,82,,D1 52
+33.139396,QuNexus Control Surface,aftertouch,3,,,,124,,D2 7C
+33.146797,QuNexus Control Surface,aftertouch,2,,,,25,,D1 19
+33.149803,QuNexus Control Surface,aftertouch,2,,,,0,,D1 00
+33.149829,QuNexus Control Surface,note_off,2,58,0,,,,81 3A 00
+33.149849,QuNexus Control Surface,pitchwheel,2,,,,,0,E1 00 40
+33.149867,QuNexus Control Surface,aftertouch,3,,,,111,,D2 6F
+33.157151,QuNexus Control Surface,aftertouch,4,,,,73,,D3 49
+33.159076,QuNexus Control Surface,aftertouch,3,,,,28,,D2 1C
+33.162012,QuNexus Control Surface,aftertouch,4,,,,19,,D3 13
+33.162034,QuNexus Control Surface,aftertouch,3,,,,0,,D2 00
+33.162054,QuNexus Control Surface,note_off,3,62,0,,,,82 3E 00
+33.162072,QuNexus Control Surface,pitchwheel,3,,,,,0,E2 00 40
+33.165654,QuNexus Control Surface,aftertouch,4,,,,0,,D3 00
+33.165673,QuNexus Control Surface,note_off,4,56,0,,,,83 38 00
+33.165690,QuNexus Control Surface,pitchwheel,4,,,,,0,E3 00 40
+37.523702,QuNexus Control Surface,pitchwheel,1,,,,,-8192,E0 00 00
+37.605013,QuNexus Control Surface,pitchwheel,1,,,,,-7680,E0 00 04
+37.606890,QuNexus Control Surface,pitchwheel,1,,,,,-7296,E0 00 07
+37.608900,QuNexus Control Surface,pitchwheel,1,,,,,-6784,E0 00 0B
+37.611109,QuNexus Control Surface,pitchwheel,1,,,,,-5888,E0 00 12
+37.612943,QuNexus Control Surface,pitchwheel,1,,,,,-4608,E0 00 1C
+37.615086,QuNexus Control Surface,pitchwheel,1,,,,,-4096,E0 00 20
+37.617032,QuNexus Control Surface,pitchwheel,1,,,,,-3456,E0 00 25
+37.622038,QuNexus Control Surface,pitchwheel,1,,,,,-2816,E0 00 2A
+37.625509,QuNexus Control Surface,pitchwheel,1,,,,,-1024,E0 00 38
+37.625534,QuNexus Control Surface,pitchwheel,1,,,,,-384,E0 00 3D
+37.627399,QuNexus Control Surface,pitchwheel,1,,,,,512,E0 00 44
+37.629770,QuNexus Control Surface,pitchwheel,1,,,,,1408,E0 00 4B
+37.631638,QuNexus Control Surface,pitchwheel,1,,,,,2688,E0 00 55
+37.633502,QuNexus Control Surface,pitchwheel,1,,,,,2944,E0 00 57
+37.637604,QuNexus Control Surface,pitchwheel,1,,,,,4992,E0 00 67
+37.639822,QuNexus Control Surface,pitchwheel,1,,,,,4608,E0 00 64
+37.644101,QuNexus Control Surface,pitchwheel,1,,,,,5248,E0 00 69
+37.648007,QuNexus Control Surface,pitchwheel,1,,,,,5504,E0 00 6B
+37.649908,QuNexus Control Surface,pitchwheel,1,,,,,6144,E0 00 70
+37.652316,QuNexus Control Surface,pitchwheel,1,,,,,5888,E0 00 6E
+37.654526,QuNexus Control Surface,pitchwheel,1,,,,,6144,E0 00 70
+37.656405,QuNexus Control Surface,pitchwheel,1,,,,,5504,E0 00 6B
+37.658152,QuNexus Control Surface,pitchwheel,1,,,,,6144,E0 00 70
+37.660366,QuNexus Control Surface,pitchwheel,1,,,,,6784,E0 00 75
+37.662542,QuNexus Control Surface,pitchwheel,1,,,,,6400,E0 00 72
+37.664625,QuNexus Control Surface,pitchwheel,1,,,,,7296,E0 00 79
+37.666365,QuNexus Control Surface,pitchwheel,1,,,,,6784,E0 00 75
+37.674488,QuNexus Control Surface,pitchwheel,1,,,,,7296,E0 00 79
+37.680647,QuNexus Control Surface,pitchwheel,1,,,,,6784,E0 00 75
+37.682658,QuNexus Control Surface,pitchwheel,1,,,,,7680,E0 00 7C
+37.684777,QuNexus Control Surface,pitchwheel,1,,,,,7296,E0 00 79
+37.691188,QuNexus Control Surface,pitchwheel,1,,,,,7936,E0 00 7E
+37.691218,QuNexus Control Surface,pitchwheel,1,,,,,7680,E0 00 7C
+37.694919,QuNexus Control Surface,pitchwheel,1,,,,,7936,E0 00 7E
+37.699189,QuNexus Control Surface,pitchwheel,1,,,,,7680,E0 00 7C
+37.705266,QuNexus Control Surface,pitchwheel,1,,,,,7936,E0 00 7E
+37.707168,QuNexus Control Surface,pitchwheel,1,,,,,8191,E0 7F 7F
+37.751881,QuNexus Control Surface,pitchwheel,1,,,,,7936,E0 00 7E
+37.751923,QuNexus Control Surface,pitchwheel,1,,,,,7040,E0 00 77
+37.755824,QuNexus Control Surface,pitchwheel,1,,,,,6528,E0 00 73
+37.755845,QuNexus Control Surface,pitchwheel,1,,,,,5632,E0 00 6C
+37.760068,QuNexus Control Surface,pitchwheel,1,,,,,4608,E0 00 64
+37.764046,QuNexus Control Surface,pitchwheel,1,,,,,4096,E0 00 60
+37.764066,QuNexus Control Surface,pitchwheel,1,,,,,3072,E0 00 58
+37.766160,QuNexus Control Surface,pitchwheel,1,,,,,2432,E0 00 53
+37.767789,QuNexus Control Surface,pitchwheel,1,,,,,1664,E0 00 4D
+37.772989,QuNexus Control Surface,pitchwheel,1,,,,,384,E0 00 43
+37.775434,QuNexus Control Surface,pitchwheel,1,,,,,-2432,E0 00 2D
+37.775454,QuNexus Control Surface,pitchwheel,1,,,,,-3328,E0 00 26
+37.777513,QuNexus Control Surface,pitchwheel,1,,,,,-4992,E0 00 19
+37.779026,QuNexus Control Surface,pitchwheel,1,,,,,-6272,E0 00 0F
+37.781161,QuNexus Control Surface,pitchwheel,1,,,,,-6016,E0 00 11
+37.783382,QuNexus Control Surface,pitchwheel,1,,,,,-7424,E0 00 06
+37.785227,QuNexus Control Surface,pitchwheel,1,,,,,-8192,E0 00 00
+37.931286,QuNexus Control Surface,pitchwheel,1,,,,,-7680,E0 00 04
+37.935448,QuNexus Control Surface,pitchwheel,1,,,,,-7168,E0 00 08
+37.935616,QuNexus Control Surface,pitchwheel,1,,,,,-6912,E0 00 0A
+37.937458,QuNexus Control Surface,pitchwheel,1,,,,,-5504,E0 00 15
+37.939456,QuNexus Control Surface,pitchwheel,1,,,,,-4096,E0 00 20
+37.941912,QuNexus Control Surface,pitchwheel,1,,,,,-3456,E0 00 25
+37.943442,QuNexus Control Surface,pitchwheel,1,,,,,-2816,E0 00 2A
+37.945843,QuNexus Control Surface,pitchwheel,1,,,,,-2560,E0 00 2C
+37.949950,QuNexus Control Surface,pitchwheel,1,,,,,-1408,E0 00 35
+37.950082,QuNexus Control Surface,pitchwheel,1,,,,,-768,E0 00 3A
+37.953896,QuNexus Control Surface,pitchwheel,1,,,,,-384,E0 00 3D
+37.954014,QuNexus Control Surface,pitchwheel,1,,,,,128,E0 00 41
+37.957972,QuNexus Control Surface,pitchwheel,1,,,,,1280,E0 00 4A
+37.958001,QuNexus Control Surface,pitchwheel,1,,,,,1664,E0 00 4D
+37.962320,QuNexus Control Surface,pitchwheel,1,,,,,2304,E0 00 52
+37.966031,QuNexus Control Surface,pitchwheel,1,,,,,3072,E0 00 58
+37.970249,QuNexus Control Surface,pitchwheel,1,,,,,3456,E0 00 5B
+37.975376,QuNexus Control Surface,pitchwheel,1,,,,,5632,E0 00 6C
+37.977363,QuNexus Control Surface,pitchwheel,1,,,,,5504,E0 00 6B
+37.979604,QuNexus Control Surface,pitchwheel,1,,,,,5632,E0 00 6C
+37.981644,QuNexus Control Surface,pitchwheel,1,,,,,5888,E0 00 6E
+37.983483,QuNexus Control Surface,pitchwheel,1,,,,,5504,E0 00 6B
+37.985560,QuNexus Control Surface,pitchwheel,1,,,,,6528,E0 00 73
+37.989788,QuNexus Control Surface,pitchwheel,1,,,,,5376,E0 00 6A
+37.989816,QuNexus Control Surface,pitchwheel,1,,,,,5632,E0 00 6C
+37.991649,QuNexus Control Surface,pitchwheel,1,,,,,6144,E0 00 70
+37.993851,QuNexus Control Surface,pitchwheel,1,,,,,6400,E0 00 72
+37.995674,QuNexus Control Surface,pitchwheel,1,,,,,6144,E0 00 70
+37.998086,QuNexus Control Surface,pitchwheel,1,,,,,6784,E0 00 75
+38.001929,QuNexus Control Surface,pitchwheel,1,,,,,6400,E0 00 72
+38.004280,QuNexus Control Surface,pitchwheel,1,,,,,7296,E0 00 79
+38.006277,QuNexus Control Surface,pitchwheel,1,,,,,6784,E0 00 75
+38.008235,QuNexus Control Surface,pitchwheel,1,,,,,6400,E0 00 72
+38.010555,QuNexus Control Surface,pitchwheel,1,,,,,6784,E0 00 75
+38.014514,QuNexus Control Surface,pitchwheel,1,,,,,7296,E0 00 79
+38.016329,QuNexus Control Surface,pitchwheel,1,,,,,6784,E0 00 75
+38.020376,QuNexus Control Surface,pitchwheel,1,,,,,7040,E0 00 77
+38.027608,QuNexus Control Surface,pitchwheel,1,,,,,6784,E0 00 75
+38.029637,QuNexus Control Surface,pitchwheel,1,,,,,7040,E0 00 77
+38.031683,QuNexus Control Surface,pitchwheel,1,,,,,7680,E0 00 7C
+38.034232,QuNexus Control Surface,pitchwheel,1,,,,,7296,E0 00 79
+38.035824,QuNexus Control Surface,pitchwheel,1,,,,,7040,E0 00 77
+38.038184,QuNexus Control Surface,pitchwheel,1,,,,,7296,E0 00 79
+38.042030,QuNexus Control Surface,pitchwheel,1,,,,,7680,E0 00 7C
+38.046315,QuNexus Control Surface,pitchwheel,1,,,,,7936,E0 00 7E
+38.050399,QuNexus Control Surface,pitchwheel,1,,,,,8191,E0 7F 7F
+38.052292,QuNexus Control Surface,pitchwheel,1,,,,,7936,E0 00 7E
+38.056590,QuNexus Control Surface,pitchwheel,1,,,,,8191,E0 7F 7F
+38.092383,QuNexus Control Surface,pitchwheel,1,,,,,7936,E0 00 7E
+38.094570,QuNexus Control Surface,pitchwheel,1,,,,,7680,E0 00 7C
+38.096347,QuNexus Control Surface,pitchwheel,1,,,,,7296,E0 00 79
+38.104580,QuNexus Control Surface,pitchwheel,1,,,,,6400,E0 00 72
+38.106594,QuNexus Control Surface,pitchwheel,1,,,,,6144,E0 00 70
+38.108669,QuNexus Control Surface,pitchwheel,1,,,,,5888,E0 00 6E
+38.110807,QuNexus Control Surface,pitchwheel,1,,,,,5504,E0 00 6B
+38.112659,QuNexus Control Surface,pitchwheel,1,,,,,4992,E0 00 67
+38.114947,QuNexus Control Surface,pitchwheel,1,,,,,4352,E0 00 62
+38.116995,QuNexus Control Surface,pitchwheel,1,,,,,3968,E0 00 5F
+38.118982,QuNexus Control Surface,pitchwheel,1,,,,,3200,E0 00 59
+38.124003,QuNexus Control Surface,pitchwheel,1,,,,,2816,E0 00 56
+38.126250,QuNexus Control Surface,pitchwheel,1,,,,,896,E0 00 47
+38.128054,QuNexus Control Surface,pitchwheel,1,,,,,640,E0 00 45
+38.130157,QuNexus Control Surface,pitchwheel,1,,,,,-640,E0 00 3B
+38.132173,QuNexus Control Surface,pitchwheel,1,,,,,-1536,E0 00 34
+38.134410,QuNexus Control Surface,pitchwheel,1,,,,,-2432,E0 00 2D
+38.136304,QuNexus Control Surface,pitchwheel,1,,,,,-3584,E0 00 24
+38.138509,QuNexus Control Surface,pitchwheel,1,,,,,-4736,E0 00 1B
+38.140413,QuNexus Control Surface,pitchwheel,1,,,,,-5760,E0 00 13
+38.142629,QuNexus Control Surface,pitchwheel,1,,,,,-6272,E0 00 0F
+38.144591,QuNexus Control Surface,pitchwheel,1,,,,,-8064,E0 00 01
+38.148643,QuNexus Control Surface,pitchwheel,1,,,,,-8192,E0 00 00
+38.305401,QuNexus Control Surface,pitchwheel,1,,,,,-8064,E0 00 01
+38.305598,QuNexus Control Surface,pitchwheel,1,,,,,-8192,E0 00 00
+38.307297,QuNexus Control Surface,pitchwheel,1,,,,,-7808,E0 00 03
+38.309029,QuNexus Control Surface,pitchwheel,1,,,,,-7424,E0 00 06
+38.311211,QuNexus Control Surface,pitchwheel,1,,,,,-6528,E0 00 0D
+38.313011,QuNexus Control Surface,pitchwheel,1,,,,,-5888,E0 00 12
+38.315378,QuNexus Control Surface,pitchwheel,1,,,,,-4992,E0 00 19
+38.317203,QuNexus Control Surface,pitchwheel,1,,,,,-4096,E0 00 20
+38.319596,QuNexus Control Surface,pitchwheel,1,,,,,-3712,E0 00 23
+38.321386,QuNexus Control Surface,pitchwheel,1,,,,,-3200,E0 00 27
+38.326752,QuNexus Control Surface,pitchwheel,1,,,,,-2304,E0 00 2E
+38.328465,QuNexus Control Surface,pitchwheel,1,,,,,-1280,E0 00 36
+38.330495,QuNexus Control Surface,pitchwheel,1,,,,,-512,E0 00 3C
+38.332558,QuNexus Control Surface,pitchwheel,1,,,,,-128,E0 00 3F
+38.334475,QuNexus Control Surface,pitchwheel,1,,,,,768,E0 00 46
+38.336819,QuNexus Control Surface,pitchwheel,1,,,,,1408,E0 00 4B
+38.338528,QuNexus Control Surface,pitchwheel,1,,,,,2048,E0 00 50
+38.340731,QuNexus Control Surface,pitchwheel,1,,,,,2944,E0 00 57
+38.342646,QuNexus Control Surface,pitchwheel,1,,,,,3584,E0 00 5C
+38.344895,QuNexus Control Surface,pitchwheel,1,,,,,3200,E0 00 59
+38.346824,QuNexus Control Surface,pitchwheel,1,,,,,3840,E0 00 5E
+38.348898,QuNexus Control Surface,pitchwheel,1,,,,,3200,E0 00 59
+38.350798,QuNexus Control Surface,pitchwheel,1,,,,,3840,E0 00 5E
+38.353026,QuNexus Control Surface,pitchwheel,1,,,,,4096,E0 00 60
+38.354902,QuNexus Control Surface,pitchwheel,1,,,,,3456,E0 00 5B
+38.359019,QuNexus Control Surface,pitchwheel,1,,,,,3840,E0 00 5E
+38.361322,QuNexus Control Surface,pitchwheel,1,,,,,4096,E0 00 60
+38.363147,QuNexus Control Surface,pitchwheel,1,,,,,4352,E0 00 62
+38.365444,QuNexus Control Surface,pitchwheel,1,,,,,4096,E0 00 60
+38.367533,QuNexus Control Surface,pitchwheel,1,,,,,4352,E0 00 62
+38.377658,QuNexus Control Surface,pitchwheel,1,,,,,4608,E0 00 64
+38.385954,QuNexus Control Surface,pitchwheel,1,,,,,4352,E0 00 62
+38.388148,QuNexus Control Surface,pitchwheel,1,,,,,5248,E0 00 69
+38.391992,QuNexus Control Surface,pitchwheel,1,,,,,4992,E0 00 67
+38.394390,QuNexus Control Surface,pitchwheel,1,,,,,4608,E0 00 64
+38.396295,QuNexus Control Surface,pitchwheel,1,,,,,4992,E0 00 67
+38.402660,QuNexus Control Surface,pitchwheel,1,,,,,5248,E0 00 69
+38.404571,QuNexus Control Surface,pitchwheel,1,,,,,5504,E0 00 6B
+38.406653,QuNexus Control Surface,pitchwheel,1,,,,,5248,E0 00 69
+38.408625,QuNexus Control Surface,pitchwheel,1,,,,,4992,E0 00 67
+38.410645,QuNexus Control Surface,pitchwheel,1,,,,,5248,E0 00 69
+38.412686,QuNexus Control Surface,pitchwheel,1,,,,,4992,E0 00 67
+38.416557,QuNexus Control Surface,pitchwheel,1,,,,,5248,E0 00 69
+38.418671,QuNexus Control Surface,pitchwheel,1,,,,,4992,E0 00 67
+38.431005,QuNexus Control Surface,pitchwheel,1,,,,,5248,E0 00 69
+38.441271,QuNexus Control Surface,pitchwheel,1,,,,,5504,E0 00 6B
+38.453525,QuNexus Control Surface,pitchwheel,1,,,,,5248,E0 00 69
+38.455464,QuNexus Control Surface,pitchwheel,1,,,,,5504,E0 00 6B
+38.457490,QuNexus Control Surface,pitchwheel,1,,,,,5248,E0 00 69
+38.471999,QuNexus Control Surface,pitchwheel,1,,,,,4992,E0 00 67
+38.477192,QuNexus Control Surface,pitchwheel,1,,,,,4608,E0 00 64
+38.479333,QuNexus Control Surface,pitchwheel,1,,,,,4096,E0 00 60
+38.483517,QuNexus Control Surface,pitchwheel,1,,,,,3840,E0 00 5E
+38.485442,QuNexus Control Surface,pitchwheel,1,,,,,3584,E0 00 5C
+38.487781,QuNexus Control Surface,pitchwheel,1,,,,,2688,E0 00 55
+38.487800,QuNexus Control Surface,pitchwheel,1,,,,,0,E0 00 40
+38.533587,QuNexus Control Surface,pitchwheel,1,,,,,-8192,E0 00 00
+38.671484,QuNexus Control Surface,pitchwheel,1,,,,,-7936,E0 00 02
+38.676512,QuNexus Control Surface,pitchwheel,1,,,,,-7552,E0 00 05
+38.678705,QuNexus Control Surface,pitchwheel,1,,,,,-6400,E0 00 0E
+38.680558,QuNexus Control Surface,pitchwheel,1,,,,,-6016,E0 00 11
+38.684760,QuNexus Control Surface,pitchwheel,1,,,,,-5120,E0 00 18
+38.686573,QuNexus Control Surface,pitchwheel,1,,,,,-4864,E0 00 1A
+38.688687,QuNexus Control Surface,pitchwheel,1,,,,,-4224,E0 00 1F
+38.690704,QuNexus Control Surface,pitchwheel,1,,,,,-3584,E0 00 24
+38.692816,QuNexus Control Surface,pitchwheel,1,,,,,-2944,E0 00 29
+38.694874,QuNexus Control Surface,pitchwheel,1,,,,,0,E0 00 40
+38.777101,QuNexus Control Surface,pitchwheel,1,,,,,3200,E0 00 59
+38.782249,QuNexus Control Surface,pitchwheel,1,,,,,3456,E0 00 5B
+38.784431,QuNexus Control Surface,pitchwheel,1,,,,,2944,E0 00 57
+38.815200,QuNexus Control Surface,pitchwheel,1,,,,,0,E0 00 40
+38.929157,QuNexus Control Surface,pitchwheel,1,,,,,-8192,E0 00 00
+39.123193,QuNexus Control Surface,pitchwheel,1,,,,,-7936,E0 00 02
+39.129949,QuNexus Control Surface,pitchwheel,1,,,,,-7296,E0 00 07
+39.131996,QuNexus Control Surface,pitchwheel,1,,,,,-6656,E0 00 0C
+39.134587,QuNexus Control Surface,pitchwheel,1,,,,,-6016,E0 00 11
+39.136074,QuNexus Control Surface,pitchwheel,1,,,,,-5760,E0 00 13
+39.140801,QuNexus Control Surface,pitchwheel,1,,,,,-5120,E0 00 18
+39.142213,QuNexus Control Surface,pitchwheel,1,,,,,-4480,E0 00 1D
+39.146601,QuNexus Control Surface,pitchwheel,1,,,,,-3968,E0 00 21
+39.148394,QuNexus Control Surface,pitchwheel,1,,,,,-2944,E0 00 29
+39.150620,QuNexus Control Surface,pitchwheel,1,,,,,0,E0 00 40
