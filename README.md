@@ -50,3 +50,9 @@ Play, press Ctrl-C, then copy the CSV from `midi_captures/` to
 `captures/<device>/<timestamp>.csv` and write a `.toml` next to it. Note the
 preset and arpeggiator state at the time: they change the data a lot and
 can't be recovered reliably afterwards.
+
+## Licence
+
+The captures and documentation are © Charles Martin and released under
+[Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)
+(CC BY 4.0). See `LICENSE`.
