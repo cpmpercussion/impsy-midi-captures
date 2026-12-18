@@ -4,7 +4,7 @@ recorded = 2026-12-18T16:33:26
 duration_seconds = 24.2
 messages = 1463
 notes = 18
-preset = "unknown"  # not noted at capture time
+preset = "D"  # as set on this device on the day; may not be the factory preset
 arpeggiator = false
 played = "A few long held notes and chords (up to 6 keys) with pressure and tilt."
 

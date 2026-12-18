@@ -4,7 +4,7 @@ recorded = 2026-12-18T16:13:28
 duration_seconds = 36.8
 messages = 2049
 notes = 152
-preset = "unknown"  # not noted at capture time
+preset = "A"  # as set on this device on the day; may not be the factory preset
 arpeggiator = false
 played = "Free noodling, mostly short taps, up to 6 notes held. One bend-pad sweep at the end."
 
